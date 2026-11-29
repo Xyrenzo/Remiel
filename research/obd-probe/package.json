@@ -1,0 +1,24 @@
+{
+  "name": "remiel-obd-probe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Phase 0 PoC: read-only ELM327 OBD-II probe, protocol core, telemetry providers (Remiel / SafeTrip Mangystau)",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"src/**/*.test.ts\" \"test/**/*.test.ts\"",
+    "typecheck": "tsc -p .",
+    "probe": "node probe.ts",
+    "simulate": "node probe.ts --simulate --duration 10",
+    "list-ports": "node probe.ts --list-ports"
+  },
+  "optionalDependencies": {
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
