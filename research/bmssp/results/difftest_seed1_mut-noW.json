@@ -1,0 +1,326 @@
+{
+ "seed": 1,
+ "partA": {
+  "graphs": 1000,
+  "runs": 7000,
+  "mismatches": 468,
+  "treeViolations": 0,
+  "byClass": {
+   "tie": 167,
+   "zero": 167,
+   "allzero": 167,
+   "pow2": 167,
+   "dec": 166,
+   "wide": 166
+  },
+  "byConfig": {
+   "default": 1000,
+   "cfg": 1000,
+   "cd": 1000,
+   "cd-cfg": 1000,
+   "bounded": 1000,
+   "bounded-cfg": 1000,
+   "cd-bounded": 1000
+  },
+  "maxLevels": 12,
+  "unreachable": 15260,
+  "examples": [
+   {
+    "it": 2,
+    "cls": "allzero",
+    "n": 8,
+    "m": 28,
+    "s": 7,
+    "name": "cd-cfg:{\"k\":3,\"t\":2}",
+    "B": null,
+    "err": null,
+    "v": 4,
+    "got": null,
+    "want": 0,
+    "edges": [
+     [
+      0,
+      7,
+      0
+     ],
+     [
+      2,
+      6,
+      0
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      4,
+      1,
+      0
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      0
+     ],
+     [
+      7,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      6,
+      1,
+      0
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      4,
+      4,
+      0
+     ],
+     [
+      4,
+      6,
+      0
+     ],
+     [
+      3,
+      5,
+      0
+     ],
+     [
+      1,
+      7,
+      0
+     ],
+     [
+      3,
+      4,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      6,
+      6,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      6,
+      1,
+      0
+     ],
+     [
+      2,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      2,
+      2,
+      0
+     ],
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      5,
+      5,
+      0
+     ],
+     [
+      3,
+      3,
+      0
+     ],
+     [
+      7,
+      7,
+      0
+     ]
+    ]
+   },
+   {
+    "it": 3,
+    "cls": "pow2",
+    "n": 24,
+    "m": 109,
+    "s": 13,
+    "name": "cd-cfg:{\"k\":2,\"t\":1,\"pruneComplete\":false}",
+    "B": null,
+    "err": null,
+    "v": 3,
+    "got": 24,
+    "want": 22,
+    "edges": "omitted"
+   },
+   {
+    "it": 6,
+    "cls": "tie",
+    "n": 15,
+    "m": 50,
+    "s": 2,
+    "name": "cfg:{\"k\":2,\"t\":1,\"pruneComplete\":false}",
+    "B": null,
+    "err": null,
+    "v": 12,
+    "got": null,
+    "want": 6,
+    "edges": "omitted"
+   },
+   {
+    "it": 6,
+    "cls": "tie",
+    "n": 15,
+    "m": 50,
+    "s": 2,
+    "name": "cd-cfg:{\"k\":3,\"t\":2}",
+    "B": null,
+    "err": null,
+    "v": 10,
+    "got": 8,
+    "want": 7,
+    "edges": "omitted"
+   },
+   {
+    "it": 8,
+    "cls": "allzero",
+    "n": 31,
+    "m": 154,
+    "s": 20,
+    "name": "cd",
+    "B": null,
+    "err": null,
+    "v": 4,
+    "got": null,
+    "want": 0,
+    "edges": "omitted"
+   }
+  ]
+ },
+ "partB": {
+  "graphs": 100,
+  "runs": 500,
+  "mismatches": 256,
+  "byFamily": {
+   "grid": 12,
+   "rand1": 11,
+   "rand2": 11,
+   "rand4": 11,
+   "rand8": 11,
+   "rand16": 11,
+   "sf": 11,
+   "gridtime": 11,
+   "randtie": 11
+  },
+  "examples": [
+   {
+    "i": 0,
+    "fam": "grid",
+    "n": 1369,
+    "m": 3221,
+    "s": 1257,
+    "name": "default",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 0,
+    "fam": "grid",
+    "n": 1369,
+    "m": 3221,
+    "s": 1257,
+    "name": "bounded",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 0,
+    "fam": "grid",
+    "n": 1369,
+    "m": 3221,
+    "s": 1257,
+    "name": "noprune",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 2,
+    "fam": "rand2",
+    "n": 4791,
+    "m": 9582,
+    "s": 3738,
+    "name": "default",
+    "err": null,
+    "v": 3
+   },
+   {
+    "i": 2,
+    "fam": "rand2",
+    "n": 4791,
+    "m": 9582,
+    "s": 3738,
+    "name": "bounded",
+    "err": null,
+    "v": 3
+   }
+  ]
+ },
+ "dijkstraVsLexsp": {
+  "graphs": 1000,
+  "mismatches": 0
+ },
+ "mutate": "noW",
+ "coverage": {
+  "partial": 1574062,
+  "splits": 2415596,
+  "prepended": 4090591,
+  "pruned": 248511,
+  "fpEarly": 96814,
+  "pivots": 108274,
+  "bpMulti": 19438,
+  "pullSelect": 1509830
+ },
+ "node": "v24.16.0",
+ "finishedAt": "2026-11-28T17:25:40.725Z"
+}

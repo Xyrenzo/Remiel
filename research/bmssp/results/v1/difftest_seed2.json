@@ -1,0 +1,63 @@
+{
+ "seed": 2,
+ "partA": {
+  "graphs": 6000,
+  "runs": 42000,
+  "mismatches": 0,
+  "treeViolations": 0,
+  "byClass": {
+   "tie": 1000,
+   "zero": 1000,
+   "allzero": 1000,
+   "pow2": 1000,
+   "dec": 1000,
+   "wide": 1000
+  },
+  "byConfig": {
+   "default": 6000,
+   "cfg": 6000,
+   "cd": 6000,
+   "cd-cfg": 6000,
+   "bounded": 6000,
+   "bounded-cfg": 6000,
+   "cd-bounded": 6000
+  },
+  "maxLevels": 12,
+  "unreachable": 88001,
+  "examples": []
+ },
+ "partB": {
+  "graphs": 600,
+  "runs": 3000,
+  "mismatches": 0,
+  "byFamily": {
+   "grid": 67,
+   "rand1": 67,
+   "rand2": 67,
+   "rand4": 67,
+   "rand8": 67,
+   "rand16": 67,
+   "sf": 66,
+   "gridtime": 66,
+   "randtie": 66
+  },
+  "examples": []
+ },
+ "dijkstraVsLexsp": {
+  "graphs": 6000,
+  "mismatches": 0
+ },
+ "mutate": "",
+ "coverage": {
+  "partial": 8689291,
+  "splits": 12476343,
+  "prepended": 23376726,
+  "pruned": 1416836,
+  "fpEarly": 556634,
+  "pivots": 763669,
+  "bpMulti": 103988,
+  "pullSelect": 8386204
+ },
+ "node": "v24.16.0",
+ "finishedAt": "2026-11-28T17:18:28.989Z"
+}

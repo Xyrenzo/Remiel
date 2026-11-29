@@ -1,0 +1,12 @@
+S=224 n=50176 T=15min reached~17 mism=0 dijkstra-bounded 0.12ms | dijkstra-lazy 0.04ms | bmssp 0.71ms | bmssp-cd 3.04ms | r3-timeBoundedReach 0.30ms
+S=224 n=50176 T=30min reached~61 mism=0 dijkstra-bounded 0.13ms | dijkstra-lazy 0.02ms | bmssp 0.71ms | bmssp-cd 4.10ms | r3-timeBoundedReach 0.25ms
+S=224 n=50176 T=60min reached~241.5 mism=0 dijkstra-bounded 0.16ms | dijkstra-lazy 0.05ms | bmssp 0.94ms | bmssp-cd 3.89ms | r3-timeBoundedReach 0.29ms
+S=224 n=50176 T=120min reached~1099.5 mism=0 dijkstra-bounded 0.29ms | dijkstra-lazy 0.15ms | bmssp 2.98ms | bmssp-cd 11.29ms | r3-timeBoundedReach 0.35ms
+S=316 n=99856 T=15min reached~18 mism=0 dijkstra-bounded 0.11ms | dijkstra-lazy 0.01ms | bmssp 0.79ms | bmssp-cd 4.58ms | r3-timeBoundedReach 0.37ms
+S=316 n=99856 T=30min reached~64.5 mism=0 dijkstra-bounded 0.12ms | dijkstra-lazy 0.02ms | bmssp 0.82ms | bmssp-cd 4.35ms | r3-timeBoundedReach 0.43ms
+S=316 n=99856 T=60min reached~297 mism=0 dijkstra-bounded 0.15ms | dijkstra-lazy 0.05ms | bmssp 1.15ms | bmssp-cd 5.19ms | r3-timeBoundedReach 0.46ms
+S=316 n=99856 T=120min reached~1285 mism=0 dijkstra-bounded 0.26ms | dijkstra-lazy 0.17ms | bmssp 2.52ms | bmssp-cd 12.28ms | r3-timeBoundedReach 0.38ms
+S=1000 n=1000000 T=15min reached~18.5 mism=0 dijkstra-bounded 0.98ms | dijkstra-lazy 0.06ms | bmssp 9.11ms | bmssp-cd 49.85ms | r3-timeBoundedReach 3.66ms
+S=1000 n=1000000 T=30min reached~66.5 mism=0 dijkstra-bounded 0.97ms | dijkstra-lazy 0.06ms | bmssp 7.16ms | bmssp-cd 43.79ms | r3-timeBoundedReach 3.46ms
+S=1000 n=1000000 T=60min reached~265 mism=0 dijkstra-bounded 1.03ms | dijkstra-lazy 0.13ms | bmssp 8.69ms | bmssp-cd 45.90ms | r3-timeBoundedReach 3.77ms
+S=1000 n=1000000 T=120min reached~1288.5 mism=0 dijkstra-bounded 1.42ms | dijkstra-lazy 0.44ms | bmssp 13.64ms | bmssp-cd 72.06ms | r3-timeBoundedReach 4.23ms

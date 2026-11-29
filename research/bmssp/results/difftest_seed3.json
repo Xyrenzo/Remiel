@@ -1,0 +1,68 @@
+{
+ "seed": 3,
+ "partA": {
+  "graphs": 6000,
+  "runs": 42000,
+  "mismatches": 0,
+  "treeViolations": 0,
+  "byClass": {
+   "tie": 1000,
+   "zero": 1000,
+   "allzero": 1000,
+   "pow2": 1000,
+   "dec": 1000,
+   "wide": 1000
+  },
+  "byConfig": {
+   "default": 6000,
+   "cfg": 6000,
+   "cd": 6000,
+   "cd-cfg": 6000,
+   "bounded": 6000,
+   "bounded-cfg": 6000,
+   "cd-bounded": 6000
+  },
+  "maxLevels": 12,
+  "unreachable": 89646,
+  "examples": []
+ },
+ "partB": {
+  "graphs": 600,
+  "runs": 3000,
+  "mismatches": 0,
+  "byFamily": {
+   "grid": 67,
+   "rand1": 67,
+   "rand2": 67,
+   "rand4": 67,
+   "rand8": 67,
+   "rand16": 67,
+   "sf": 66,
+   "gridtime": 66,
+   "randtie": 66
+  },
+  "examples": []
+ },
+ "dijkstraVsLexsp": {
+  "graphs": 6000,
+  "mismatches": 0,
+  "radixMismatches": 0
+ },
+ "mutate": "",
+ "coverage": {
+  "partial": 9750284,
+  "splits": 13612776,
+  "prepended": 26263019,
+  "pruned": 1612290,
+  "fpEarly": 556884,
+  "pivots": 767269,
+  "bpMulti": 103921,
+  "pullSelect": 9449862
+ },
+ "cdCheck": {
+  "graphs": 6600,
+  "violations": 0
+ },
+ "node": "v24.16.0",
+ "finishedAt": "2026-11-29T08:46:53.644Z"
+}

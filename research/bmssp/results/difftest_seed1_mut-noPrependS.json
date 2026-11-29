@@ -1,0 +1,185 @@
+{
+ "seed": 1,
+ "partA": {
+  "graphs": 1000,
+  "runs": 7000,
+  "mismatches": 1259,
+  "treeViolations": 0,
+  "byClass": {
+   "tie": 167,
+   "zero": 167,
+   "allzero": 167,
+   "pow2": 167,
+   "dec": 166,
+   "wide": 166
+  },
+  "byConfig": {
+   "default": 1000,
+   "cfg": 1000,
+   "cd": 1000,
+   "cd-cfg": 1000,
+   "bounded": 1000,
+   "bounded-cfg": 1000,
+   "cd-bounded": 1000
+  },
+  "maxLevels": 12,
+  "unreachable": 15260,
+  "examples": [
+   {
+    "it": 3,
+    "cls": "pow2",
+    "n": 24,
+    "m": 109,
+    "s": 13,
+    "name": "cd",
+    "B": null,
+    "err": null,
+    "v": 0,
+    "got": 18,
+    "want": 8,
+    "edges": "omitted"
+   },
+   {
+    "it": 3,
+    "cls": "pow2",
+    "n": 24,
+    "m": 109,
+    "s": 13,
+    "name": "cd-cfg:{\"k\":2,\"t\":1,\"pruneComplete\":false}",
+    "B": null,
+    "err": null,
+    "v": 0,
+    "got": 18,
+    "want": 8,
+    "edges": "omitted"
+   },
+   {
+    "it": 3,
+    "cls": "pow2",
+    "n": 24,
+    "m": 109,
+    "s": 13,
+    "name": "cd-bounded",
+    "B": 5,
+    "err": null,
+    "v": 2,
+    "got": 4,
+    "want": 3,
+    "edges": "omitted"
+   },
+   {
+    "it": 4,
+    "cls": "dec",
+    "n": 17,
+    "m": 56,
+    "s": 4,
+    "name": "cd",
+    "B": null,
+    "err": null,
+    "v": 1,
+    "got": 2800000000,
+    "want": 2000000000,
+    "edges": "omitted"
+   },
+   {
+    "it": 4,
+    "cls": "dec",
+    "n": 17,
+    "m": 56,
+    "s": 4,
+    "name": "cd-cfg:{\"k\":1,\"t\":1}",
+    "B": null,
+    "err": null,
+    "v": 1,
+    "got": null,
+    "want": 2000000000,
+    "edges": "omitted"
+   }
+  ]
+ },
+ "partB": {
+  "graphs": 100,
+  "runs": 500,
+  "mismatches": 190,
+  "byFamily": {
+   "grid": 12,
+   "rand1": 11,
+   "rand2": 11,
+   "rand4": 11,
+   "rand8": 11,
+   "rand16": 11,
+   "sf": 11,
+   "gridtime": 11,
+   "randtie": 11
+  },
+  "examples": [
+   {
+    "i": 0,
+    "fam": "grid",
+    "n": 1369,
+    "m": 3221,
+    "s": 1257,
+    "name": "cd",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 0,
+    "fam": "grid",
+    "n": 1369,
+    "m": 3221,
+    "s": 1257,
+    "name": "cd-bounded",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 2,
+    "fam": "rand2",
+    "n": 4791,
+    "m": 9582,
+    "s": 3738,
+    "name": "cd",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 2,
+    "fam": "rand2",
+    "n": 4791,
+    "m": 9582,
+    "s": 3738,
+    "name": "cd-bounded",
+    "err": null,
+    "v": 0
+   },
+   {
+    "i": 3,
+    "fam": "rand4",
+    "n": 3763,
+    "m": 15052,
+    "s": 3102,
+    "name": "cd",
+    "err": null,
+    "v": 1
+   }
+  ]
+ },
+ "dijkstraVsLexsp": {
+  "graphs": 1000,
+  "mismatches": 0
+ },
+ "mutate": "noPrependS",
+ "coverage": {
+  "partial": 422915,
+  "splits": 857092,
+  "prepended": 952742,
+  "pruned": 11194,
+  "fpEarly": 50163,
+  "pivots": 74615,
+  "bpMulti": 18428,
+  "pullSelect": 399202
+ },
+ "node": "v24.16.0",
+ "finishedAt": "2026-11-28T17:25:33.205Z"
+}
