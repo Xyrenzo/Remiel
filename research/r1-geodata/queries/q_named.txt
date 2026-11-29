@@ -1,0 +1,7 @@
+[out:json][timeout:180];
+area(3600215686)->.r;
+(
+nwr(area.r)["name"~"Бозжыр|Бозжир|Bozzhyr|Bozjyr|Boszhir|Тұзбайыр|Тузбаир|Тузбайыр|Tuzbair|Бекет|Beket|Шақпақ|Шакпак|Shakpak|Shaqpaq|Шопан|Shopan|Қараман|Караман|Karaman|Сұлтан.?Епе|Султан.?Епе|Sultan.?Epe|Қарақия|Карагие|Карагия|Karagiye|Қарынжарық|Карынжарык|Karynzharyk|Шерқала|Шеркала|Sherkala|Торыш|Torysh|Үстірт|Устюрт|Ustyurt|Ustirt|Айрақты|Айракты|Airakty|Ақмыш|Акмыш|Бокты|Бөкті|Boktу|Жыгылган|Жығылған|Zhygylgan",i];
+nwr(area.r)["name:en"~"Bozzhyra|Bozjyra|Tuzbair|Beket|Shakpak|Shopan|Karaman|Sultan Epe|Karagiye|Karynzharyk|Sherkala|Torysh|Ustyurt|Airakty|Zhygylgan",i];
+);
+out tags center;

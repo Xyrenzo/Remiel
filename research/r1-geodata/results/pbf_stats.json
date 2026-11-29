@@ -1,0 +1,3024 @@
+{
+ "boundary_bounds": [
+  49.8082944,
+  41.246392,
+  56.7441058,
+  46.5201311
+ ],
+ "highway_km": {
+  "track": 13440.0,
+  "service": 4998.6,
+  "residential": 2520.0,
+  "unclassified": 2477.1,
+  "tertiary": 1334.4,
+  "trunk": 1011.9,
+  "secondary": 500.6,
+  "primary": 317.2,
+  "other": 286.0,
+  "path": 207.0,
+  "trunk_link": 9.2,
+  "primary_link": 2.6,
+  "secondary_link": 1.2,
+  "tertiary_link": 0.9
+ },
+ "highway_count": {
+  "service": 12418,
+  "residential": 5015,
+  "track": 4140,
+  "other": 1703,
+  "tertiary": 576,
+  "unclassified": 574,
+  "secondary": 327,
+  "path": 239,
+  "trunk": 157,
+  "trunk_link": 65,
+  "primary": 63,
+  "secondary_link": 28,
+  "primary_link": 27,
+  "tertiary_link": 18
+ },
+ "surface_km_all_highways": {
+  "<none>": 21388.4,
+  "asphalt": 2360.2,
+  "ground": 1178.6,
+  "unpaved": 972.5,
+  "sand": 517.2,
+  "compacted": 330.8,
+  "dirt": 183.1,
+  "gravel": 140.1,
+  "paved": 30.8,
+  "paving_stones": 1.4,
+  "concrete": 1.3,
+  "mud": 1.0,
+  "dirt/sand": 0.5,
+  "rock": 0.5,
+  "grass": 0.2,
+  "sett": 0.1
+ },
+ "tracktype_km_all": {
+  "<none>": 25113.3,
+  "grade4": 823.5,
+  "grade3": 659.4,
+  "grade5": 413.1,
+  "grade2": 97.2,
+  "grade1": 0.2
+ },
+ "smoothness_km_all": {
+  "<none>": 24493.7,
+  "good": 714.9,
+  "excellent": 579.0,
+  "intermediate": 371.1,
+  "very_bad": 336.8,
+  "bad": 299.0,
+  "horrible": 267.4,
+  "impassable": 38.2,
+  "very_horrible": 6.8
+ },
+ "track_surface_km": {
+  "<none>": 11940.0,
+  "ground": 711.2,
+  "sand": 494.7,
+  "dirt": 166.3,
+  "unpaved": 99.3,
+  "compacted": 23.4,
+  "gravel": 2.1,
+  "paved": 1.6,
+  "mud": 1.0,
+  "grass": 0.2,
+  "rock": 0.1,
+  "asphalt": 0.1
+ },
+ "track_tracktype_km": {
+  "<none>": 11542.6,
+  "grade4": 758.6,
+  "grade3": 658.5,
+  "grade5": 400.5,
+  "grade2": 79.6,
+  "grade1": 0.2
+ },
+ "hw_surface_tagged_km": {
+  "track|surface=no": 11940.0,
+  "service|surface=no": 4673.1,
+  "residential|surface=no": 2347.8,
+  "track|surface=yes": 1500.0,
+  "unclassified|surface=no": 1380.7,
+  "unclassified|surface=yes": 1096.4,
+  "trunk|surface=yes": 1001.7,
+  "tertiary|surface=yes": 847.6,
+  "tertiary|surface=no": 486.8,
+  "secondary|surface=yes": 414.6,
+  "service|surface=yes": 325.5,
+  "primary|surface=yes": 291.7,
+  "other|surface=no": 248.3,
+  "path|surface=no": 179.2,
+  "residential|surface=yes": 172.2,
+  "secondary|surface=no": 86.0,
+  "other|surface=yes": 37.7,
+  "path|surface=yes": 27.7,
+  "primary|surface=no": 25.5,
+  "trunk|surface=no": 10.1,
+  "trunk_link|surface=no": 7.2,
+  "trunk_link|surface=yes": 2.0,
+  "primary_link|surface=no": 1.8,
+  "secondary_link|surface=no": 1.1,
+  "primary_link|surface=yes": 0.9,
+  "tertiary_link|surface=no": 0.8,
+  "tertiary_link|surface=yes": 0.1,
+  "secondary_link|surface=yes": 0.1
+ },
+ "features": {
+  "barrier=fence": 836,
+  "cliff_ways": 396,
+  "barrier=wall": 393
+ },
+ "feature_km": {
+  "cliff": 1108.6,
+  "ridge": 287.6,
+  "embankment": 0.4
+ },
+ "emergency_nodes": {
+  "fire_hydrant": 253
+ },
+ "wetland_types_ways": {
+  "tidalflat": 2,
+  "<none>": 11,
+  "saltmarsh": 2,
+  "wet_meadow": 1
+ },
+ "comm_towers_nodes": {
+  "tower/communication": 16,
+  "mast/communication": 9
+ },
+ "fuel": [
+  {
+   "id": "n1285712731",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.1800694,
+   "lat": 45.3401752
+  },
+  {
+   "id": "n1285712804",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.1857665,
+   "lat": 45.3338567
+  },
+  {
+   "id": "n1285712813",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.1809917,
+   "lat": 45.3390947
+  },
+  {
+   "id": "n2331983780",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.6762244,
+   "lat": 43.1858542
+  },
+  {
+   "id": "n2362018783",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 52.167228,
+   "lat": 44.1237246
+  },
+  {
+   "id": "n2678737450",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 55.1558574,
+   "lat": 45.3064965
+  },
+  {
+   "id": "n2698040947",
+   "name": "КазМунайГаз АГЗС Таучик",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 51.4192952,
+   "lat": 44.2982586
+  },
+  {
+   "id": "n2698219705",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 50.2731614,
+   "lat": 44.5091099
+  },
+  {
+   "id": "n2749434725",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 50.2629213,
+   "lat": 44.5244469
+  },
+  {
+   "id": "n2749443505",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 50.2637163,
+   "lat": 44.519936
+  },
+  {
+   "id": "n2929076347",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 51.1680508,
+   "lat": 43.6470482
+  },
+  {
+   "id": "n3357267976",
+   "name": "КазМунайГаз АГЗС Оркен",
+   "brand": "ҚазМұнайГаз",
+   "opening_hours": "24/7",
+   "lon": 52.8435432,
+   "lat": 43.3422423
+  },
+  {
+   "id": "n3357271883",
+   "name": "АГЗС",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.8431144,
+   "lat": 43.3426995
+  },
+  {
+   "id": "n3725708860",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.1628395,
+   "lat": 44.1263501
+  },
+  {
+   "id": "n3725708864",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.1618467,
+   "lat": 44.1271449
+  },
+  {
+   "id": "n3814838091",
+   "name": "Bek Oil",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.7374937,
+   "lat": 45.0361062
+  },
+  {
+   "id": "n3814838092",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.0584334,
+   "lat": 45.4676669
+  },
+  {
+   "id": "n3814838093",
+   "name": "Гелиос",
+   "brand": "Гелиос",
+   "opening_hours": null,
+   "lon": 55.1779311,
+   "lat": 45.3400906
+  },
+  {
+   "id": "n4052423761",
+   "name": "СУВГ газовая заправка",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 52.1858847,
+   "lat": 44.1426265
+  },
+  {
+   "id": "n4052432422",
+   "name": "КазМунайГаз АГЗС Жетыбай",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 52.0808628,
+   "lat": 43.5184507
+  },
+  {
+   "id": "n4052441668",
+   "name": "КазМунайГаз АГЗС Западная",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 52.8119566,
+   "lat": 43.3517535
+  },
+  {
+   "id": "n4052441669",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 52.8731947,
+   "lat": 43.3576764
+  },
+  {
+   "id": "n4052497290",
+   "name": "КазМунайГаз АГЗС",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 51.2190677,
+   "lat": 43.6379678
+  },
+  {
+   "id": "n4052497291",
+   "name": "КазМунайГаз АГЗС промзона",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 51.2631978,
+   "lat": 43.6388212
+  },
+  {
+   "id": "n4052497292",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 51.1635111,
+   "lat": 43.652905
+  },
+  {
+   "id": "n4052497293",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 51.1822611,
+   "lat": 43.6605101
+  },
+  {
+   "id": "n4052497296",
+   "name": "КазМунайГаз АГЗС",
+   "brand": "КазМунайГаз",
+   "opening_hours": "24/7",
+   "lon": 51.2457249,
+   "lat": 43.6699059
+  },
+  {
+   "id": "n4065798218",
+   "name": "LPG Trade",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.2291139,
+   "lat": 43.6341572
+  },
+  {
+   "id": "n4065798230",
+   "name": "Нурас",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.2383246,
+   "lat": 43.6885699
+  },
+  {
+   "id": "n4350620092",
+   "name": "Ат Булак",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.3136903,
+   "lat": 43.6833981
+  },
+  {
+   "id": "n4502967191",
+   "name": "Агзс",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.1569201,
+   "lat": 43.6707391
+  },
+  {
+   "id": "n4503037989",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.1737419,
+   "lat": 43.6650454
+  },
+  {
+   "id": "n4513310489",
+   "name": "АГЗС Аргынбай",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.185425,
+   "lat": 43.6621895
+  },
+  {
+   "id": "n4533461774",
+   "name": "Гелиос",
+   "brand": "Helios",
+   "opening_hours": "24/7",
+   "lon": 51.1711678,
+   "lat": 43.6555537
+  },
+  {
+   "id": "n4547917589",
+   "name": "БарсОйл",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.1547115,
+   "lat": 43.6666089
+  },
+  {
+   "id": "n4565172097",
+   "name": "Қазмұнайгаз",
+   "brand": null,
+   "opening_hours": "24/7",
+   "lon": 51.420812,
+   "lat": 44.2984049
+  },
+  {
+   "id": "n4756092127",
+   "name": "АГЗС КазМунайГаз",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.2376915,
+   "lat": 43.6888742
+  },
+  {
+   "id": "n5858820985",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 54.4657582,
+   "lat": 46.1841244
+  },
+  {
+   "id": "n5983762400",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 51.6747102,
+   "lat": 43.204231
+  },
+  {
+   "id": "n6533257889",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.8710914,
+   "lat": 43.3575017
+  },
+  {
+   "id": "n6533257890",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.8679711,
+   "lat": 43.3575331
+  },
+  {
+   "id": "n6533257892",
+   "name": "Ер косаи",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.8542453,
+   "lat": 43.3574611
+  },
+  {
+   "id": "n6533263186",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 52.8741904,
+   "lat": 43.3576642
+  },
+  {
+   "id": "n10792604478",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 55.1735117,
+   "lat": 45.3471649
+  },
+  {
+   "id": "n11259474201",
+   "name": "Sinooil",
+   "brand": "Sinooil",
+   "opening_hours": "24/7",
+   "lon": 51.2476909,
+   "lat": 43.6983946
+  },
+  {
+   "id": "n11259474211",
+   "name": "Sinooil",
+   "brand": "Sinooil",
+   "opening_hours": "24/7",
+   "lon": 55.1787685,
+   "lat": 45.3424937
+  },
+  {
+   "id": "n11259474233",
+   "name": "Sinooil",
+   "brand": "Sinooil",
+   "opening_hours": "24/7",
+   "lon": 51.2477606,
+   "lat": 43.6985032
+  },
+  {
+   "id": "n11292691631",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 53.3790625,
+   "lat": 43.3720292
+  },
+  {
+   "id": "n12688098002",
+   "name": null,
+   "brand": null,
+   "opening_hours": null,
+   "lon": 54.8101317,
+   "lat": 45.7574495
+  },
+  {
+   "id": "n12730311451",
+   "name": "Кызыл-Сай",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 53.0159931,
+   "lat": 43.435011
+  },
+  {
+   "id": "n12964362472",
+   "name": "Qazaq Oil",
+   "brand": null,
+   "opening_hours": "Mo-Su 00:05-23:50",
+   "lon": 51.2517276,
+   "lat": 43.6693636
+  },
+  {
+   "id": "n14349882158",
+   "name": "PromGaz",
+   "brand": null,
+   "opening_hours": null,
+   "lon": 55.1576149,
+   "lat": 45.362414
+  },
+  {
+   "id": "w295249190",
+   "name": "KICOM",
+   "brand": null,
+   "lon": 51.1831417,
+   "lat": 43.6871994
+  },
+  {
+   "id": "w295249191",
+   "name": null,
+   "brand": null,
+   "lon": 51.1867987,
+   "lat": 43.6903254
+  },
+  {
+   "id": "w328907045",
+   "name": "Газ заправка",
+   "brand": null,
+   "lon": 52.8432995,
+   "lat": 43.3426543
+  },
+  {
+   "id": "w328915129",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "lon": 51.1551471,
+   "lat": 43.6635317
+  },
+  {
+   "id": "w359633158",
+   "name": "Заправка в Жаноазене",
+   "brand": null,
+   "lon": 52.8342123,
+   "lat": 43.3531489
+  },
+  {
+   "id": "w359633634",
+   "name": "Sinooil",
+   "brand": null,
+   "lon": 52.8153248,
+   "lat": 43.3520001
+  },
+  {
+   "id": "w359634000",
+   "name": "Helios",
+   "brand": "Helios",
+   "lon": 52.1026177,
+   "lat": 43.5127722
+  },
+  {
+   "id": "w366291052",
+   "name": null,
+   "brand": null,
+   "lon": 55.1934121,
+   "lat": 45.3240102
+  },
+  {
+   "id": "w366291053",
+   "name": null,
+   "brand": null,
+   "lon": 55.2005375,
+   "lat": 45.3152679
+  },
+  {
+   "id": "w399616945",
+   "name": "Гелиос",
+   "brand": null,
+   "lon": 51.2274003,
+   "lat": 43.6348344
+  },
+  {
+   "id": "w399621113",
+   "name": "Gas Station Aktau",
+   "brand": null,
+   "lon": 51.2413311,
+   "lat": 43.6699502
+  },
+  {
+   "id": "w400230743",
+   "name": "Гелиос",
+   "brand": null,
+   "lon": 51.1713467,
+   "lat": 43.6554737
+  },
+  {
+   "id": "w400230747",
+   "name": "Гелиос",
+   "brand": "Гелиос",
+   "lon": 51.1735505,
+   "lat": 43.6664499
+  },
+  {
+   "id": "w400230754",
+   "name": "Синойл",
+   "brand": "Sinooil",
+   "lon": 51.1872834,
+   "lat": 43.6950353
+  },
+  {
+   "id": "w413171068",
+   "name": "Гелиос",
+   "brand": null,
+   "lon": 51.1852761,
+   "lat": 43.6973813
+  },
+  {
+   "id": "w413171115",
+   "name": "Сункар",
+   "brand": null,
+   "lon": 51.1729927,
+   "lat": 43.6610928
+  },
+  {
+   "id": "w414848780",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "lon": 51.1822755,
+   "lat": 43.6604119
+  },
+  {
+   "id": "w415300154",
+   "name": null,
+   "brand": null,
+   "lon": 51.3174353,
+   "lat": 43.6777332
+  },
+  {
+   "id": "w418959242",
+   "name": "Qazaq Oil",
+   "brand": "Qazaq Oil",
+   "lon": 51.1708868,
+   "lat": 43.6668994
+  },
+  {
+   "id": "w419217677",
+   "name": "Sinooil",
+   "brand": "Sinooil",
+   "lon": 51.1885769,
+   "lat": 43.6626494
+  },
+  {
+   "id": "w419472018",
+   "name": "Qazaq Oil",
+   "brand": "ҚазМұнайГаз",
+   "lon": 51.2189126,
+   "lat": 43.6179956
+  },
+  {
+   "id": "w421988161",
+   "name": null,
+   "brand": null,
+   "lon": 51.1904401,
+   "lat": 43.6652598
+  },
+  {
+   "id": "w492257789",
+   "name": "газ",
+   "brand": null,
+   "lon": 52.1387492,
+   "lat": 44.1386902
+  },
+  {
+   "id": "w547209411",
+   "name": "Sinooil",
+   "brand": null,
+   "lon": 51.2441013,
+   "lat": 43.6698802
+  },
+  {
+   "id": "w738370483",
+   "name": null,
+   "brand": null,
+   "lon": 52.8339029,
+   "lat": 43.3490585
+  },
+  {
+   "id": "w773682044",
+   "name": "Гелиос",
+   "brand": "Гелиос",
+   "lon": 51.1969903,
+   "lat": 43.6856229
+  },
+  {
+   "id": "w785756842",
+   "name": null,
+   "brand": null,
+   "lon": 51.0634051,
+   "lat": 43.7890544
+  },
+  {
+   "id": "w826244909",
+   "name": null,
+   "brand": null,
+   "lon": 52.8434601,
+   "lat": 43.3421745
+  },
+  {
+   "id": "w828435582",
+   "name": null,
+   "brand": null,
+   "lon": 51.6748638,
+   "lat": 43.1978833
+  },
+  {
+   "id": "w1018568887",
+   "name": null,
+   "brand": null,
+   "lon": 55.1596689,
+   "lat": 45.3601468
+  },
+  {
+   "id": "w1068828447",
+   "name": null,
+   "brand": null,
+   "lon": 53.5628543,
+   "lat": 44.3145952
+  },
+  {
+   "id": "w1214131628",
+   "name": null,
+   "brand": null,
+   "lon": 55.1780246,
+   "lat": 45.3399997
+  },
+  {
+   "id": "w1218753570",
+   "name": null,
+   "brand": null,
+   "lon": 53.3760116,
+   "lat": 43.3728522
+  },
+  {
+   "id": "w1245979610",
+   "name": null,
+   "brand": null,
+   "lon": 54.4531506,
+   "lat": 46.1950096
+  },
+  {
+   "id": "w1448694984",
+   "name": null,
+   "brand": null,
+   "lon": 52.901228,
+   "lat": 43.3587588
+  },
+  {
+   "id": "w1574982775",
+   "name": "Prins Gaz",
+   "brand": null,
+   "lon": 51.1777562,
+   "lat": 43.7020915
+  },
+  {
+   "id": "w1574982776",
+   "name": null,
+   "brand": "АГЗС Кездесу",
+   "lon": 51.1779048,
+   "lat": 43.7022302
+  }
+ ],
+ "named": [
+  {
+   "osm": "n253063867",
+   "name": "Жаңаөзен",
+   "name:en": "Jañaözen",
+   "name:kk": "Жаңаөзен",
+   "name:ru": "Жанаозен",
+   "tags": {
+    "place": "city",
+    "wikidata": "Q1000852",
+    "wikipedia": "kk:Жаңаөзен",
+    "website": "http://www.zhanauzen.kz/"
+   },
+   "lon": 52.8556219,
+   "lat": 43.3381034
+  },
+  {
+   "osm": "n253076445",
+   "name": "Жаңаөзен әуежайы",
+   "name:en": "Zhanaozen Airport",
+   "name:kk": "Жаңаөзен әуежайы",
+   "name:ru": "аэропорт Жанаозен",
+   "tags": {
+    "wikidata": "Q4178066",
+    "wikipedia": "kk:Жаңаөзен әуежайы"
+   },
+   "lon": 52.9256054,
+   "lat": 43.3489778
+  },
+  {
+   "osm": "n253983700",
+   "name": "Бейнеу",
+   "name:en": "Beineu",
+   "name:kk": "Бейнеу",
+   "name:ru": "Бейнеу",
+   "tags": {
+    "place": "town",
+    "wikidata": "Q650715",
+    "wikipedia": "kk:Бейнеу"
+   },
+   "lon": 55.186226,
+   "lat": 45.321377
+  },
+  {
+   "osm": "n476263135",
+   "name": "Шетпе",
+   "name:en": "Şetpe",
+   "name:kk": "Шетпе",
+   "name:ru": "Шетпе",
+   "tags": {
+    "place": "town",
+    "wikidata": "Q4523462",
+    "wikipedia": "ru:Шетпе"
+   },
+   "lon": 52.1556413,
+   "lat": 44.1413139
+  },
+  {
+   "osm": "n639638361",
+   "name": "Бейнеу",
+   "name:en": "Beyneu",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1967325,
+   "lat": 45.322195
+  },
+  {
+   "osm": "n1042046345",
+   "name": "Shetpe Southeast Airport",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.2765007,
+   "lat": 44.0685997
+  },
+  {
+   "osm": "n2406784273",
+   "name": "Шетпе",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1676991,
+   "lat": 44.1382033
+  },
+  {
+   "osm": "n3016355999",
+   "name": "Бекет № 10",
+   "name:en": "Siding № 10",
+   "name:kk": "Бекет № 10",
+   "name:ru": "Разъезд № 10-Г",
+   "tags": {},
+   "lon": 52.9472117,
+   "lat": 44.1602062
+  },
+  {
+   "osm": "n3357640682",
+   "name": "Шерқала",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "tourism": "motel"
+   },
+   "lon": 52.8510726,
+   "lat": 43.3333239
+  },
+  {
+   "osm": "n3362827485",
+   "name": "Macarons.Zhanaozen",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.8507147,
+   "lat": 43.3384971
+  },
+  {
+   "osm": "n3541322553",
+   "name": "Сенек",
+   "name:en": "Senek",
+   "name:kk": "Сенек",
+   "name:ru": "Сенек",
+   "tags": {
+    "place": "village",
+    "wikidata": "Q4416130",
+    "wikipedia": "kk:Сенек"
+   },
+   "lon": 53.388226,
+   "lat": 43.364754
+  },
+  {
+   "osm": "n3725910223",
+   "name": "Шеркала",
+   "name:en": "Sherkala",
+   "name:kk": "Шерқала",
+   "name:ru": "Шеркала",
+   "tags": {
+    "natural": "peak",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0062548,
+   "lat": 44.2548095
+  },
+  {
+   "osm": "n3730534893",
+   "name": "Старый Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+   },
+   "lon": 55.1087926,
+   "lat": 45.1845535
+  },
+  {
+   "osm": "n3751195748",
+   "name": "Шопан Ата",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "place": "locality"
+   },
+   "lon": 53.3903364,
+   "lat": 43.54925
+  },
+  {
+   "osm": "n3785014848",
+   "name": "Бекет № 2",
+   "name:en": "Siding № 2",
+   "name:kk": "Бекет № 2",
+   "name:ru": "Разъезд №2-Г",
+   "tags": {},
+   "lon": 54.8075796,
+   "lat": 44.9542453
+  },
+  {
+   "osm": "n3785019403",
+   "name": "Бекет № 1",
+   "name:en": "Siding № 1",
+   "name:kk": "Бекет № 1",
+   "name:ru": "Разъезд № 1",
+   "tags": {},
+   "lon": 55.0482961,
+   "lat": 45.0788563
+  },
+  {
+   "osm": "n3785023818",
+   "name": "Устюрт",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Устюрт",
+   "tags": {},
+   "lon": 54.5442933,
+   "lat": 44.8338236
+  },
+  {
+   "osm": "n3785026318",
+   "name": "Бекет № 6",
+   "name:en": "Siding № 6",
+   "name:kk": "Бекет № 6",
+   "name:ru": "Разъезд № 6-Г",
+   "tags": {},
+   "lon": 54.0369517,
+   "lat": 44.5992193
+  },
+  {
+   "osm": "n4036867229",
+   "name": "Бекет № 10",
+   "name:en": "Siding № 10",
+   "name:kk": "Бекет № 10",
+   "name:ru": "Разъезд № 10-Г",
+   "tags": {},
+   "lon": 52.9472085,
+   "lat": 44.1601009
+  },
+  {
+   "osm": "n4064729697",
+   "name": "Бейнеу",
+   "name:en": "Beyneu",
+   "name:kk": null,
+   "name:ru": "Бейнеу",
+   "tags": {
+    "wikidata": "Q3457230"
+   },
+   "lon": 55.1966215,
+   "lat": 45.3221097
+  },
+  {
+   "osm": "n4164640493",
+   "name": "Айрақты",
+   "name:en": null,
+   "name:kk": "Айрақты",
+   "name:ru": "Айрақты",
+   "tags": {
+    "place": "neighbourhood"
+   },
+   "lon": 51.2860617,
+   "lat": 43.6860836
+  },
+  {
+   "osm": "n4282130412",
+   "name": "Бозжыра трактісі",
+   "name:en": null,
+   "name:kk": "Бозжыра трактісі",
+   "name:ru": "урочище Босжира",
+   "tags": {
+    "natural": "peak"
+   },
+   "lon": 54.1425867,
+   "lat": 43.4173442
+  },
+  {
+   "osm": "n4282143923",
+   "name": "Урочище Босжира",
+   "name:en": "Boszhira Tract",
+   "name:kk": null,
+   "name:ru": "Урочище Босжира",
+   "tags": {
+    "place": "locality"
+   },
+   "lon": 54.0770414,
+   "lat": 43.4045686
+  },
+  {
+   "osm": "n4565144491",
+   "name": "Бекет",
+   "name:en": null,
+   "name:kk": "Бекет",
+   "name:ru": null,
+   "tags": {
+    "highway": "bus_stop"
+   },
+   "lon": 51.16,
+   "lat": 43.6778265
+  },
+  {
+   "osm": "n4565165790",
+   "name": "Бекет",
+   "name:en": null,
+   "name:kk": "Бекет",
+   "name:ru": null,
+   "tags": {
+    "highway": "bus_stop"
+   },
+   "lon": 51.4215102,
+   "lat": 44.2979278
+  },
+  {
+   "osm": "n4693827695",
+   "name": "Шақпақ ата мешіті",
+   "name:en": "Shakpak Ata",
+   "name:kk": "Шақпақ ата мешіті",
+   "name:ru": "Шакпак-Ата",
+   "tags": {
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "religion": "muslim",
+    "wikidata": "Q12570052",
+    "wikipedia": "kk:Шақпақ ата мешіті"
+   },
+   "lon": 51.1389113,
+   "lat": 44.4334126
+  },
+  {
+   "osm": "n5139284549",
+   "name": "Ктайайракты",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "peak"
+   },
+   "lon": 52.126175,
+   "lat": 44.2374
+  },
+  {
+   "osm": "n5139284550",
+   "name": "Жайракты",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "peak"
+   },
+   "lon": 52.0880667,
+   "lat": 44.2355556
+  },
+  {
+   "osm": "n5169606743",
+   "name": "Тузбаир",
+   "name:en": null,
+   "name:kk": "Тұзбайьір",
+   "name:ru": null,
+   "tags": {
+    "natural": "peak"
+   },
+   "lon": 53.172258,
+   "lat": 44.0498268
+  },
+  {
+   "osm": "n5296126221",
+   "name": null,
+   "name:en": "Sultan upi",
+   "name:kk": null,
+   "name:ru": "Султан-Эпе",
+   "tags": {
+    "historic": "monument"
+   },
+   "lon": 51.0098044,
+   "lat": 44.471226
+  },
+  {
+   "osm": "n5471443421",
+   "name": null,
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Впадина Карагие (Батыр) (-132 м)",
+   "tags": {
+    "tourism": "attraction"
+   },
+   "lon": 51.7854,
+   "lat": 43.4041
+  },
+  {
+   "osm": "n5578705628",
+   "name": "Бейнеу жумыспен камту орталыгы",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Центр занятости населения",
+   "tags": {},
+   "lon": 55.1918455,
+   "lat": 45.324277
+  },
+  {
+   "osm": "n5579669779",
+   "name": "Бейнеу бөбекжайы",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "kindergarten"
+   },
+   "lon": 55.1959785,
+   "lat": 45.319062
+  },
+  {
+   "osm": "n5784029453",
+   "name": "Үстірт",
+   "name:en": "Ustyurt Plateau",
+   "name:kk": "Үстірт",
+   "name:ru": "Устюрт",
+   "tags": {
+    "natural": "plateau",
+    "wikidata": "Q913329",
+    "wikipedia": "ru:Устюрт"
+   },
+   "lon": 55.9,
+   "lat": 44.0
+  },
+  {
+   "osm": "n5912323460",
+   "name": "15 бекет",
+   "name:en": "15 beket",
+   "name:kk": "15 бекет",
+   "name:ru": "разъезд 15",
+   "tags": {
+    "place": "village"
+   },
+   "lon": 51.7506909,
+   "lat": 43.9796297
+  },
+  {
+   "osm": "n6458589385",
+   "name": "Вид на Тузбаир",
+   "name:en": null,
+   "name:kk": "сор Тұзбайьір",
+   "name:ru": "Вид на Тузбаир",
+   "tags": {
+    "tourism": "viewpoint"
+   },
+   "lon": 53.1585989,
+   "lat": 44.0472415
+  },
+  {
+   "osm": "n6511215955",
+   "name": "Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1533037,
+   "lat": 45.299026
+  },
+  {
+   "osm": "n6861329787",
+   "name": "Вид на Тузбаир",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Вид на Тузбаир",
+   "tags": {
+    "tourism": "viewpoint"
+   },
+   "lon": 53.1585929,
+   "lat": 44.0389112
+  },
+  {
+   "osm": "n7195503687",
+   "name": "Бекет № 7",
+   "name:en": "Siding № 7",
+   "name:kk": "Бекет № 7",
+   "name:ru": "Разъезд № 7",
+   "tags": {},
+   "lon": 53.6782788,
+   "lat": 44.4083268
+  },
+  {
+   "osm": "n7333171289",
+   "name": "Бекет-Ата",
+   "name:en": "Beket Ata underground mosque",
+   "name:kk": null,
+   "name:ru": "Подземная мечеть Бекет-Ата",
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim",
+    "wikidata": "Q25490231",
+    "wikipedia": "kk:Маңғыстау жер асты мешіті"
+   },
+   "lon": 54.0701597,
+   "lat": 43.5971341
+  },
+  {
+   "osm": "n7884329061",
+   "name": "Tupckaragan",
+   "name:en": null,
+   "name:kk": "Жоғарғы Түпқараған",
+   "name:ru": "ТЮБ-КАРАГАНСКИЙ ВЕРХНИЙ.ЗАДНИЙ",
+   "tags": {},
+   "lon": 50.3060746,
+   "lat": 44.6041983
+  },
+  {
+   "osm": "n7944295885",
+   "name": "Карынжарык",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Устюртский заповедник",
+   "tags": {
+    "tourism": "viewpoint"
+   },
+   "lon": 54.2956521,
+   "lat": 42.5965093
+  },
+  {
+   "osm": "n8458598397",
+   "name": "Түпқараған мүйісі",
+   "name:en": null,
+   "name:kk": "Түпқараған мүйісі",
+   "name:ru": "Мыс Тюб-Караган",
+   "tags": {
+    "natural": "cape"
+   },
+   "lon": 50.2294761,
+   "lat": 44.596734
+  },
+  {
+   "osm": "n8559121079",
+   "name": "Бекет № 2",
+   "name:en": "Siding № 2",
+   "name:kk": null,
+   "name:ru": "Разъезд № 2",
+   "tags": {},
+   "lon": 54.8073657,
+   "lat": 44.9544086
+  },
+  {
+   "osm": "n9171823171",
+   "name": "Султан-Эпе",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "spring"
+   },
+   "lon": 51.0146123,
+   "lat": 44.4743003
+  },
+  {
+   "osm": "n9171823173",
+   "name": "Султан-Эпе (верхний)",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "spring"
+   },
+   "lon": 51.010926,
+   "lat": 44.4717119
+  },
+  {
+   "osm": "n11657911605",
+   "name": "Торыш",
+   "name:en": null,
+   "name:kk": "Торыш",
+   "name:ru": "Торыш",
+   "tags": {
+    "place": "neighbourhood"
+   },
+   "lon": 51.6666198,
+   "lat": 44.3187821
+  },
+  {
+   "osm": "n11657911836",
+   "name": "Ескі Шетпе",
+   "name:en": "Eskı Şetpe",
+   "name:kk": "Ескі Шетпе",
+   "name:ru": "Старый Шетпе",
+   "tags": {
+    "place": "neighbourhood"
+   },
+   "lon": 52.120868,
+   "lat": 44.1440759
+  },
+  {
+   "osm": "n11772083289",
+   "name": "Сұлтан епе мешіті",
+   "name:en": "Sultan-Epe",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "religion": "muslim",
+    "wikidata": "Q12563915",
+    "wikipedia": "kk:Сұлтан епе жер асты мешіті"
+   },
+   "lon": 51.0122503,
+   "lat": 44.471376
+  },
+  {
+   "osm": "n11775547571",
+   "name": "Шопан ата мешіті",
+   "name:en": "Shopan Ata underground mosque",
+   "name:kk": null,
+   "name:ru": "Подземная мечеть Шопан Ата.",
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim",
+    "wikidata": "Q16431861",
+    "wikipedia": "kk:Шопан ата мешіті"
+   },
+   "lon": 53.3878591,
+   "lat": 43.548204
+  },
+  {
+   "osm": "n11782631569",
+   "name": "Қараман ата мешіті",
+   "name:en": "Karaman Ata",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim",
+    "wikidata": "Q12574605",
+    "wikipedia": "kk:Қараман ата жер асты мешіті"
+   },
+   "lon": 51.8727165,
+   "lat": 43.8998324
+  },
+  {
+   "osm": "n11787099369",
+   "name": "Вид на Тузбаир",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Вид на Тузбаир",
+   "tags": {
+    "tourism": "viewpoint"
+   },
+   "lon": 53.1575737,
+   "lat": 44.0377379
+  },
+  {
+   "osm": "n11824218491",
+   "name": "сор Тұзбайьір",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "tourism": "information"
+   },
+   "lon": 53.1583794,
+   "lat": 44.047191
+  },
+  {
+   "osm": "n11890689571",
+   "name": "Қарақия",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Впадина Карагие 132 м ниже уровня моря",
+   "tags": {
+    "tourism": "viewpoint"
+   },
+   "lon": 51.7973496,
+   "lat": 43.5692177
+  },
+  {
+   "osm": "n11911628588",
+   "name": "Бейнеу наны",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "opening_hours": "24/7"
+   },
+   "lon": 55.1891513,
+   "lat": 45.3306573
+  },
+  {
+   "osm": "n11968509469",
+   "name": null,
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Подземная мечеть Масат ата",
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+   },
+   "lon": 52.8822491,
+   "lat": 43.6933891
+  },
+  {
+   "osm": "n13288868997",
+   "name": "Zhanaozen Towers",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "residential"
+   },
+   "lon": 52.8587877,
+   "lat": 43.333833
+  },
+  {
+   "osm": "n13811335774",
+   "name": "Шерқала",
+   "name:en": "Şerqala",
+   "name:kk": "Шерқала",
+   "name:ru": "Шеркала",
+   "tags": {
+    "place": "neighbourhood"
+   },
+   "lon": 51.281115,
+   "lat": 43.6783276
+  },
+  {
+   "osm": "n13811335775",
+   "name": null,
+   "name:en": "Bozjyra",
+   "name:kk": "Бозжыра",
+   "name:ru": "Бозжыра",
+   "tags": {
+    "place": "neighbourhood"
+   },
+   "lon": 51.3009785,
+   "lat": 43.677284
+  },
+  {
+   "osm": "n13899618572",
+   "name": "Бейнеу",
+   "name:en": "Beyneu",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1968159,
+   "lat": 45.3222258
+  },
+  {
+   "osm": "w26396900",
+   "name": "Бейнеу",
+   "name:en": null,
+   "name:kk": "Бейнеу",
+   "name:ru": "Бейнеу",
+   "tags": {
+    "place": "village"
+   },
+   "lon": 55.1815102,
+   "lat": 45.2443229
+  },
+  {
+   "osm": "w39724254",
+   "name": "Border Mangystau - Karakiya",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative"
+   },
+   "lon": 54.9103556,
+   "lat": 44.326621
+  },
+  {
+   "osm": "w178310787",
+   "name": "Отдел по чрезвычайным ситуациям Тупкараганского района",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 50.2629659,
+   "lat": 44.521775
+  },
+  {
+   "osm": "w210978712",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0067333,
+   "lat": 44.2596445
+  },
+  {
+   "osm": "w227889971",
+   "name": "Детский сад Устюрт",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "kindergarten"
+   },
+   "lon": 55.1835687,
+   "lat": 45.309192
+  },
+  {
+   "osm": "w227890006",
+   "name": "Средняя школа Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "school"
+   },
+   "lon": 55.1870947,
+   "lat": 45.3225469
+  },
+  {
+   "osm": "w227890025",
+   "name": "Бейнеуский Лицей",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "school"
+   },
+   "lon": 55.1851517,
+   "lat": 45.3221194
+  },
+  {
+   "osm": "w227890065",
+   "name": "Санаторный ясли-сад Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Санаторный ясли-сад Бейнеу",
+   "tags": {},
+   "lon": 55.1441509,
+   "lat": 45.3359036
+  },
+  {
+   "osm": "w232289907",
+   "name": "15 бекет",
+   "name:en": null,
+   "name:kk": "15 бекет",
+   "name:ru": "разъезд 15",
+   "tags": {
+    "place": "village",
+    "landuse": "residential"
+   },
+   "lon": 51.7594403,
+   "lat": 43.9792822
+  },
+  {
+   "osm": "w251454562",
+   "name": "Бейнеу",
+   "name:en": "Beyneu",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "wikidata": "Q4081225",
+    "wikipedia": "ru:Бейнеу (аэропорт)"
+   },
+   "lon": 55.1264834,
+   "lat": 45.3311594
+  },
+  {
+   "osm": "w251454569",
+   "name": "Бекет Ата",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "cemetery"
+   },
+   "lon": 55.1102354,
+   "lat": 45.1841891
+  },
+  {
+   "osm": "w269867540",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 56.1536013,
+   "lat": 45.472668
+  },
+  {
+   "osm": "w271390465",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.2141121,
+   "lat": 45.3060611
+  },
+  {
+   "osm": "w271395124",
+   "name": "Оазис-Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.5373494,
+   "lat": 45.14652
+  },
+  {
+   "osm": "w284302750",
+   "name": "Компрессорная станция Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "industrial"
+   },
+   "lon": 55.1887123,
+   "lat": 45.3400776
+  },
+  {
+   "osm": "w291491982",
+   "name": "месторождение Шагырлы-Шомышты - компрессорная станция Бейнеу",
+   "name:en": "Shagyrly Shomyshty Gas Field - Beyneau",
+   "name:kk": null,
+   "name:ru": "месторождение Шагырлы-Шомышты - компрессорная станция Бейнеу",
+   "tags": {},
+   "lon": 55.3090588,
+   "lat": 45.4063297
+  },
+  {
+   "osm": "w292953616",
+   "name": "Компрессонрая станция Жанаозен",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "industrial"
+   },
+   "lon": 52.9765463,
+   "lat": 43.3032341
+  },
+  {
+   "osm": "w297867872",
+   "name": "ПС Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "ПС Бейнеу",
+   "tags": {},
+   "lon": 55.2081109,
+   "lat": 45.3176866
+  },
+  {
+   "osm": "w327534093",
+   "name": "Бекет-Ата Орталық Мешіт",
+   "name:en": "Beket-Ata central mosque",
+   "name:kk": null,
+   "name:ru": "Центральная мечеть Бекет-ата",
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+   },
+   "lon": 51.1592928,
+   "lat": 43.6603756
+  },
+  {
+   "osm": "w357597874",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.6682161,
+   "lat": 45.3149053
+  },
+  {
+   "osm": "w357597875",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.3816372,
+   "lat": 45.2314064
+  },
+  {
+   "osm": "w366088614",
+   "name": "Бейнеуская гимназия",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1895752,
+   "lat": 45.3195585
+  },
+  {
+   "osm": "w366088615",
+   "name": "Бейнеуская гимназия",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "school"
+   },
+   "lon": 55.1900031,
+   "lat": 45.318882
+  },
+  {
+   "osm": "w366089342",
+   "name": "Бейнеуский Акимат",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "townhall"
+   },
+   "lon": 55.1912168,
+   "lat": 45.3232242
+  },
+  {
+   "osm": "w366291050",
+   "name": "Бейнеуская районная ДЮСШ",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Бейнеуская районная ДЮСШ",
+   "tags": {
+    "amenity": "dojo"
+   },
+   "lon": 55.1896266,
+   "lat": 45.3246394
+  },
+  {
+   "osm": "w366291055",
+   "name": "Бейнеуский Гуманитарный Колледж",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1963364,
+   "lat": 45.3154454
+  },
+  {
+   "osm": "w366291056",
+   "name": "Бейнеу Гуманитарный Колледж",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1964321,
+   "lat": 45.3150639
+  },
+  {
+   "osm": "w366296114",
+   "name": "Үстірт орта мектебі",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Устюрская средняя школа",
+   "tags": {
+    "amenity": "school"
+   },
+   "lon": 55.1841287,
+   "lat": 45.3091751
+  },
+  {
+   "osm": "w366296118",
+   "name": "Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.1964718,
+   "lat": 45.3217535
+  },
+  {
+   "osm": "w369462360",
+   "name": "Шопан Ата",
+   "name:en": "Shopan Ata",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "religion": "muslim",
+    "landuse": "cemetery"
+   },
+   "lon": 53.3868906,
+   "lat": 43.5475461
+  },
+  {
+   "osm": "w371379372",
+   "name": "Border Mangystau - Karakiya",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative"
+   },
+   "lon": 52.134804,
+   "lat": 43.4674554
+  },
+  {
+   "osm": "w371379373",
+   "name": "Border Mangystau - Karakiya",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "boundary": "administrative"
+   },
+   "lon": 53.8391638,
+   "lat": 43.8084438
+  },
+  {
+   "osm": "w371379375",
+   "name": "Border Mangystau - Karakiya",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative"
+   },
+   "lon": 52.3870928,
+   "lat": 43.5390627
+  },
+  {
+   "osm": "w371477116",
+   "name": "Border Mangystau - Beyneu",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative"
+   },
+   "lon": 54.2945992,
+   "lat": 44.9947669
+  },
+  {
+   "osm": "w392326311",
+   "name": "Бекет-Ата",
+   "name:en": "Beket-Ata",
+   "name:kk": "Бекет-Ата",
+   "name:ru": "Бекет-Ата",
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+   },
+   "lon": 54.0812134,
+   "lat": 43.5949756
+  },
+  {
+   "osm": "w413345091",
+   "name": "cауна Шеркала",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "leisure": "sauna"
+   },
+   "lon": 51.1771022,
+   "lat": 43.6589921
+  },
+  {
+   "osm": "w413345219",
+   "name": "ШЕРКАЛА КЕШЕНІ",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "restaurant"
+   },
+   "lon": 51.176632,
+   "lat": 43.6586669
+  },
+  {
+   "osm": "w419469253",
+   "name": "сауна Шеркала",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "leisure": "sauna"
+   },
+   "lon": 51.1772972,
+   "lat": 43.6594315
+  },
+  {
+   "osm": "w424800980",
+   "name": "Аппарат Акима Тупкараганского района",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Аппарат Акима Тупкараганского района",
+   "tags": {},
+   "lon": 50.2585578,
+   "lat": 44.5085318
+  },
+  {
+   "osm": "w485113482",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.3325129,
+   "lat": 45.2548057
+  },
+  {
+   "osm": "w485113484",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.3537881,
+   "lat": 45.2423492
+  },
+  {
+   "osm": "w492257801",
+   "name": "Шетпе",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1682282,
+   "lat": 44.1383657
+  },
+  {
+   "osm": "w492463454",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.8751613,
+   "lat": 45.2242944
+  },
+  {
+   "osm": "w493654755",
+   "name": "Үстірт мемлекеттік табиғи қорығы",
+   "name:en": "Ustyurt Nature Reserve",
+   "name:kk": null,
+   "name:ru": "Устюртский национальный заповедник",
+   "tags": {
+    "boundary": "national_park",
+    "leisure": "nature_reserve",
+    "wikidata": "Q6680093",
+    "wikipedia": "kk:Үстірт қорығы"
+   },
+   "lon": 54.0881101,
+   "lat": 43.0031736
+  },
+  {
+   "osm": "w528535088",
+   "name": "Оползень Жыгылган (Упавшая земля)",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Оползень Жыгылган (Упавшая земля)",
+   "tags": {
+    "natural": "scree"
+   },
+   "lon": 50.8115315,
+   "lat": 44.5993371
+  },
+  {
+   "osm": "w538155107",
+   "name": "Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "tourism": "hotel"
+   },
+   "lon": 55.189313,
+   "lat": 45.3206221
+  },
+  {
+   "osm": "w555720697",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.3184635,
+   "lat": 45.2608854
+  },
+  {
+   "osm": "w555720698",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.3186571,
+   "lat": 45.2608063
+  },
+  {
+   "osm": "w555720702",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.2819989,
+   "lat": 45.2757922
+  },
+  {
+   "osm": "w561707022",
+   "name": "Бейнеу",
+   "name:en": null,
+   "name:kk": "Бейнеу",
+   "name:ru": "Бейнеу",
+   "tags": {
+    "wikidata": "Q650715",
+    "wikipedia": "kk:Бейнеу",
+    "landuse": "residential"
+   },
+   "lon": 55.2052874,
+   "lat": 45.310614
+  },
+  {
+   "osm": "w577108131",
+   "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+   "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+   "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+   "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+   "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "protect_class": "4",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+   },
+   "lon": 51.8736111,
+   "lat": 43.5644444
+  },
+  {
+   "osm": "w577108136",
+   "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+   "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+   "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+   "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+   "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "protect_class": "4",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+   },
+   "lon": 51.3516667,
+   "lat": 43.4638889
+  },
+  {
+   "osm": "w583177805",
+   "name": "\"БейнеуСуСервис\" КМК",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "water"
+   },
+   "lon": 55.1685417,
+   "lat": 45.3001882
+  },
+  {
+   "osm": "w583188779",
+   "name": "Бейнеу жұмыспен қамту орталығы",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Центр занятости населения",
+   "tags": {},
+   "lon": 55.1920897,
+   "lat": 45.3242676
+  },
+  {
+   "osm": "w622823850",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.4454287,
+   "lat": 45.2607905
+  },
+  {
+   "osm": "w689861270",
+   "name": "Бозжыра трактісі",
+   "name:en": null,
+   "name:kk": "Бозжыра трактісі",
+   "name:ru": "урочище Босжира",
+   "tags": {},
+   "lon": 54.1091903,
+   "lat": 43.4088885
+  },
+  {
+   "osm": "w705324486",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "website": "https://www.kamkor.org/ru/pressroom/photos.php?sect_id=327"
+   },
+   "lon": 55.4069239,
+   "lat": 45.2512633
+  },
+  {
+   "osm": "w746697535",
+   "name": "Торгово-развлекательный центр Жанаозен",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.8558237,
+   "lat": 43.3358685
+  },
+  {
+   "osm": "w750045782",
+   "name": "Түпқараған орталық ауруханасы",
+   "name:en": null,
+   "name:kk": "Түпқараған орталық ауруханасы",
+   "name:ru": "Тупкараганская центральная больница",
+   "tags": {
+    "amenity": "hospital"
+   },
+   "lon": 50.2808704,
+   "lat": 44.5032098
+  },
+  {
+   "osm": "w775340333",
+   "name": "Тупкараганское районное отделение Департамента земельного кадастра и технического обследования недвижимости",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Тупкараганское районное отделение Департамента земельного кадастра и технического обследования недвижимости",
+   "tags": {},
+   "lon": 50.2621722,
+   "lat": 44.5081627
+  },
+  {
+   "osm": "w777682276",
+   "name": "ПС 220 кВ Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "ПС 220 кВ Бейнеу",
+   "tags": {},
+   "lon": 55.164884,
+   "lat": 45.3472292
+  },
+  {
+   "osm": "w779271071",
+   "name": "Детский сад Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Детский сад Бейнеу",
+   "tags": {},
+   "lon": 55.170271,
+   "lat": 45.3336314
+  },
+  {
+   "osm": "w789770632",
+   "name": "Тупкараганская районная детско-юношеская спортивная школа",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Тупкараганская районная детско-юношеская спортивная школа",
+   "tags": {},
+   "lon": 50.2580338,
+   "lat": 44.496268
+  },
+  {
+   "osm": "w790271771",
+   "name": "Каракиянский профессиональный колледж",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Каракиянский профессиональный колледж",
+   "tags": {},
+   "lon": 51.6800821,
+   "lat": 43.1666051
+  },
+  {
+   "osm": "w790331821",
+   "name": "Каракиянское районное газовое хозяйство",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Каракиянское районное газовое хозяйство",
+   "tags": {},
+   "lon": 51.6815965,
+   "lat": 43.1796557
+  },
+  {
+   "osm": "w790381941",
+   "name": "Отдел внутренних дел Каракиянского района",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Отдел внутренних дел Каракиянского района",
+   "tags": {},
+   "lon": 51.673827,
+   "lat": 43.1770145
+  },
+  {
+   "osm": "w791598429",
+   "name": "Каракиянское районное управление казначейства Департамента казначейства по Мангистауской области Комитета казначейства Министерства финансов Республики Казахстан",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Каракиянское районное управление казначейства Департамента казначейства по Мангистауской области Комитета казначейства Министерства финансов Республики Казахстан",
+   "tags": {},
+   "lon": 51.6725507,
+   "lat": 43.1802636
+  },
+  {
+   "osm": "w791598432",
+   "name": "Каракиянский районный отдел культуры, физической культуры и спорта",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Каракиянский районный отдел культуры, физической культуры и спорта",
+   "tags": {},
+   "lon": 51.672473,
+   "lat": 43.179589
+  },
+  {
+   "osm": "w792791537",
+   "name": "Шетпе лицей",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1274799,
+   "lat": 44.1450536
+  },
+  {
+   "osm": "w793810686",
+   "name": "Аппарат Акима Шетпе",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1637262,
+   "lat": 44.1418717
+  },
+  {
+   "osm": "w800681614",
+   "name": "Бейнеуская школа-интернат",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 55.0661547,
+   "lat": 45.4655382
+  },
+  {
+   "osm": "w812388043",
+   "name": "Прокуратура Тупкараганского района Мангистауской области",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Прокуратура Тупкараганского района Мангистауской области",
+   "tags": {},
+   "lon": 50.2494035,
+   "lat": 44.508865
+  },
+  {
+   "osm": "w827087131",
+   "name": "Бекет-Ата",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "place_of_worship",
+    "religion": "muslim"
+   },
+   "lon": 51.1457452,
+   "lat": 43.667806
+  },
+  {
+   "osm": "w937057838",
+   "name": "Каракиянский районный отдел сельского хозяйства и ветеринарии",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Каракиянский районный отдел сельского хозяйства и ветеринарии",
+   "tags": {},
+   "lon": 51.6727298,
+   "lat": 43.1783697
+  },
+  {
+   "osm": "w992711459",
+   "name": "каньон Шакпактысай",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "earth_bank"
+   },
+   "lon": 51.1151147,
+   "lat": 44.4031584
+  },
+  {
+   "osm": "w1120758960",
+   "name": "Сенек",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Сенек",
+   "tags": {
+    "place": "village",
+    "landuse": "residential"
+   },
+   "lon": 53.4033465,
+   "lat": 43.3643435
+  },
+  {
+   "osm": "w1160143838",
+   "name": "Шерқала тұрғын ауданы",
+   "name:en": null,
+   "name:kk": "Шерқала тұрғын ауданы",
+   "name:ru": "жилой массив Шеркала",
+   "tags": {
+    "place": "neighbourhood",
+    "landuse": "residential"
+   },
+   "lon": 51.2808698,
+   "lat": 43.6748908
+  },
+  {
+   "osm": "w1164433173",
+   "name": "микрорайон Шеркала",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "микрорайон Шеркала",
+   "tags": {
+    "place": "quarter",
+    "landuse": "residential"
+   },
+   "lon": 51.4108449,
+   "lat": 43.6207783
+  },
+  {
+   "osm": "w1184226366",
+   "name": "Айрақты тұрғын ауданы",
+   "name:en": null,
+   "name:kk": "Айрақты тұрғын ауданы",
+   "name:ru": "жилой массив Айракты",
+   "tags": {
+    "place": "subdistrict",
+    "landuse": "residential"
+   },
+   "lon": 51.2821104,
+   "lat": 43.6919036
+  },
+  {
+   "osm": "w1237522414",
+   "name": "Шетпе строй",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1638598,
+   "lat": 44.1393565
+  },
+  {
+   "osm": "w1237554912",
+   "name": "Пожарная часть №3 с. Шетпе",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": 52.1584411,
+   "lat": 44.1396125
+  },
+  {
+   "osm": "w1238203504",
+   "name": "Бозжыра",
+   "name:en": null,
+   "name:kk": "Бозжыра",
+   "name:ru": "Бозжыра",
+   "tags": {
+    "landuse": "residential"
+   },
+   "lon": 51.304361,
+   "lat": 43.6747446
+  },
+  {
+   "osm": "w1242126560",
+   "name": "Бейнеуская средняя школа",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Бейнеуская средняя школа",
+   "tags": {
+    "amenity": "school"
+   },
+   "lon": 55.1801142,
+   "lat": 45.2644747
+  },
+  {
+   "osm": "w1245339991",
+   "name": "НПС Бейнеу",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "НПС Бейнеу",
+   "tags": {
+    "landuse": "industrial"
+   },
+   "lon": 55.2092439,
+   "lat": 45.3190893
+  },
+  {
+   "osm": "w1245440604",
+   "name": "Отдел Бейнеуского района по земельному кадастру и недвижимости",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Отдел Бейнеуского района по земельному кадастру и недвижимости",
+   "tags": {},
+   "lon": 55.1923313,
+   "lat": 45.324281
+  },
+  {
+   "osm": "w1256460742",
+   "name": "Отделение полиции Каракиянского района с. Жетыбай",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": "Отделение полиции Каракиянского района с. Жетыбай",
+   "tags": {},
+   "lon": 52.0998304,
+   "lat": 43.5933877
+  },
+  {
+   "osm": "w1257678214",
+   "name": "Border Mangystau - Beyneu",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative"
+   },
+   "lon": 53.697642,
+   "lat": 45.3199885
+  },
+  {
+   "osm": "w1387064305",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0092894,
+   "lat": 44.2559023
+  },
+  {
+   "osm": "w1387064306",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0029862,
+   "lat": 44.2551166
+  },
+  {
+   "osm": "w1387064307",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0097588,
+   "lat": 44.2587041
+  },
+  {
+   "osm": "w1387064309",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": 52.0095777,
+   "lat": 44.2559302
+  },
+  {
+   "osm": "w1448694998",
+   "name": "Zhanaozen Towers",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "residential"
+   },
+   "lon": 52.8590058,
+   "lat": 43.3337272
+  },
+  {
+   "osm": "w1449446364",
+   "name": "Архив города Жанаозен",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "townhall"
+   },
+   "lon": 52.870414,
+   "lat": 43.3429482
+  },
+  {
+   "osm": "w1449448506",
+   "name": "Жанаозен",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "place": "square"
+   },
+   "lon": 52.8028484,
+   "lat": 43.3507471
+  },
+  {
+   "osm": "w1474366159",
+   "name": "Бозжыра",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "landuse": "residential"
+   },
+   "lon": 51.156179,
+   "lat": 43.6672018
+  },
+  {
+   "osm": "w1496756246",
+   "name": "Жығылған",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "amenity": "cafe"
+   },
+   "lon": 51.167355,
+   "lat": 43.6841607
+  },
+  {
+   "osm": "w1563528914",
+   "name": "Qazaq camp Shetpe",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "tourism": "chalet"
+   },
+   "lon": 52.1620989,
+   "lat": 44.1242113
+  },
+  {
+   "osm": "r222946",
+   "name": "Бейнеу ауданы",
+   "name:en": "Beyneu District",
+   "name:kk": "Бейнеу ауданы",
+   "name:ru": "Бейнеуский район",
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q650725",
+    "wikipedia": "kk:Бейнеу ауданы"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r222955",
+   "name": "Түпқараған ауданы",
+   "name:en": "Tüpqarağan District",
+   "name:kk": "Түпқараған ауданы",
+   "name:ru": "Тупкараганский район",
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q720422",
+    "wikipedia": "kk:Түпқараған ауданы"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r222960",
+   "name": "Қарақия ауданы",
+   "name:en": "Qaraqïya District",
+   "name:kk": "Қарақия ауданы",
+   "name:ru": "Каракиянский район",
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q2476548",
+    "wikipedia": "kk:Қарақия ауданы"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r2019755",
+   "name": "Мемлекеттік шекара бекеті «Кайрак»",
+   "name:en": "\"Kairak\" Multilateral Automobile Border Crossing Point",
+   "name:kk": null,
+   "name:ru": "Многосторонний автомобильный пункт пропуска «Кайрак»",
+   "tags": {
+    "opening_hours": "24/7"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r2506945",
+   "name": "Жаңаөзен",
+   "name:en": "Zhanaozen",
+   "name:kk": "Жаңаөзен",
+   "name:ru": "город Жанаозен",
+   "tags": {
+    "place": "town"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r4626400",
+   "name": "«Алкул — Караман» — граница Республики Казахстан",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r5477203",
+   "name": "Тузбаза «Волна»",
+   "name:en": null,
+   "name:kk": "Турбаза «Толқын»",
+   "name:ru": null,
+   "tags": {
+    "tourism": "camp_site"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r5515236",
+   "name": "Жаңаөзен қалалық әкімдігі",
+   "name:en": null,
+   "name:kk": "Жаңаөзен қалалық әкімдігі",
+   "name:ru": "городская администрация Жанаозен",
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q20098370",
+    "wikipedia": "kk:Жаңаөзен қалалық әкімдігі"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r5965693",
+   "name": "Тұзбайыр",
+   "name:en": "Tuzbair",
+   "name:kk": "Тұзбайыр",
+   "name:ru": "Сор Тузбаир",
+   "tags": {
+    "natural": "water"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r10999298",
+   "name": "Газопровод бейнеу - шымкент",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r13706887",
+   "name": "Бейнеу",
+   "name:en": "Beyneu",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r14552388",
+   "name": "Тобольский — Кайракты",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r14868305",
+   "name": "Бейнеу-Саксаульский",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r15553583",
+   "name": "Бейнеу - Шалкар",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r15690176",
+   "name": "Qubla Ústirt milliy tábiyat baǵı",
+   "name:en": "South Ustyurt National Nature Park",
+   "name:kk": null,
+   "name:ru": "Национальный природный парк «Южный Устюрт»",
+   "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "protect_class": "2",
+    "wikidata": "Q125465752"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r15802199",
+   "name": "Шанақ бекеті",
+   "name:en": null,
+   "name:kk": "Шанақ бекеті",
+   "name:ru": "станция Чанак",
+   "tags": {
+    "wikidata": "Q16716238",
+    "wikipedia": "kk:Шанақ (бекет)",
+    "landuse": "residential"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r15824521",
+   "name": "Қаратас бекеті",
+   "name:en": null,
+   "name:kk": "Қаратас бекеті",
+   "name:ru": "станция Каратас",
+   "tags": {
+    "wikidata": "Q13647332",
+    "wikipedia": "kk:Қаратас (Жетісу облысы)",
+    "landuse": "residential"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r16733333",
+   "name": "Бейнеу ауылдық округі",
+   "name:en": null,
+   "name:kk": "Бейнеу ауылдық округі",
+   "name:ru": "Бейнеуский сельский округ",
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q20098231",
+    "wikipedia": "kk:Бейнеу ауылдық округі"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r17393360",
+   "name": "Шетпе",
+   "name:en": null,
+   "name:kk": "Шетпе",
+   "name:ru": "Шетпе",
+   "tags": {
+    "place": "town"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r17682242",
+   "name": "Жаңаөзен",
+   "name:en": null,
+   "name:kk": "Жаңаөзен",
+   "name:ru": "Жанаозен",
+   "tags": {
+    "place": "village",
+    "wikipedia": "kk:Жаңаөзен (Абай облысы)"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r18529836",
+   "name": "Қайрақты",
+   "name:en": null,
+   "name:kk": "Қайрақты",
+   "name:ru": "Кайракты",
+   "tags": {
+    "wikidata": "Q32209250",
+    "wikipedia": "kk:Қайрақты (өзен, Ақмола облысы)"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r18781478",
+   "name": "Қарақия",
+   "name:en": null,
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "boundary": "administrative",
+    "wikidata": "Q15918882",
+    "wikipedia": "uk:Каракія"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r18918386",
+   "name": "Қайрақты",
+   "name:en": null,
+   "name:kk": "Қайрақты",
+   "name:ru": "Қайрақты",
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r19107186",
+   "name": "Жоғарғы Қайрақты",
+   "name:en": null,
+   "name:kk": "Жоғарғы Қайрақты",
+   "name:ru": "Верхние Кайракты",
+   "tags": {
+    "place": "village",
+    "wikidata": "Q4108583",
+    "wikipedia": "kk:Жоғарғы Қайрақты",
+    "landuse": "residential"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r19135069",
+   "name": "Шерқала",
+   "name:en": "Sherkala",
+   "name:kk": null,
+   "name:ru": null,
+   "tags": {
+    "natural": "fell",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r19152880",
+   "name": "Обаған шекара бекеті (Тек ҚР және РФ азаматтары)",
+   "name:en": null,
+   "name:kk": "Обаған шекара бекеті (Тек ҚР және РФ азаматтары)",
+   "name:ru": "погранпереход Убаган (лишь граждани КР и РФ)",
+   "tags": {},
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r20397453",
+   "name": "Түпқараған шығанағы",
+   "name:en": "Tūpqarağan Bay",
+   "name:kk": "Түпқараған шығанағы",
+   "name:ru": "залив Тюб-Караганский",
+   "tags": {
+    "natural": "bay"
+   },
+   "lon": null,
+   "lat": null
+  },
+  {
+   "osm": "r21382183",
+   "name": "Шақпақ",
+   "name:en": null,
+   "name:kk": "Шақпақ",
+   "name:ru": "Шакпак",
+   "tags": {
+    "place": "hamlet"
+   },
+   "lon": null,
+   "lat": null
+  }
+ ]
+}

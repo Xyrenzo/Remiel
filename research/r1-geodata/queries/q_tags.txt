@@ -1,0 +1,4 @@
+[out:json][timeout:180];
+area(3600215686)->.r;
+(way(area.r)["highway"]["surface"]; way(area.r)["highway"]["tracktype"]; way(area.r)["highway"]["smoothness"];);
+out tags;

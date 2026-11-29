@@ -1,0 +1,9 @@
+== maxzoom 15
+2026/11/28 21:42:46 extract.go:441: Region tiles 583482, result tile entries 106694
+2026/11/28 21:42:46 extract.go:612: Extract transferred 28 MB (overfetch 0.05) for an archive size of 27 MB
+== maxzoom 14
+2026/11/28 21:42:54 extract.go:441: Region tiles 146406, result tile entries 42247
+2026/11/28 21:42:54 extract.go:612: Extract transferred 14 MB (overfetch 0.05) for an archive size of 13 MB
+== maxzoom 12
+2026/11/28 21:42:59 extract.go:441: Region tiles 9446, result tile entries 5652
+2026/11/28 21:42:59 extract.go:612: Extract transferred 3.3 MB (overfetch 0.05) for an archive size of 3.2 MB

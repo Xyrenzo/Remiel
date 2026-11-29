@@ -1,0 +1,1 @@
+{ "name": "@safetrip/web", "private": true, "type": "module", "dependencies": { "@safetrip/core": "*" } }

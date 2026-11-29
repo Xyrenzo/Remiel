@@ -1,0 +1,5411 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T16:25:21Z",
+    "timestamp_areas_base": "2026-11-28T11:02:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 895875321,
+  "lat": 43.8500000,
+  "lon": 54.8000000,
+  "tags": {
+    "military": "nuclear_explosion_site",
+    "name": "329 Say-Utes-2",
+    "nuclear_explosion:body_wave_magnitude": "6.00",
+    "nuclear_explosion:country": "Soviet Union",
+    "nuclear_explosion:date:utc": "1970-12-12",
+    "nuclear_explosion:height_of_burst": "-740",
+    "nuclear_explosion:hole": "6T",
+    "nuclear_explosion:purpose": "industrial application",
+    "nuclear_explosion:series": "1970",
+    "nuclear_explosion:shot_name:en": "329 Say-Utes-2",
+    "nuclear_explosion:site": "Kazakhstan, Mangyshlak oblast",
+    "nuclear_explosion:time:utc": "07:00:59.8",
+    "nuclear_explosion:type": "underground, shaft",
+    "nuclear_explosion:yield": "80 kT"
+  }
+},
+{
+  "type": "node",
+  "id": 895875337,
+  "lat": 44.0250000,
+  "lon": 54.9330000,
+  "tags": {
+    "military": "nuclear_explosion_site",
+    "name": "331 Say-Utes-3",
+    "nuclear_explosion:body_wave_magnitude": "6.00",
+    "nuclear_explosion:country": "Soviet Union",
+    "nuclear_explosion:date:utc": "1970-12-23",
+    "nuclear_explosion:height_of_burst": "-500",
+    "nuclear_explosion:hole": "1-T",
+    "nuclear_explosion:purpose": "industrial application",
+    "nuclear_explosion:series": "1970",
+    "nuclear_explosion:shot_name:en": "331 Say-Utes-3",
+    "nuclear_explosion:site": "Kazakhstan, Mangyshlak oblast",
+    "nuclear_explosion:time:utc": "07:00:59.8",
+    "nuclear_explosion:type": "underground, shaft",
+    "nuclear_explosion:yield": "75 kT"
+  }
+},
+{
+  "type": "node",
+  "id": 895875352,
+  "lat": 43.8670000,
+  "lon": 54.8000000,
+  "tags": {
+    "military": "nuclear_explosion_site",
+    "name": "313 Say-Utes-1",
+    "nuclear_explosion:body_wave_magnitude": "5.80",
+    "nuclear_explosion:country": "Soviet Union",
+    "nuclear_explosion:date:utc": "1969-12-06",
+    "nuclear_explosion:height_of_burst": "-410",
+    "nuclear_explosion:hole": "2-T",
+    "nuclear_explosion:purpose": "industrial application, earth-moving",
+    "nuclear_explosion:series": "1969",
+    "nuclear_explosion:shot_name:en": "313 Say-Utes-1",
+    "nuclear_explosion:site": "Kazakhstan, Mangyshlak oblast",
+    "nuclear_explosion:time:utc": "07:02:59.9",
+    "nuclear_explosion:type": "underground, shaft",
+    "nuclear_explosion:yield": "30 kT"
+  }
+},
+{
+  "type": "node",
+  "id": 1285712731,
+  "lat": 45.3401752,
+  "lon": 55.1800694,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 1285712804,
+  "lat": 45.3338567,
+  "lon": 55.1857665,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 1285712813,
+  "lat": 45.3390947,
+  "lon": 55.1809917,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2331983780,
+  "lat": 43.1858542,
+  "lon": 51.6762244,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2362018783,
+  "lat": 44.1237246,
+  "lon": 52.1672280,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "building": "yes",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\""
+  }
+},
+{
+  "type": "node",
+  "id": 2678737450,
+  "lat": 45.3064965,
+  "lon": 55.1558574,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "brand:wikidata": "Q1417227",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:octane_80": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "no",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\"",
+    "ref": "R-248",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2698040947,
+  "lat": 44.2982586,
+  "lon": 51.4192952,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС Таучик",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "ref": "R-317",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 2698219705,
+  "lat": 44.5091099,
+  "lon": 50.2731614,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2749434725,
+  "lat": 44.5244469,
+  "lon": 50.2629213,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "ТОО \"PetroRetail\"",
+    "ref": "R-255",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2749443505,
+  "lat": 44.5199360,
+  "lon": 50.2637163,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2929076347,
+  "lat": 43.6470482,
+  "lon": 51.1680508,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\"",
+    "ref": "R-244",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3357267976,
+  "lat": 43.3422423,
+  "lon": 52.8435432,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "ҚазМұнайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "brand:ru": "КазМунайГаз",
+    "brand:wikidata": "Q1417227",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС Оркен",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "name:ru": "КазМунайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (72934) 51-546",
+    "ref": "R-252",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 3357271883,
+  "lat": 43.3426995,
+  "lon": 52.8431144,
+  "tags": {
+    "amenity": "fuel",
+    "fuel:lpg": "yes",
+    "name": "АГЗС"
+  }
+},
+{
+  "type": "node",
+  "id": 3725708860,
+  "lat": 44.1263501,
+  "lon": 52.1628395,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 3725708864,
+  "lat": 44.1271449,
+  "lon": 52.1618467,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 3745026821,
+  "lat": 43.6319590,
+  "lon": 51.1639415,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Клиника психотерапии"
+  }
+},
+{
+  "type": "node",
+  "id": 3814838091,
+  "lat": 45.0361062,
+  "lon": 55.7374937,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Bek Oil",
+    "shop": "kiosk",
+    "source": "GPS"
+  }
+},
+{
+  "type": "node",
+  "id": 3814838092,
+  "lat": 45.4676669,
+  "lon": 55.0584334,
+  "tags": {
+    "amenity": "fuel",
+    "name:en": "Fuel Station",
+    "source": "GPS"
+  }
+},
+{
+  "type": "node",
+  "id": 3814838093,
+  "lat": 45.3400906,
+  "lon": 55.1779311,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Гелиос",
+    "brand:en": "Helios",
+    "brand:wikidata": "Q62286471",
+    "name": "Гелиос",
+    "name:en": "Helios",
+    "note": "Open late 2015"
+  }
+},
+{
+  "type": "node",
+  "id": 4052423761,
+  "lat": 44.1426265,
+  "lon": 52.1858847,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "СУВГ газовая заправка",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "name:ru": "СУВГ газовая заправка",
+    "opening_hours": "24/7",
+    "phone": "+7 (72931) 50-9-81",
+    "ref": "R-318",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4052432422,
+  "lat": 43.5184507,
+  "lon": 52.0808628,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС Жетыбай",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (7292) 213-255",
+    "ref": "R-253",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4052441668,
+  "lat": 43.3517535,
+  "lon": 52.8119566,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:diesel": "no",
+    "fuel:lpg": "yes",
+    "fuel:octane_92": "no",
+    "fuel:octane_95": "no",
+    "name": "КазМунайГаз АГЗС Западная",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (72934) 92 6 01",
+    "ref": "R-251",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4052441669,
+  "lat": 43.3576764,
+  "lon": 52.8731947,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\"",
+    "ref": "R-256",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4052497290,
+  "lat": 43.6379678,
+  "lon": 51.2190677,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (7292) 54 42 56",
+    "ref": "R-250",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4052497291,
+  "lat": 43.6388212,
+  "lon": 51.2631978,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС промзона",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (7292) 33 31 38",
+    "ref": "R-91",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4052497292,
+  "lat": 43.6529050,
+  "lon": 51.1635111,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "brand:wikidata": "Q115190155",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 080-09-11",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:octane_80": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "ТОО \"PetroRetail\"",
+    "ref": "R-299",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4052497293,
+  "lat": 43.6605101,
+  "lon": 51.1822611,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:wikidata": "Q115190155",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "phone": "+7 800 0800911",
+    "ref": "R-254",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes",
+    "website": "https://qazaqoil.kz"
+  }
+},
+{
+  "type": "node",
+  "id": 4052497296,
+  "lat": 43.6699059,
+  "lon": 51.2457249,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "КазМунайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "fuel:lpg": "yes",
+    "name": "КазМунайГаз АГЗС",
+    "name:en": "KazMunayGas",
+    "name:kk": "ҚазМұнайГаз",
+    "opening_hours": "24/7",
+    "phone": "+7 (7292) 33-32-09",
+    "ref": "R-320",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "website": "https://www.azskmg.kz/ru/"
+  }
+},
+{
+  "type": "node",
+  "id": 4065798218,
+  "lat": 43.6341572,
+  "lon": 51.2291139,
+  "tags": {
+    "amenity": "fuel",
+    "name": "LPG Trade"
+  }
+},
+{
+  "type": "node",
+  "id": 4065798230,
+  "lat": 43.6885699,
+  "lon": 51.2383246,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Нурас"
+  }
+},
+{
+  "type": "node",
+  "id": 4323132490,
+  "lat": 43.6519295,
+  "lon": 51.1459628,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Нейрон"
+  }
+},
+{
+  "type": "node",
+  "id": 4350620092,
+  "lat": 43.6833981,
+  "lon": 51.3136903,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Ат Булак"
+  }
+},
+{
+  "type": "node",
+  "id": 4359232290,
+  "lat": 43.6565313,
+  "lon": 51.1644855,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Денсаулык"
+  }
+},
+{
+  "type": "node",
+  "id": 4502967191,
+  "lat": 43.6707391,
+  "lon": 51.1569201,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Агзс",
+    "name:ru": "Агзс"
+  }
+},
+{
+  "type": "node",
+  "id": 4503037989,
+  "lat": 43.6650454,
+  "lon": 51.1737419,
+  "tags": {
+    "amenity": "fuel",
+    "name:ru": "АГЗС"
+  }
+},
+{
+  "type": "node",
+  "id": 4511615939,
+  "lat": 43.6609935,
+  "lon": 51.1641572,
+  "tags": {
+    "amenity": "clinic",
+    "contact:email": "sos.aktau@internationalsos.com",
+    "contact:fax": "+7-7292 418-677",
+    "name": "SOS International Aktau",
+    "note": "24-hour Dubai assistance center +971-4 601-8777",
+    "phone": "+7-7292 418-661, +7-701 733-1054",
+    "source": "site visit and business card",
+    "website": "https://www.internationalsos.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4511615940,
+  "lat": 43.6589201,
+  "lon": 51.1601198,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Касиет",
+    "name:en": "Kasiyet Hospital",
+    "name:ru": "Касиет"
+  }
+},
+{
+  "type": "node",
+  "id": 4511673390,
+  "lat": 43.6742351,
+  "lon": 51.1843383,
+  "tags": {
+    "addr:housenumber": "71",
+    "amenity": "clinic",
+    "name": "Медицинский центр",
+    "name:kk": "Сенім",
+    "name:ru": "Медицинский центр",
+    "opening_hours": "Mo-Fr 09:00-13:00, 14:00-18:00",
+    "phone": "400449"
+  }
+},
+{
+  "type": "node",
+  "id": 4513310489,
+  "lat": 43.6621895,
+  "lon": 51.1854250,
+  "tags": {
+    "amenity": "fuel",
+    "name": "АГЗС Аргынбай",
+    "name:ru": "АГЗС Аргынбай"
+  }
+},
+{
+  "type": "node",
+  "id": 4531760599,
+  "lat": 43.6591964,
+  "lon": 51.1606371,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ясин",
+    "name:ru": "Ясин"
+  }
+},
+{
+  "type": "node",
+  "id": 4533461774,
+  "lat": 43.6555537,
+  "lon": 51.1711678,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Helios",
+    "brand:en": "Helios",
+    "brand:ru": "Гелиос",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Гелиос",
+    "name:en": "Helios",
+    "name:ru": "Гелиос",
+    "opening_hours": "24/7",
+    "operator": "Helios",
+    "website": "https://helios.kz/"
+  }
+},
+{
+  "type": "node",
+  "id": 4547917589,
+  "lat": 43.6666089,
+  "lon": 51.1547115,
+  "tags": {
+    "amenity": "fuel",
+    "name": "БарсОйл",
+    "name:en": "BarsOil",
+    "name:kk": "Барс Ойл",
+    "name:ru": "БарсОйл"
+  }
+},
+{
+  "type": "node",
+  "id": 4565172097,
+  "lat": 44.2984049,
+  "lon": 51.4208120,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Қазмұнайгаз",
+    "name:en": "kazmunaygas",
+    "name:kk": "Қазмұнайгаз",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4756092127,
+  "lat": 43.6888742,
+  "lon": 51.2376915,
+  "tags": {
+    "amenity": "fuel",
+    "name": "АГЗС КазМунайГаз",
+    "name:ru": "АГЗС КазМунайГаз"
+  }
+},
+{
+  "type": "node",
+  "id": 4756110023,
+  "lat": 43.6380118,
+  "lon": 51.1792046,
+  "tags": {
+    "amenity": "hospital",
+    "name": "СПИД центр",
+    "name:ru": "СПИД центр"
+  }
+},
+{
+  "type": "node",
+  "id": 5858820985,
+  "lat": 46.1841244,
+  "lon": 54.4657582,
+  "tags": {
+    "amenity": "fuel",
+    "name:en": "Propane",
+    "name:ru": "Пропан"
+  }
+},
+{
+  "type": "node",
+  "id": 5983762400,
+  "lat": 43.2042310,
+  "lon": 51.6747102,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 6533257889,
+  "lat": 43.3575017,
+  "lon": 52.8710914,
+  "tags": {
+    "amenity": "fuel",
+    "name:ru": "АГЗС"
+  }
+},
+{
+  "type": "node",
+  "id": 6533257890,
+  "lat": 43.3575331,
+  "lon": 52.8679711,
+  "tags": {
+    "amenity": "fuel",
+    "name:ru": "ОАЗИС"
+  }
+},
+{
+  "type": "node",
+  "id": 6533257892,
+  "lat": 43.3574611,
+  "lon": 52.8542453,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Ер косаи",
+    "name:ru": "Агзс"
+  }
+},
+{
+  "type": "node",
+  "id": 6533263186,
+  "lat": 43.3576642,
+  "lon": 52.8741904,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10570027589,
+  "lat": 43.6563734,
+  "lon": 51.1630835,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Городская поликлиника №2 города Актау"
+  }
+},
+{
+  "type": "node",
+  "id": 10583650393,
+  "lat": 43.6740214,
+  "lon": 51.1850061,
+  "tags": {
+    "alt_name": "Медицинская клиника Сенiм",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "СЕНИМ"
+  }
+},
+{
+  "type": "node",
+  "id": 10792604478,
+  "lat": 45.3471649,
+  "lon": 55.1735117,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "ТОО \"PetroRetail\""
+  }
+},
+{
+  "type": "node",
+  "id": 10806956624,
+  "lat": 43.3373157,
+  "lon": 52.8607121,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Нейрон",
+    "name:en": "Neiron Med"
+  }
+},
+{
+  "type": "node",
+  "id": 10807047339,
+  "lat": 43.3465762,
+  "lon": 52.8504855,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Жалымбетов"
+  }
+},
+{
+  "type": "node",
+  "id": 11259474201,
+  "lat": 43.6983946,
+  "lon": 51.2476909,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Sinooil",
+    "brand:en": "Sinooil",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "name": "Sinooil",
+    "name:en": "Sinooil",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 11259474211,
+  "lat": 45.3424937,
+  "lon": 55.1787685,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Sinooil",
+    "brand:en": "Sinooil",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "name": "Sinooil",
+    "name:en": "Sinooil",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 11259474233,
+  "lat": 43.6985032,
+  "lon": 51.2477606,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Sinooil",
+    "brand:en": "Sinooil",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "name": "Sinooil",
+    "name:en": "Sinooil",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 11292691631,
+  "lat": 43.3720292,
+  "lon": 53.3790625,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 11782244869,
+  "lat": 43.6452782,
+  "lon": 51.1586843,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11787379969,
+  "lat": 43.3382804,
+  "lon": 52.8553908,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11794221969,
+  "lat": 43.3369930,
+  "lon": 52.8554635,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11794224969,
+  "lat": 43.3397322,
+  "lon": 52.8839164,
+  "tags": {
+    "emergency": "fire_hydrant",
+    "name": "Гидрант",
+    "name:kk": "жарамды"
+  }
+},
+{
+  "type": "node",
+  "id": 11919224169,
+  "lat": 43.7027439,
+  "lon": 51.3269945,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244369,
+  "lat": 43.6616574,
+  "lon": 51.2183934,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244370,
+  "lat": 43.6533191,
+  "lon": 51.2116087,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244371,
+  "lat": 43.6533904,
+  "lon": 51.2101478,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244372,
+  "lat": 43.6540042,
+  "lon": 51.2120855,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244373,
+  "lat": 43.6540156,
+  "lon": 51.2045472,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244374,
+  "lat": 43.6546402,
+  "lon": 51.2053785,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244375,
+  "lat": 43.6547093,
+  "lon": 51.2042797,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244376,
+  "lat": 43.6559185,
+  "lon": 51.2109161,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244377,
+  "lat": 43.6703265,
+  "lon": 51.2032677,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244378,
+  "lat": 43.6508711,
+  "lon": 51.2193807,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244379,
+  "lat": 43.6483649,
+  "lon": 51.2176921,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244380,
+  "lat": 43.6570604,
+  "lon": 51.1865345,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244382,
+  "lat": 43.6660048,
+  "lon": 51.2139199,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244383,
+  "lat": 43.6642497,
+  "lon": 51.2102029,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244384,
+  "lat": 43.6629961,
+  "lon": 51.2042117,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244385,
+  "lat": 43.6641397,
+  "lon": 51.2014917,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244469,
+  "lat": 43.6623927,
+  "lon": 51.2188539,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244470,
+  "lat": 43.6622041,
+  "lon": 51.2187407,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244471,
+  "lat": 43.6677905,
+  "lon": 51.2184330,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244472,
+  "lat": 43.6663794,
+  "lon": 51.2097917,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244473,
+  "lat": 43.6603756,
+  "lon": 51.2183267,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244474,
+  "lat": 43.6652662,
+  "lon": 51.2183486,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244475,
+  "lat": 43.6534828,
+  "lon": 51.2049830,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244476,
+  "lat": 43.6687446,
+  "lon": 51.2041084,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244477,
+  "lat": 43.6510193,
+  "lon": 51.2185099,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244478,
+  "lat": 43.6591204,
+  "lon": 51.2107845,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244479,
+  "lat": 43.6600504,
+  "lon": 51.1910765,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244569,
+  "lat": 43.6622235,
+  "lon": 51.2163369,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244570,
+  "lat": 43.6628380,
+  "lon": 51.2183006,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244571,
+  "lat": 43.6533966,
+  "lon": 51.2066725,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244572,
+  "lat": 43.6584638,
+  "lon": 51.2058261,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244573,
+  "lat": 43.6485372,
+  "lon": 51.2161255,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244574,
+  "lat": 43.6591564,
+  "lon": 51.2143272,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244575,
+  "lat": 43.6597923,
+  "lon": 51.2134993,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244576,
+  "lat": 43.6610169,
+  "lon": 51.2124661,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244577,
+  "lat": 43.6629710,
+  "lon": 51.2138176,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244578,
+  "lat": 43.6641685,
+  "lon": 51.2030303,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244579,
+  "lat": 43.6614827,
+  "lon": 51.1956712,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244580,
+  "lat": 43.6655301,
+  "lon": 51.2003894,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244669,
+  "lat": 43.6633981,
+  "lon": 51.2163634,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244670,
+  "lat": 43.6574255,
+  "lon": 51.1921193,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244671,
+  "lat": 43.6625295,
+  "lon": 51.2115834,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244672,
+  "lat": 43.6636544,
+  "lon": 51.2024216,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244673,
+  "lat": 43.6603037,
+  "lon": 51.1971767,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244674,
+  "lat": 43.6597558,
+  "lon": 51.2075578,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244675,
+  "lat": 43.6658156,
+  "lon": 51.1973666,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244676,
+  "lat": 43.6642583,
+  "lon": 51.1980808,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244677,
+  "lat": 43.6655433,
+  "lon": 51.2051861,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244678,
+  "lat": 43.6700098,
+  "lon": 51.2127209,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244679,
+  "lat": 43.6670941,
+  "lon": 51.2068395,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244680,
+  "lat": 43.6677712,
+  "lon": 51.2155703,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244681,
+  "lat": 43.6683895,
+  "lon": 51.2159439,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244682,
+  "lat": 43.6708384,
+  "lon": 51.2185839,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244683,
+  "lat": 43.6708496,
+  "lon": 51.2163175,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244684,
+  "lat": 43.6628638,
+  "lon": 51.2159251,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244685,
+  "lat": 43.6646881,
+  "lon": 51.2163649,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244686,
+  "lat": 43.6659117,
+  "lon": 51.2183108,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244687,
+  "lat": 43.6584298,
+  "lon": 51.2086673,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244688,
+  "lat": 43.6584238,
+  "lon": 51.2111949,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244689,
+  "lat": 43.6578282,
+  "lon": 51.2016144,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244690,
+  "lat": 43.6603843,
+  "lon": 51.2125815,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244691,
+  "lat": 43.6603669,
+  "lon": 51.2104443,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244692,
+  "lat": 43.6560043,
+  "lon": 51.1916866,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244693,
+  "lat": 43.6562025,
+  "lon": 51.1877261,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244694,
+  "lat": 43.6593134,
+  "lon": 51.1924124,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244695,
+  "lat": 43.6565252,
+  "lon": 51.1869706,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244696,
+  "lat": 43.6614516,
+  "lon": 51.2109194,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244697,
+  "lat": 43.6636615,
+  "lon": 51.2138232,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244698,
+  "lat": 43.6643038,
+  "lon": 51.2151265,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244699,
+  "lat": 43.6630708,
+  "lon": 51.2110482,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244700,
+  "lat": 43.6626839,
+  "lon": 51.2087144,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244701,
+  "lat": 43.6648828,
+  "lon": 51.2045652,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244702,
+  "lat": 43.6613409,
+  "lon": 51.2016026,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244703,
+  "lat": 43.6626138,
+  "lon": 51.2035198,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244704,
+  "lat": 43.6625791,
+  "lon": 51.2003244,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244705,
+  "lat": 43.6608298,
+  "lon": 51.2010435,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244706,
+  "lat": 43.6594526,
+  "lon": 51.1992543,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244707,
+  "lat": 43.6604881,
+  "lon": 51.2036412,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244708,
+  "lat": 43.6593744,
+  "lon": 51.2047050,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244709,
+  "lat": 43.6607202,
+  "lon": 51.2055140,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244710,
+  "lat": 43.6593848,
+  "lon": 51.2057075,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244711,
+  "lat": 43.6679634,
+  "lon": 51.1957266,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244712,
+  "lat": 43.6671112,
+  "lon": 51.1944356,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244713,
+  "lat": 43.6685025,
+  "lon": 51.2004430,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244714,
+  "lat": 43.6660098,
+  "lon": 51.1995480,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244715,
+  "lat": 43.6643740,
+  "lon": 51.2001491,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244716,
+  "lat": 43.6672363,
+  "lon": 51.2128705,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244717,
+  "lat": 43.6680370,
+  "lon": 51.2144497,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244718,
+  "lat": 43.6647766,
+  "lon": 51.2065519,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244719,
+  "lat": 43.6655693,
+  "lon": 51.2081287,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244720,
+  "lat": 43.6675719,
+  "lon": 51.2121061,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244721,
+  "lat": 43.6671274,
+  "lon": 51.2098017,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244722,
+  "lat": 43.6688153,
+  "lon": 51.2102558,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244723,
+  "lat": 43.6515007,
+  "lon": 51.2079821,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244724,
+  "lat": 43.6508233,
+  "lon": 51.2090566,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244725,
+  "lat": 43.6493451,
+  "lon": 51.2093400,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244769,
+  "lat": 43.6640061,
+  "lon": 51.2163807,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244770,
+  "lat": 43.6652829,
+  "lon": 51.2158285,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244771,
+  "lat": 43.6668668,
+  "lon": 51.2108064,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244772,
+  "lat": 43.6689402,
+  "lon": 51.2168406,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244773,
+  "lat": 43.6702257,
+  "lon": 51.2187044,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244774,
+  "lat": 43.6557960,
+  "lon": 51.2134261,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244775,
+  "lat": 43.6571021,
+  "lon": 51.2105023,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244776,
+  "lat": 43.6584665,
+  "lon": 51.2011311,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244777,
+  "lat": 43.6702767,
+  "lon": 51.2013302,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244778,
+  "lat": 43.6495488,
+  "lon": 51.2193955,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244779,
+  "lat": 43.6482929,
+  "lon": 51.2193908,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244780,
+  "lat": 43.6609931,
+  "lon": 51.2102058,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244781,
+  "lat": 43.6586066,
+  "lon": 51.1889089,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244782,
+  "lat": 43.6603983,
+  "lon": 51.1952414,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244783,
+  "lat": 43.6592643,
+  "lon": 51.1948844,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244784,
+  "lat": 43.6647831,
+  "lon": 51.2129814,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244785,
+  "lat": 43.6632228,
+  "lon": 51.2081927,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244786,
+  "lat": 43.6633674,
+  "lon": 51.2062064,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244787,
+  "lat": 43.6645600,
+  "lon": 51.2036880,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244788,
+  "lat": 43.6613111,
+  "lon": 51.1984334,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244789,
+  "lat": 43.6618916,
+  "lon": 51.2066527,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244790,
+  "lat": 43.6625875,
+  "lon": 51.2072023,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244791,
+  "lat": 43.6670253,
+  "lon": 51.1977319,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244792,
+  "lat": 43.6670203,
+  "lon": 51.1995373,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244793,
+  "lat": 43.6649657,
+  "lon": 51.1975821,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244794,
+  "lat": 43.6658369,
+  "lon": 51.2027681,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244869,
+  "lat": 43.6646965,
+  "lon": 51.2186096,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244870,
+  "lat": 43.6482294,
+  "lon": 51.2185371,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244871,
+  "lat": 43.6584751,
+  "lon": 51.1874209,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244872,
+  "lat": 43.6691027,
+  "lon": 51.2138040,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244873,
+  "lat": 43.6686883,
+  "lon": 51.2115125,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244874,
+  "lat": 43.6693836,
+  "lon": 51.2129163,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244875,
+  "lat": 43.6666048,
+  "lon": 51.2044416,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244876,
+  "lat": 43.6504276,
+  "lon": 51.2084136,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244877,
+  "lat": 43.6683891,
+  "lon": 51.2188599,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244878,
+  "lat": 43.6696418,
+  "lon": 51.2167117,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244879,
+  "lat": 43.6640658,
+  "lon": 51.2188377,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244880,
+  "lat": 43.6665286,
+  "lon": 51.2161986,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244881,
+  "lat": 43.6578069,
+  "lon": 51.2058340,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244882,
+  "lat": 43.6571511,
+  "lon": 51.2080422,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244883,
+  "lat": 43.6565496,
+  "lon": 51.2035610,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244884,
+  "lat": 43.6564970,
+  "lon": 51.2129234,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244885,
+  "lat": 43.6577812,
+  "lon": 51.2085167,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244886,
+  "lat": 43.6559104,
+  "lon": 51.2043585,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244887,
+  "lat": 43.6703594,
+  "lon": 51.2084632,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244888,
+  "lat": 43.6597566,
+  "lon": 51.2106223,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244889,
+  "lat": 43.6550653,
+  "lon": 51.1885167,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244890,
+  "lat": 43.6557675,
+  "lon": 51.1883134,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244891,
+  "lat": 43.6603932,
+  "lon": 51.1927682,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244892,
+  "lat": 43.6629273,
+  "lon": 51.2054586,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244893,
+  "lat": 43.6630211,
+  "lon": 51.2020149,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244894,
+  "lat": 43.6616586,
+  "lon": 51.2023652,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244895,
+  "lat": 43.6606421,
+  "lon": 51.2089610,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244896,
+  "lat": 43.6604794,
+  "lon": 51.1981804,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244897,
+  "lat": 43.6622228,
+  "lon": 51.1949220,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244898,
+  "lat": 43.6659200,
+  "lon": 51.1956700,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244899,
+  "lat": 43.6659412,
+  "lon": 51.2045249,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244900,
+  "lat": 43.6637829,
+  "lon": 51.2076136,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244901,
+  "lat": 43.6653357,
+  "lon": 51.2107653,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244902,
+  "lat": 43.6527254,
+  "lon": 51.2130576,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244903,
+  "lat": 43.6508217,
+  "lon": 51.2108602,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966244904,
+  "lat": 43.6507983,
+  "lon": 51.2113640,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245369,
+  "lat": 43.6689517,
+  "lon": 51.2190970,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245370,
+  "lat": 43.6571466,
+  "lon": 51.2058650,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245371,
+  "lat": 43.6584610,
+  "lon": 51.2030030,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245372,
+  "lat": 43.6667835,
+  "lon": 51.1954662,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245373,
+  "lat": 43.6681158,
+  "lon": 51.1979353,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245374,
+  "lat": 43.6678724,
+  "lon": 51.1992753,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245375,
+  "lat": 43.6652717,
+  "lon": 51.2035785,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245376,
+  "lat": 43.6679665,
+  "lon": 51.2086042,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245377,
+  "lat": 43.6682175,
+  "lon": 51.2076720,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245378,
+  "lat": 43.6520926,
+  "lon": 51.2129153,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245379,
+  "lat": 43.6501457,
+  "lon": 51.2104092,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245380,
+  "lat": 43.6708665,
+  "lon": 51.2139005,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245381,
+  "lat": 43.6659232,
+  "lon": 51.2163514,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245382,
+  "lat": 43.6584280,
+  "lon": 51.2129170,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245383,
+  "lat": 43.6571153,
+  "lon": 51.2131849,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245384,
+  "lat": 43.6565303,
+  "lon": 51.2056498,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245385,
+  "lat": 43.6565143,
+  "lon": 51.2087478,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245386,
+  "lat": 43.6552615,
+  "lon": 51.2078591,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245387,
+  "lat": 43.6552236,
+  "lon": 51.2132613,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245388,
+  "lat": 43.6545925,
+  "lon": 51.2128826,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245389,
+  "lat": 43.6571819,
+  "lon": 51.2022172,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245390,
+  "lat": 43.6695112,
+  "lon": 51.2081686,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245391,
+  "lat": 43.6694976,
+  "lon": 51.2015563,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245392,
+  "lat": 43.6494474,
+  "lon": 51.2185310,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245393,
+  "lat": 43.6597763,
+  "lon": 51.2150613,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245394,
+  "lat": 43.6603821,
+  "lon": 51.2142144,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245395,
+  "lat": 43.6615965,
+  "lon": 51.2116295,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245396,
+  "lat": 43.6565447,
+  "lon": 51.1906933,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245397,
+  "lat": 43.6581942,
+  "lon": 51.1919516,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245398,
+  "lat": 43.6568795,
+  "lon": 51.1899612,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245399,
+  "lat": 43.6569745,
+  "lon": 51.1888829,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245400,
+  "lat": 43.6606887,
+  "lon": 51.1945026,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245401,
+  "lat": 43.6580287,
+  "lon": 51.1892079,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245402,
+  "lat": 43.6592309,
+  "lon": 51.1909976,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245403,
+  "lat": 43.6600256,
+  "lon": 51.1896786,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245404,
+  "lat": 43.6648564,
+  "lon": 51.2147014,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245405,
+  "lat": 43.6620828,
+  "lon": 51.2090134,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245406,
+  "lat": 43.6657639,
+  "lon": 51.2150352,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245407,
+  "lat": 43.6622513,
+  "lon": 51.1995804,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245408,
+  "lat": 43.6621170,
+  "lon": 51.2029475,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245409,
+  "lat": 43.6599496,
+  "lon": 51.2009689,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245410,
+  "lat": 43.6592952,
+  "lon": 51.2037277,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245411,
+  "lat": 43.6595236,
+  "lon": 51.2024602,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245412,
+  "lat": 43.6596142,
+  "lon": 51.2065841,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245413,
+  "lat": 43.6679234,
+  "lon": 51.2012134,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245414,
+  "lat": 43.6662982,
+  "lon": 51.2110277,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245415,
+  "lat": 43.6684564,
+  "lon": 51.2138855,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245417,
+  "lat": 43.6521038,
+  "lon": 51.2079598,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245418,
+  "lat": 43.6508777,
+  "lon": 51.2049175,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245419,
+  "lat": 43.6481244,
+  "lon": 51.2092119,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245469,
+  "lat": 43.6500281,
+  "lon": 51.2177301,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245470,
+  "lat": 43.6627681,
+  "lon": 51.2011633,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245471,
+  "lat": 43.6609997,
+  "lon": 51.2147272,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245472,
+  "lat": 43.6616313,
+  "lon": 51.2157629,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245473,
+  "lat": 43.6592449,
+  "lon": 51.1935582,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245474,
+  "lat": 43.6616226,
+  "lon": 51.2057569,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245475,
+  "lat": 43.6508552,
+  "lon": 51.2079949,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245569,
+  "lat": 43.6616066,
+  "lon": 51.2151041,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245570,
+  "lat": 43.6661613,
+  "lon": 51.2078719,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245571,
+  "lat": 43.6696304,
+  "lon": 51.2148971,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245572,
+  "lat": 43.6540144,
+  "lon": 51.2071809,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245573,
+  "lat": 43.6616268,
+  "lon": 51.2139882,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245669,
+  "lat": 43.6563032,
+  "lon": 51.1865854,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245670,
+  "lat": 43.6636558,
+  "lon": 51.2106432,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245671,
+  "lat": 43.6680488,
+  "lon": 51.2116642,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245672,
+  "lat": 43.6705235,
+  "lon": 51.2122370,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245673,
+  "lat": 43.6507676,
+  "lon": 51.2123639,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245674,
+  "lat": 43.6683902,
+  "lon": 51.2181022,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245675,
+  "lat": 43.6673623,
+  "lon": 51.2117206,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245676,
+  "lat": 43.6603793,
+  "lon": 51.2152420,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245677,
+  "lat": 43.6577887,
+  "lon": 51.2124773,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245678,
+  "lat": 43.6552605,
+  "lon": 51.2110130,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245679,
+  "lat": 43.6546303,
+  "lon": 51.2099528,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245680,
+  "lat": 43.6540067,
+  "lon": 51.2081014,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245681,
+  "lat": 43.6687438,
+  "lon": 51.2020344,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245682,
+  "lat": 43.6695067,
+  "lon": 51.2035042,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245683,
+  "lat": 43.6702937,
+  "lon": 51.2063623,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245684,
+  "lat": 43.6570345,
+  "lon": 51.1937850,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966245685,
+  "lat": 43.6642175,
+  "lon": 51.2134019,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966252869,
+  "lat": 43.6642558,
+  "lon": 51.2069743,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966252969,
+  "lat": 43.6652234,
+  "lon": 51.2060021,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966252970,
+  "lat": 43.6514832,
+  "lon": 51.2100712,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253069,
+  "lat": 43.6675917,
+  "lon": 51.2092590,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253070,
+  "lat": 43.6634439,
+  "lon": 51.2186647,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253071,
+  "lat": 43.6665163,
+  "lon": 51.2187220,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253072,
+  "lat": 43.6671342,
+  "lon": 51.2161082,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253073,
+  "lat": 43.6565627,
+  "lon": 51.2008242,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253074,
+  "lat": 43.6702954,
+  "lon": 51.2019254,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253075,
+  "lat": 43.6616184,
+  "lon": 51.2095928,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 11966253076,
+  "lat": 43.6607640,
+  "lon": 51.2022958,
+  "tags": {
+    "emergency": "fire_hydrant"
+  }
+},
+{
+  "type": "node",
+  "id": 12688098002,
+  "lat": 45.7574495,
+  "lon": 54.8101317,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 12730311451,
+  "lat": 43.4350110,
+  "lon": 53.0159931,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Кызыл-Сай"
+  }
+},
+{
+  "type": "node",
+  "id": 12964362472,
+  "lat": 43.6693636,
+  "lon": 51.2517276,
+  "tags": {
+    "amenity": "fuel",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50"
+  }
+},
+{
+  "type": "node",
+  "id": 14349882158,
+  "lat": 45.3617705,
+  "lon": 55.1583257,
+  "tags": {
+    "amenity": "fuel",
+    "name": "PromGaz"
+  }
+},
+{
+  "type": "way",
+  "id": 22491864,
+  "center": {
+    "lat": 43.6511337,
+    "lon": 51.1968282
+  },
+  "tags": {
+    "name": "Кіші Оймаша көлi",
+    "name:kk": "Kishi Oymasha kóli",
+    "name:ru": "озеро Малая Оймаша",
+    "natural": "water",
+    "salt": "yes",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 27654430,
+  "center": {
+    "lat": 43.5289072,
+    "lon": 51.3033200
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "yes",
+    "source": "ywms"
+  }
+},
+{
+  "type": "way",
+  "id": 178356542,
+  "center": {
+    "lat": 44.5496794,
+    "lon": 50.2369540
+  },
+  "tags": {
+    "natural": "wetland",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "way",
+  "id": 224369703,
+  "center": {
+    "lat": 43.3872303,
+    "lon": 51.4233141
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 227889975,
+  "center": {
+    "lat": 45.3201055,
+    "lon": 55.1927917
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "21/1",
+    "addr:street": "улица Тауелсиздик",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 227890011,
+  "center": {
+    "lat": 45.3192303,
+    "lon": 55.1927465
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "2/3",
+    "addr:street": "улица Акшабай",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 253359868,
+  "center": {
+    "lat": 42.9857537,
+    "lon": 55.3732046
+  },
+  "tags": {
+    "landuse": "military",
+    "name": "Погран Застава"
+  }
+},
+{
+  "type": "way",
+  "id": 253558397,
+  "center": {
+    "lat": 43.4791699,
+    "lon": 53.5236542
+  },
+  "tags": {
+    "natural": "wetland",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 295249190,
+  "center": {
+    "lat": 43.6872128,
+    "lon": 51.1833131
+  },
+  "tags": {
+    "addr:housenumber": "12/2",
+    "addr:street": "31б микрорайон",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "KICOM"
+  }
+},
+{
+  "type": "way",
+  "id": 295249191,
+  "center": {
+    "lat": 43.6904500,
+    "lon": 51.1867695
+  },
+  "tags": {
+    "addr:city": "Aktau",
+    "addr:housenumber": "15/6",
+    "amenity": "fuel",
+    "building": "roof",
+    "name:en": "Gas Station KazMunayGaz",
+    "name:ru": "КазМунайГаз",
+    "operator": "КазМунайГаз"
+  }
+},
+{
+  "type": "way",
+  "id": 301629315,
+  "center": {
+    "lat": 45.4557301,
+    "lon": 55.0807019
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "yes",
+    "seasonal": "yes",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 301629317,
+  "center": {
+    "lat": 45.1890794,
+    "lon": 56.0086551
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "yes",
+    "seasonal": "yes",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 314408128,
+  "center": {
+    "lat": 44.5194800,
+    "lon": 50.2854007
+  },
+  "tags": {
+    "description": "Air defense radar site",
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 326732671,
+  "center": {
+    "lat": 43.6882578,
+    "lon": 51.1676387
+  },
+  "tags": {
+    "amenity": "clinic",
+    "barrier": "fence",
+    "name": "Центр крови"
+  }
+},
+{
+  "type": "way",
+  "id": 328907045,
+  "center": {
+    "lat": 43.3425872,
+    "lon": 52.8429259
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Газ заправка"
+  }
+},
+{
+  "type": "way",
+  "id": 328915129,
+  "center": {
+    "lat": 43.6634687,
+    "lon": 51.1549771
+  },
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:quarter": "12А микрорайон",
+    "addr:street": "12А микрорайон",
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "brand:wikidata": "Q115190155",
+    "building": "yes",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:octane_92": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\"",
+    "ref": "R-245",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 331015462,
+  "center": {
+    "lat": 41.9196345,
+    "lon": 52.6628665
+  },
+  "tags": {
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 335575388,
+  "center": {
+    "lat": 43.6318989,
+    "lon": 51.1875145
+  },
+  "tags": {
+    "addr:housenumber": "9/7",
+    "addr:street": "1а микрорайон",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Областной противотуберкулезный диспансер"
+  }
+},
+{
+  "type": "way",
+  "id": 359633158,
+  "center": {
+    "lat": 43.3532047,
+    "lon": 52.8341408
+  },
+  "tags": {
+    "addr:city": "Zhanoazen",
+    "addr:street": "проспект Насипкали Марабаева",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "Заправка в Жаноазене",
+    "name:en": "Gas Station Zhanoazen",
+    "name:ru": "Заправка в Жаноазене"
+  }
+},
+{
+  "type": "way",
+  "id": 359633634,
+  "center": {
+    "lat": 43.3520831,
+    "lon": 52.8152410
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "fuel:diesel": "no",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Sinooil",
+    "opening_hours": "Mo-Su 00:00-00:00"
+  }
+},
+{
+  "type": "way",
+  "id": 359634000,
+  "center": {
+    "lat": 43.5129017,
+    "lon": 52.1024930
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Helios",
+    "building": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Helios",
+    "name:en": "Helios",
+    "name:ru": "Гелиос"
+  }
+},
+{
+  "type": "way",
+  "id": 366090217,
+  "center": {
+    "lat": 45.3238290,
+    "lon": 55.1832761
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 366291052,
+  "center": {
+    "lat": 45.3240318,
+    "lon": 55.1932847
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "66/1",
+    "addr:street": "Бейбарыса",
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 366291053,
+  "center": {
+    "lat": 45.3153508,
+    "lon": 55.2004358
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "15а",
+    "addr:street": "Бейбарыса",
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 370974771,
+  "center": {
+    "lat": 43.6329248,
+    "lon": 51.1834980
+  },
+  "tags": {
+    "addr:housenumber": "6",
+    "addr:place": "Многопрофильная клиника «SOFIE MEDGROUP»",
+    "addr:street": "1а микрорайон",
+    "amenity": "clinic",
+    "building": "hospital",
+    "building:levels": "5",
+    "healthcare": "clinic",
+    "name": "SOFIE MEDGROUP",
+    "name:ru": "Софимед"
+  }
+},
+{
+  "type": "way",
+  "id": 399611454,
+  "center": {
+    "lat": 43.2604965,
+    "lon": 52.7812668
+  },
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 399616945,
+  "center": {
+    "lat": 43.6349729,
+    "lon": 51.2273519
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Гелиос",
+    "operator": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 399621113,
+  "center": {
+    "lat": 43.6700435,
+    "lon": 51.2414076
+  },
+  "tags": {
+    "addr:city": "Aktau",
+    "amenity": "fuel",
+    "name": "Gas Station Aktau",
+    "operator": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 399624813,
+  "center": {
+    "lat": 43.6442160,
+    "lon": 51.1589861
+  },
+  "tags": {
+    "amenity": "clinic",
+    "name": "№1 Ақтау қалалық емханасы",
+    "name:kk": "№1 Ақтау қалалық емханасы",
+    "name:ru": "Aктауская городская поликлиника №1"
+  }
+},
+{
+  "type": "way",
+  "id": 399627135,
+  "center": {
+    "lat": 43.6579847,
+    "lon": 51.1628563
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Больничный городок",
+    "name:en": "Hospital Village",
+    "name:ru": "Больничный городок"
+  }
+},
+{
+  "type": "way",
+  "id": 400230743,
+  "center": {
+    "lat": 43.6555799,
+    "lon": 51.1711423
+  },
+  "tags": {
+    "addr:place": "24 микрорайон",
+    "addr:quarter": "24 микрорайон",
+    "addr:street": "24 микрорайон",
+    "amenity": "fuel",
+    "building": "yes",
+    "building:levels": "1",
+    "covered": "yes",
+    "name": "Гелиос",
+    "name:en": "Gas Station 24th Microrayon",
+    "operator": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 400230747,
+  "center": {
+    "lat": 43.6664328,
+    "lon": 51.1734128
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Гелиос",
+    "brand:en": "Helios",
+    "brand:kk": "Гелиос",
+    "brand:wikidata": "Q62286471",
+    "building": "yes",
+    "name": "Гелиос",
+    "name:en": "Helios",
+    "name:kk": "Гелиос",
+    "name:ru": "Гелиос",
+    "operator": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 400230754,
+  "center": {
+    "lat": 43.6952261,
+    "lon": 51.1872639
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "addr:housenumber": "39/10",
+    "addr:street": "Промзона 9",
+    "amenity": "fuel",
+    "brand": "Sinooil",
+    "brand:wikidata": "Q503182",
+    "building": "yes",
+    "layer": "1",
+    "name": "Синойл",
+    "operator": "Sinooil"
+  }
+},
+{
+  "type": "way",
+  "id": 405014677,
+  "center": {
+    "lat": 43.2193928,
+    "lon": 51.6200281
+  },
+  "tags": {
+    "int_name": "Joğarğı Aşçısor",
+    "name": "Жоғарғы Ащысор",
+    "name:en": "Upper Aşçısor",
+    "name:ja": "上部アシュキソル",
+    "name:kk": "Жоғарғы Ащысор",
+    "name:ru": "Верхний Ащысор",
+    "natural": "wetland",
+    "wetland": "saltmarsh"
+  }
+},
+{
+  "type": "way",
+  "id": 405014678,
+  "center": {
+    "lat": 43.2779132,
+    "lon": 51.5233827
+  },
+  "tags": {
+    "alt_name": "Нижним Ащысором",
+    "ele": "-38",
+    "int_name": "Aşçısor",
+    "managed": "no",
+    "name": "Ащысор ойысы",
+    "name:en": "Aştşysor Depression",
+    "name:ja": "アシュキソル",
+    "name:kk": "Ащысор ойысы",
+    "name:ru": "впадина Ащысор",
+    "natural": "wetland",
+    "seasonal": "yes",
+    "wetland": "saltmarsh",
+    "wikidata": "Q12531270",
+    "wikipedia": "kk:Ащысор (ойыс)"
+  }
+},
+{
+  "type": "way",
+  "id": 409270897,
+  "center": {
+    "lat": 43.3276731,
+    "lon": 51.3143438
+  },
+  "tags": {
+    "int_name": "Qaraköl",
+    "intermittent": "yes",
+    "name": "Қаракөл",
+    "name:kk": "Қаракөл",
+    "name:ru": "Караколь",
+    "natural": "water",
+    "salt": "yes",
+    "water": "lagoon"
+  }
+},
+{
+  "type": "way",
+  "id": 413171068,
+  "center": {
+    "lat": 43.6974510,
+    "lon": 51.1851215
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "addr:housenumber": "45/2",
+    "addr:street": "Промзона 9",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "Гелиос",
+    "name:en": "Gas Station Helios",
+    "operator": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 413171115,
+  "center": {
+    "lat": 43.6610529,
+    "lon": 51.1729613
+  },
+  "tags": {
+    "addr:housenumber": "21/4",
+    "addr:place": "28А микрорайон",
+    "addr:quarter": "28А микрорайон",
+    "addr:street": "28А микрорайон",
+    "amenity": "fuel",
+    "building": "yes",
+    "covered": "yes",
+    "name": "Сункар"
+  }
+},
+{
+  "type": "way",
+  "id": 413309048,
+  "center": {
+    "lat": 43.6603393,
+    "lon": 51.1700685
+  },
+  "tags": {
+    "barrier": "fence",
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 414705514,
+  "center": {
+    "lat": 43.6339596,
+    "lon": 51.1771012
+  },
+  "tags": {
+    "addr:street": "1 микрорайон",
+    "barrier": "fence",
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 414848239,
+  "center": {
+    "lat": 43.6517589,
+    "lon": 51.1888040
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 414848780,
+  "center": {
+    "lat": 43.6605308,
+    "lon": 51.1822229
+  },
+  "tags": {
+    "addr:housenumber": "114/1",
+    "addr:street": "29А микрорайон",
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:wikidata": "Q115190155",
+    "building": "yes",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_92": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "phone": "+7 800 0800911",
+    "ref": "R-254",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes",
+    "website": "https://qazaqoil.kz"
+  }
+},
+{
+  "type": "way",
+  "id": 415280726,
+  "center": {
+    "lat": 43.6340645,
+    "lon": 51.1632225
+  },
+  "tags": {
+    "barrier": "fence",
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 415300154,
+  "center": {
+    "lat": 43.6777864,
+    "lon": 51.3174076
+  },
+  "tags": {
+    "addr:city": "Маңғыстау",
+    "addr:housenumber": "35/11",
+    "addr:street": "Курмангазы",
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 415309959,
+  "center": {
+    "lat": 43.6343785,
+    "lon": 51.1921762
+  },
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "fence",
+    "healthcare": "hospital",
+    "name": "Инфекционная больница",
+    "operator": "Областная"
+  }
+},
+{
+  "type": "way",
+  "id": 415424974,
+  "center": {
+    "lat": 43.5526118,
+    "lon": 51.3567334
+  },
+  "tags": {
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 415433850,
+  "center": {
+    "lat": 43.6569734,
+    "lon": 51.1642016
+  },
+  "tags": {
+    "addr:street": "25 микрорайон",
+    "amenity": "hospital",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Интертич",
+    "name:en": "Interteach",
+    "operator": "Interteach"
+  }
+},
+{
+  "type": "way",
+  "id": 415442537,
+  "center": {
+    "lat": 43.6324242,
+    "lon": 51.1859726
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Медгородок"
+  }
+},
+{
+  "type": "way",
+  "id": 415491407,
+  "center": {
+    "lat": 43.6374660,
+    "lon": 51.1825146
+  },
+  "tags": {
+    "amenity": "clinic",
+    "barrier": "fence",
+    "name": "Областной кожно-венерологический диспансер"
+  }
+},
+{
+  "type": "way",
+  "id": 418711980,
+  "center": {
+    "lat": 43.6359034,
+    "lon": 51.1728371
+  },
+  "tags": {
+    "landuse": "military",
+    "name": "Региональное управление Батыс"
+  }
+},
+{
+  "type": "way",
+  "id": 418959242,
+  "center": {
+    "lat": 43.6669232,
+    "lon": 51.1710041
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Qazaq Oil",
+    "brand:en": "Qazaq Oil",
+    "brand:kk": "Qazaq Oil",
+    "building": "yes",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil/",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:diesel": "yes",
+    "fuel:octane_92": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "Qazaq Oil",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "operator": "\"PetroRetail\"",
+    "ref": "R-246",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 419217677,
+  "center": {
+    "lat": 43.6624731,
+    "lon": 51.1884002
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Sinooil",
+    "brand:en": "Sinooil",
+    "brand:wikidata": "Q503182",
+    "building": "yes",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "name": "Sinooil",
+    "name:en": "Sinooil",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 419422903,
+  "center": {
+    "lat": 43.6286087,
+    "lon": 51.2054408
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 419472018,
+  "center": {
+    "lat": 43.6180571,
+    "lon": 51.2188119
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "ҚазМұнайГаз",
+    "brand:en": "KazMunayGas",
+    "brand:kk": "ҚазМұнайГаз",
+    "brand:ru": "КазМунайГаз",
+    "brand:wikidata": "Q1417227",
+    "building": "yes",
+    "contact:email": "marketing@petroretail.kz",
+    "contact:instagram": "https://www.instagram.com/azs_qazaq_oil",
+    "contact:phone": "+7 800 0800911",
+    "contact:website": "https://qazaqoil.kz",
+    "fuel:lpg": "yes",
+    "name": "Qazaq Oil",
+    "name:en": "Qazaq Oil",
+    "name:kk": "ҚазМұнайГаз",
+    "name:ru": "КазМунайГаз",
+    "opening_hours": "Mo-Su 00:05-23:50",
+    "ref": "R-321",
+    "shop": "convenience",
+    "source:ref": "http://www.azskmg.kz/ru/contact/",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 421988161,
+  "center": {
+    "lat": 43.6653175,
+    "lon": 51.1904154
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 438081957,
+  "center": {
+    "lat": 44.1202942,
+    "lon": 52.1728258
+  },
+  "tags": {
+    "addr:city": "Шетпе",
+    "addr:housenumber": "10/2",
+    "addr:postcode": "130400",
+    "addr:street": "микрорайон Жана Орпа-1",
+    "alt_name": "Емхана",
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Аурухана",
+    "name:ru": "Больница"
+  }
+},
+{
+  "type": "way",
+  "id": 456958513,
+  "center": {
+    "lat": 43.6941608,
+    "lon": 51.2959133
+  },
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "fence",
+    "name": "Мунайлинская ЦРБ",
+    "name:ru": "Мунайлинская ЦРБ"
+  }
+},
+{
+  "type": "way",
+  "id": 483733897,
+  "center": {
+    "lat": 43.6977491,
+    "lon": 51.3034923
+  },
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "fence",
+    "name": "Мунайлинская ЦРБ",
+    "name:ru": "Мунайлинская ЦРБ"
+  }
+},
+{
+  "type": "way",
+  "id": 492257789,
+  "center": {
+    "lat": 44.1387364,
+    "lon": 52.1386854
+  },
+  "tags": {
+    "addr:city": "Шетпе",
+    "addr:housenumber": "1/18",
+    "addr:street": "Промзона 1",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "газ",
+    "name:ru": "газ"
+  }
+},
+{
+  "type": "way",
+  "id": 493654755,
+  "center": {
+    "lat": 42.7754315,
+    "lon": 54.2669205
+  },
+  "tags": {
+    "alt_name": "Үстірт қорығы",
+    "boundary": "national_park",
+    "leisure": "nature_reserve",
+    "name": "Үстірт мемлекеттік табиғи қорығы",
+    "name:de": "Naturreservat Ustjurt",
+    "name:en": "Ustyurt Nature Reserve",
+    "name:it": "Riserva naturale di Ustyurt",
+    "name:ru": "Устюртский национальный заповедник",
+    "name:tr": "Ustyurt Millî Korusu",
+    "source": "Bing",
+    "start_date": "1984-07-12",
+    "wikidata": "Q6680093",
+    "wikipedia": "kk:Үстірт қорығы"
+  }
+},
+{
+  "type": "way",
+  "id": 493663576,
+  "center": {
+    "lat": 42.6721718,
+    "lon": 54.2759100
+  },
+  "tags": {
+    "natural": "wetland",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 493663944,
+  "center": {
+    "lat": 42.8589499,
+    "lon": 54.3865800
+  },
+  "tags": {
+    "natural": "wetland",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 547209411,
+  "center": {
+    "lat": 43.6699162,
+    "lon": 51.2439774
+  },
+  "tags": {
+    "addr:city": "Актау",
+    "addr:street": "A33",
+    "amenity": "fuel",
+    "building": "yes",
+    "contact:facebook": "https://facebook.com/sinooil.kz",
+    "contact:instagram": "https://instagram.com/sinooil.kz",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz",
+    "name": "Sinooil",
+    "name:ru": "Синойл",
+    "opening_hours": "Mo-Su 00:00-00:00",
+    "operator": "Sinooil"
+  }
+},
+{
+  "type": "way",
+  "id": 577108131,
+  "center": {
+    "lat": 43.3993055,
+    "lon": 51.6933334
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+    "name:ja": "カラキヤ・カラコル自然保護区",
+    "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:pl": "Państwowy rezerwat przyrody Karakiya-Karakol (zoologiczny)",
+    "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+    "old_name:en": "State Nature Sanctuary Qaraqïya-Qaraköl (zoological)",
+    "protect_class": "4",
+    "protection_title": "Государственный природный заказник",
+    "ref:WDPA": "62600",
+    "start_date": "1986",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+  }
+},
+{
+  "type": "way",
+  "id": 577108136,
+  "center": {
+    "lat": 43.5254647,
+    "lon": 51.3034203
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+    "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:pl": "Państwowy rezerwat przyrody Karakiya-Karakol (zoologiczny)",
+    "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+    "old_name:en": "State Nature Sanctuary Qaraqïya-Qaraköl (zoological)",
+    "protect_class": "4",
+    "protection_title": "Государственный природный заказник",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+  }
+},
+{
+  "type": "way",
+  "id": 577144567,
+  "center": {
+    "lat": 42.8800000,
+    "lon": 53.6852777
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "int_name": "Kendirli-Qayasan memlekettik qorğaw aymağı",
+    "leisure": "nature_reserve",
+    "name": "Кендірлі-Қаясан мемлекеттік қорығы аймағы",
+    "name:en": "Kenderly-Kayasan State Reserved Zone",
+    "name:fa": "منطقه حفاظت‌شده دولتی کندیرلی-قایه‌سان",
+    "name:kk": "Кендірлі-Қаясан мемлекеттік қорығы аймағы",
+    "name:kk-Arab": "كەندىرلى-قاياسان مەملەكەتتىك قورىعى ايماعى",
+    "name:pl": "Państwowa Strefa ochronna Kendirli-Kayasan",
+    "name:ru": "Кендерли-Каясанская государственная заповедная зона",
+    "protect_class": "1",
+    "protection_title": "Государственная заповедная зона",
+    "wikidata": "Q108783664"
+  }
+},
+{
+  "type": "way",
+  "id": 651639451,
+  "center": {
+    "lat": 43.8584110,
+    "lon": 51.0845413
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "airfield"
+  }
+},
+{
+  "type": "way",
+  "id": 651639453,
+  "center": {
+    "lat": 43.8607285,
+    "lon": 51.0761993
+  },
+  "tags": {
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 651639454,
+  "center": {
+    "lat": 43.8601889,
+    "lon": 51.0771833
+  },
+  "tags": {
+    "building": "yes",
+    "landuse": "military",
+    "military": "office"
+  }
+},
+{
+  "type": "way",
+  "id": 651639456,
+  "center": {
+    "lat": 43.8611267,
+    "lon": 51.0757320
+  },
+  "tags": {
+    "building": "bunker",
+    "landuse": "military",
+    "military": "bunker"
+  }
+},
+{
+  "type": "way",
+  "id": 651639457,
+  "center": {
+    "lat": 43.8608177,
+    "lon": 51.0762493
+  },
+  "tags": {
+    "building": "bunker",
+    "landuse": "military",
+    "military": "bunker"
+  }
+},
+{
+  "type": "way",
+  "id": 677288124,
+  "center": {
+    "lat": 43.6255375,
+    "lon": 53.8196262
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "солончак Акпан",
+    "natural": "water",
+    "salt": "yes",
+    "water": "lake",
+    "wetland": "saltmarsh"
+  }
+},
+{
+  "type": "way",
+  "id": 689600353,
+  "center": {
+    "lat": 44.5040493,
+    "lon": 50.2662992
+  },
+  "tags": {
+    "landuse": "military",
+    "note": "в/ч"
+  }
+},
+{
+  "type": "way",
+  "id": 738370483,
+  "center": {
+    "lat": 43.3491863,
+    "lon": 52.8338343
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 750045782,
+  "center": {
+    "lat": 44.5040159,
+    "lon": 50.2807322
+  },
+  "tags": {
+    "amenity": "hospital",
+    "int_name": "Tüpqarağan ortalıq awrwxanası",
+    "name": "Түпқараған орталық ауруханасы",
+    "name:kk": "Түпқараған орталық ауруханасы",
+    "name:ru": "Тупкараганская центральная больница"
+  }
+},
+{
+  "type": "way",
+  "id": 773682044,
+  "center": {
+    "lat": 43.6857228,
+    "lon": 51.1968757
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "addr:housenumber": "18/5",
+    "addr:street": "Промзона 9",
+    "amenity": "fuel",
+    "brand": "Гелиос",
+    "brand:en": "Helios",
+    "brand:wikidata": "Q62286471",
+    "name": "Гелиос",
+    "name:en": "Helios"
+  }
+},
+{
+  "type": "way",
+  "id": 785756842,
+  "center": {
+    "lat": 43.7890654,
+    "lon": 51.0633252
+  },
+  "tags": {
+    "addr:city": "Акшукур",
+    "addr:housenumber": "160",
+    "addr:street": "Промзона",
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 796724434,
+  "center": {
+    "lat": 45.2772695,
+    "lon": 55.1800679
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "232",
+    "addr:street": "Бейімбет Майлин",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Поликлиника",
+    "name:ru": "Поликлиника"
+  }
+},
+{
+  "type": "way",
+  "id": 800618690,
+  "center": {
+    "lat": 45.0386319,
+    "lon": 55.7535742
+  },
+  "tags": {
+    "addr:city": "Акжигит",
+    "addr:housenumber": "7",
+    "addr:street": "Тауелсиздик",
+    "amenity": "clinic",
+    "building": "hospital",
+    "name": "Амбулатория",
+    "name:ru": "Амбулатория"
+  }
+},
+{
+  "type": "way",
+  "id": 826244909,
+  "center": {
+    "lat": 43.3422779,
+    "lon": 52.8435112
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 828435582,
+  "center": {
+    "lat": 43.1979192,
+    "lon": 51.6747799
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes",
+    "building:levels": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1018568887,
+  "center": {
+    "lat": 45.3600637,
+    "lon": 55.1596162
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1068828447,
+  "center": {
+    "lat": 44.3146843,
+    "lon": 53.5625484
+  },
+  "tags": {
+    "amenity": "fuel",
+    "fuel:lpg": "yes",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1118646146,
+  "center": {
+    "lat": 45.4476808,
+    "lon": 56.1046999
+  },
+  "tags": {
+    "addr:city": "Турыш",
+    "addr:housenumber": "130а",
+    "addr:street": "1-я зона",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Акимат",
+    "name:ru": "Акимат"
+  }
+},
+{
+  "type": "way",
+  "id": 1122054055,
+  "center": {
+    "lat": 45.0390140,
+    "lon": 55.7515918
+  },
+  "tags": {
+    "barrier": "fence",
+    "military": "barracks"
+  }
+},
+{
+  "type": "way",
+  "id": 1167878702,
+  "center": {
+    "lat": 44.8934263,
+    "lon": 56.0013016
+  },
+  "tags": {
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1188792694,
+  "center": {
+    "lat": 44.5422348,
+    "lon": 50.2518101
+  },
+  "tags": {
+    "addr:city": "Баутино",
+    "addr:housenumber": "25",
+    "addr:street": "улица Саттигул Жангабылов",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Баутинская врачебная амбулатория"
+  }
+},
+{
+  "type": "way",
+  "id": 1188792754,
+  "center": {
+    "lat": 44.5421324,
+    "lon": 50.2522821
+  },
+  "tags": {
+    "addr:city": "Баутино",
+    "addr:housenumber": "25/10",
+    "addr:street": "улица Саттигул Жангабылов",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Ықылас клиника"
+  }
+},
+{
+  "type": "way",
+  "id": 1214131628,
+  "center": {
+    "lat": 45.3398560,
+    "lon": 55.1778358
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1218753570,
+  "center": {
+    "lat": 43.3729137,
+    "lon": 53.3759771
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1229862898,
+  "center": {
+    "lat": 45.3625801,
+    "lon": 55.3536951
+  },
+  "tags": {
+    "natural": "wetland",
+    "wetland": "wet_meadow"
+  }
+},
+{
+  "type": "way",
+  "id": 1245979610,
+  "center": {
+    "lat": 46.1949423,
+    "lon": 54.4531029
+  },
+  "tags": {
+    "addr:city": "Боранқұл",
+    "amenity": "fuel",
+    "building": "yes",
+    "building:levels": "1",
+    "layer": "-1"
+  }
+},
+{
+  "type": "way",
+  "id": 1303775391,
+  "center": {
+    "lat": 43.3522689,
+    "lon": 52.9118990
+  },
+  "tags": {
+    "description": "Air defense radar site",
+    "landuse": "military"
+  }
+},
+{
+  "type": "way",
+  "id": 1386685337,
+  "center": {
+    "lat": 43.8207722,
+    "lon": 53.7047338
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1386685338,
+  "center": {
+    "lat": 43.9243046,
+    "lon": 53.5029244
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1388803035,
+  "center": {
+    "lat": 43.3418964,
+    "lon": 52.8601867
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Роддом"
+  }
+},
+{
+  "type": "way",
+  "id": 1391308448,
+  "center": {
+    "lat": 43.5727487,
+    "lon": 53.4303224
+  },
+  "tags": {
+    "natural": "wetland",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "way",
+  "id": 1448694984,
+  "center": {
+    "lat": 43.3589039,
+    "lon": 52.9010627
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1496899870,
+  "center": {
+    "lat": 44.2855036,
+    "lon": 51.9168641
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496903402,
+  "center": {
+    "lat": 44.2815101,
+    "lon": 51.8004409
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496907472,
+  "center": {
+    "lat": 44.3359797,
+    "lon": 51.8244390
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496918022,
+  "center": {
+    "lat": 44.1531694,
+    "lon": 52.3776852
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496918024,
+  "center": {
+    "lat": 44.1349831,
+    "lon": 52.5435754
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496918029,
+  "center": {
+    "lat": 44.1464973,
+    "lon": 52.4801334
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496918030,
+  "center": {
+    "lat": 44.1490755,
+    "lon": 52.4764201
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1496918059,
+  "center": {
+    "lat": 43.9152584,
+    "lon": 53.0492297
+  },
+  "tags": {
+    "natural": "wetland"
+  }
+},
+{
+  "type": "way",
+  "id": 1528438747,
+  "center": {
+    "lat": 43.3262057,
+    "lon": 53.5663533
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes",
+    "wetland": "saltmarsh"
+  }
+},
+{
+  "type": "way",
+  "id": 1528873881,
+  "center": {
+    "lat": 43.5315480,
+    "lon": 53.4700406
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1528873882,
+  "center": {
+    "lat": 43.5204619,
+    "lon": 53.4782052
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1528873883,
+  "center": {
+    "lat": 43.5329937,
+    "lon": 53.4512061
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1574982775,
+  "center": {
+    "lat": 43.7021779,
+    "lon": 51.1777215
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Prins Gaz"
+  }
+},
+{
+  "type": "way",
+  "id": 1574982776,
+  "center": {
+    "lat": 43.7023146,
+    "lon": 51.1778865
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "АГЗС Кездесу"
+  }
+},
+{
+  "type": "relation",
+  "id": 3987743,
+  "center": {
+    "lat": 41.7791882,
+    "lon": 50.4385939
+  },
+  "tags": {
+    "alt_name:ar": "بحر القزوين;بحر الخزر;بحر الخرز;بحيرة قزوين",
+    "alt_name:eo": "Kaspia Maro",
+    "alt_name:fa": "دریای کاسپین",
+    "alt_name:glk": "کاسپينˇ گر",
+    "alt_name:io": "Kaspia Maro",
+    "alt_name:ru": "Каспий",
+    "alt_name:vi": "Lý Hải",
+    "ele": "-21",
+    "fishing": "yes",
+    "gns:dsg": "SEA",
+    "gns:uni": "-2149697",
+    "name": "Каспий теңізі - Hazar deňzi - دریای خزر - Xəzər dənizi - Каспийское море - دریای مازندران",
+    "name:af": "Kaspiese See",
+    "name:am": "ካስፒያን ባሕር",
+    "name:ar": "بحر قزوين",
+    "name:arc": "ܝܡܐ ܐܚܪܝܐ",
+    "name:av": "Каспий ралъад",
+    "name:avk": "Kaspa bira",
+    "name:az": "Xəzər dənizi",
+    "name:az-cyr": "Хәзәр дәнизи",
+    "name:azb": "خزر دنیزی",
+    "name:ba": "Каспий диңгеҙе",
+    "name:bar": "Kaspischs Meer",
+    "name:be": "Каспійскае мора",
+    "name:be-tarask": "Касьпійскае мора",
+    "name:bg": "Каспийско море",
+    "name:br": "Mor Kaspia",
+    "name:ca": "Mar Càspia",
+    "name:ce": "Каспий-хӀорд",
+    "name:ckb": "دەریای قەزوین",
+    "name:cs": "Kaspické moře",
+    "name:cv": "Каспи тинĕсĕ",
+    "name:cy": "Môr Caspia",
+    "name:da": "Kaspiske Hav",
+    "name:de": "Kaspisches Meer",
+    "name:el": "Κασπία Θάλασσα",
+    "name:en": "Caspian Sea",
+    "name:eo": "Kaspio",
+    "name:es": "Mar Caspio",
+    "name:et": "Kaspia meri",
+    "name:eu": "Kaspiar itsasoa",
+    "name:fa": "دریای خزر",
+    "name:fi": "Kaspianmeri",
+    "name:fo": "Kaspiska havið",
+    "name:fr": "Mer Caspienne",
+    "name:fur": "Mâr Caspi",
+    "name:fy": "Kaspyske See",
+    "name:ga": "Muir Chaisp",
+    "name:gan": "裡海",
+    "name:glk": "کاسپی دریا",
+    "name:hak": "Lî-hói",
+    "name:he": "הים הכספי",
+    "name:hi": "कैस्पियन सागर",
+    "name:hr": "Kaspijsko jezero",
+    "name:hsb": "Kaspiske morjo",
+    "name:hu": "Kaszpi-tenger",
+    "name:hy": "Կասպից ծով",
+    "name:ia": "Mar Caspie",
+    "name:id": "Laut Kaspia",
+    "name:io": "Kaspia",
+    "name:is": "Kaspíahaf",
+    "name:it": "Mar Caspio",
+    "name:ja": "カスピ海",
+    "name:jbo": "kaspi,an. xamsi",
+    "name:ka": "კასპიის ზღვა",
+    "name:kaa": "Kaspiy teńizi",
+    "name:kab": "Ilel n Kaspi",
+    "name:kbd": "Хы Къарс",
+    "name:kk": "Каспий теңізі",
+    "name:kk-Arab": "كاسپىيي تەڭىزى",
+    "name:kmr": "دەریایا قەزوینێ",
+    "name:kn": "ಕ್ಯಾಸ್ಪಿಯನ್ ಸಮುದ್ರ",
+    "name:ko": "카스피 해",
+    "name:ku": "Deryaya Qezwînê",
+    "name:ku-Arab": "دەریایا قەزوینێ",
+    "name:lb": "Kaspescht Mier",
+    "name:lbe": "Каспи хьхьири",
+    "name:lez": "Каспи гьуьл",
+    "name:lfn": "Mar Caspio",
+    "name:lrc": "دریا خزر",
+    "name:lt": "Kaspijos jūra",
+    "name:lv": "Kaspijas jūra",
+    "name:ml": "കാസ്പിയൻ കടൽ",
+    "name:mn": "Каспийн тэнгис",
+    "name:mr": "कॅस्पियन समुद्र",
+    "name:ms": "Laut Kaspia",
+    "name:mzn": "مازرون دریا",
+    "name:nan": "Caspi Hái",
+    "name:nds-nl": "Kaspiese Zee",
+    "name:nl": "Kaspische Zee",
+    "name:no": "Det kaspiske hav",
+    "name:oc": "Mar Caspiana",
+    "name:os": "Къаспы денджыз",
+    "name:ota": "خزر دنیزی",
+    "name:pa": "ਕੈਸਪੀਅਨ ਸਮੁੰਦਰ",
+    "name:pl": "Morze Kaspijskie",
+    "name:pnb": "کیسپیئن سمندر",
+    "name:pt": "Mar Cáspio",
+    "name:ro": "Marea Caspică",
+    "name:roa-rup": "Amarea Caspicâ",
+    "name:ru": "Каспийское море",
+    "name:rue": "Каспіцьке море",
+    "name:sah": "Каспий байҕала",
+    "name:sh": "Kaspijsko more",
+    "name:sk": "Kaspické more",
+    "name:sl": "Kaspijsko jezero",
+    "name:so": "Bada Qaswiin",
+    "name:sq": "Liqeni Kas",
+    "name:sr": "Каспијско језеро",
+    "name:sv": "Kaspiska havet",
+    "name:syc": "ܝܡܐ ܕܐܝܒܪܝܐ",
+    "name:ta": "காசுப்பியன் கடல்",
+    "name:te": "ఖాస్పియన్ సముద్రం",
+    "name:tg": "Баҳри Каспий",
+    "name:tk": "Hazar deňzi",
+    "name:tl": "Dagat Caspian",
+    "name:tr": "Hazar Denizi",
+    "name:tt": "Каспий диңгезе",
+    "name:uk": "Каспійське море",
+    "name:ur": "بحیرہ قزوین",
+    "name:uz": "Kaspiy dengizi",
+    "name:uz-cyr": "Каспий денгизи",
+    "name:vi": "Biển Caspi",
+    "name:yi": "קאספישער ים",
+    "name:yue": "裏海",
+    "name:zh": "里海",
+    "name:zh-Hans": "里海",
+    "name:zh-Hant": "裏海",
+    "natural": "water",
+    "old_name:fa": "دریای مازندران",
+    "place": "sea",
+    "salt": "yes",
+    "source:name:oc": "ieo-bdtopoc",
+    "sqkm": "371000",
+    "type": "multipolygon",
+    "water": "lake",
+    "wikidata": "Q5484",
+    "wikimedia_commons": "Category:Caspian Sea",
+    "wikipedia": "en:Caspian Sea"
+  }
+},
+{
+  "type": "relation",
+  "id": 5911014,
+  "center": {
+    "lat": 45.4047664,
+    "lon": 55.9782015
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5965692,
+  "center": {
+    "lat": 43.9835214,
+    "lon": 53.2264688
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5965693,
+  "center": {
+    "lat": 44.0008344,
+    "lon": 53.2782304
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Тұзбайыр",
+    "name:en": "Tuzbair",
+    "name:kk": "Тұзбайыр",
+    "name:ru": "Сор Тузбаир",
+    "name:tk": "Duzbaýyr",
+    "natural": "water",
+    "salt": "yes",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 6123655,
+  "center": {
+    "lat": 45.1135848,
+    "lon": 53.5307867
+  },
+  "tags": {
+    "natural": "wetland",
+    "note": "seasonal shallow water, mostly spring and early summer; not a part of Caspian Sea",
+    "salt": "yes",
+    "seasonal": "yes",
+    "type": "multipolygon",
+    "wetland": "saltmarsh"
+  }
+},
+{
+  "type": "relation",
+  "id": 6124574,
+  "center": {
+    "lat": 45.5880453,
+    "lon": 52.8640222
+  },
+  "tags": {
+    "alt_name:ru": "Мёртвый Култук",
+    "int_name": "Dead Kultuk",
+    "intermittent": "yes",
+    "name": "Өлі қолтық шығанағы",
+    "name:az": "Myortvıy Kultuk körfəzi",
+    "name:en": "Dead Kultuk",
+    "name:fr": "Kultuk mort",
+    "name:kk": "Өлі қолтық шығанағы",
+    "name:la": "Kultuk Mortuus",
+    "name:ru": "Мёртвый Култук",
+    "name:uk": "Мертвий Култук",
+    "natural": "water",
+    "old_name:en": "Komsomoliets Bay;Tsesarevich Bay",
+    "salt": "yes",
+    "source:name:kk": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Маңғыстау_облысының_шолу_картасы.png",
+    "type": "multipolygon",
+    "wikidata": "Q4310520",
+    "wikipedia": "en:Dead Kultuk"
+  }
+},
+{
+  "type": "relation",
+  "id": 6124585,
+  "center": {
+    "lat": 45.3708990,
+    "lon": 51.9169367
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "name": "месторождение Каламкас",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8756055,
+  "center": {
+    "lat": 44.7796766,
+    "lon": 51.2852953
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "wetland",
+    "salt": "yes",
+    "type": "multipolygon",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "relation",
+  "id": 8765830,
+  "center": {
+    "lat": 44.7101504,
+    "lon": 51.3514595
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "int_name": "Aqtaw-Bozaşı respwblïkalıq zoologïyalıq qorıqşa",
+    "leisure": "nature_reserve",
+    "name:en": "Aqtaw-Bozaşi republican zoological reserve",
+    "name:kk": "Ақтау-Бозашы республикалық зоологиялық қорықша",
+    "name:pl": "Republikański rezerwat zoologiczny Aktau-Bozaszy",
+    "name:ru": "Ақтау-Бозашы республикалық зоологиялық қорықша",
+    "name:uk": "Актау-Бузачі республіканський природній заповідник",
+    "protect_class": "4",
+    "protection_title": "Государственный природный заказник",
+    "type": "multipolygon",
+    "wikidata": "Q16433738",
+    "wikipedia": "kk:Ақтау-Бозашы қорықшасы"
+  }
+},
+{
+  "type": "relation",
+  "id": 9587538,
+  "center": {
+    "lat": 43.3717730,
+    "lon": 51.7921597
+  },
+  "tags": {
+    "int_name": "Batır köli",
+    "intermittent": "yes",
+    "name": "Батыр көлі",
+    "name:kk": "Батыр көлі",
+    "name:ru": "озеро Батыр",
+    "natural": "water",
+    "salt": "yes",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 14472344,
+  "center": {
+    "lat": 41.2484908,
+    "lon": 55.9344004
+  },
+  "tags": {
+    "name": "Қазақлысор Gazaklyşor Qozoqlisor",
+    "name:en": "Kazaklyshor",
+    "name:kk": "Қазақлысор",
+    "name:ru": "солончак Казаклышор",
+    "name:tk": "Gazaklyşor",
+    "name:uz": "Qozoqlisor",
+    "natural": "wetland",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19172858,
+  "center": {
+    "lat": 43.3126097,
+    "lon": 54.0596530
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "relation",
+  "id": 19172861,
+  "center": {
+    "lat": 43.3705331,
+    "lon": 54.0982461
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon",
+    "wetland": "marsh"
+  }
+},
+{
+  "type": "relation",
+  "id": 19172863,
+  "center": {
+    "lat": 43.3583376,
+    "lon": 54.0925061
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon",
+    "wetland": "marsh"
+  }
+},
+{
+  "type": "relation",
+  "id": 19172864,
+  "center": {
+    "lat": 43.2853339,
+    "lon": 54.1686047
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "relation",
+  "id": 19198849,
+  "center": {
+    "lat": 43.5059115,
+    "lon": 53.5039115
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19198851,
+  "center": {
+    "lat": 43.5056938,
+    "lon": 53.5070658
+  },
+  "tags": {
+    "natural": "wetland",
+    "type": "multipolygon",
+    "wetland": "tidalflat"
+  }
+},
+{
+  "type": "relation",
+  "id": 21251608,
+  "center": {
+    "lat": 45.7157688,
+    "lon": 51.1561057
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Государственная заповедная зона в северной части Каспийского моря",
+    "name:en": "State Reserved Zone in Northern part of Caspian Sea",
+    "name:zh": "里海北部国家保留区",
+    "operator": "Forestry and Wildlife Committee of the Ministry of Ecology, Geology and Natural Resources",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

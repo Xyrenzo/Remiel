@@ -1,0 +1,21 @@
+== maxzoom 15
+2026/11/28 21:15:21 extract.go:401: fetching 13 dirs, 13 chunks, 8 requests
+2026/11/28 21:15:29 extract.go:441: Region tiles 420346, result tile entries 83017
+2026/11/28 21:15:29 extract.go:450: fetching 83017 tiles, 226 chunks, 51 requests
+2026/11/28 21:15:29 extract.go:606: Completed in 10.5248837s with 4 download threads (7887.68810813558 tiles/s).
+2026/11/28 21:15:29 extract.go:611: Extract required 62 total requests.
+2026/11/28 21:15:29 extract.go:612: Extract transferred 23 MB (overfetch 0.05) for an archive size of 22 MB
+== maxzoom 14
+2026/11/28 21:15:31 extract.go:401: fetching 9 dirs, 9 chunks, 7 requests
+2026/11/28 21:15:39 extract.go:441: Region tiles 105650, result tile entries 32432
+2026/11/28 21:15:39 extract.go:450: fetching 32432 tiles, 174 chunks, 50 requests
+2026/11/28 21:15:39 extract.go:606: Completed in 9.5057935s with 4 download threads (3411.8140689675197 tiles/s).
+2026/11/28 21:15:39 extract.go:611: Extract required 60 total requests.
+2026/11/28 21:15:39 extract.go:612: Extract transferred 11 MB (overfetch 0.05) for an archive size of 10 MB
+== maxzoom 12
+2026/11/28 21:15:40 extract.go:401: fetching 5 dirs, 5 chunks, 5 requests
+2026/11/28 21:15:45 extract.go:441: Region tiles 6813, result tile entries 4188
+2026/11/28 21:15:45 extract.go:450: fetching 4188 tiles, 89 chunks, 37 requests
+2026/11/28 21:15:45 extract.go:606: Completed in 5.7863627s with 4 download threads (723.7707377036701 tiles/s).
+2026/11/28 21:15:45 extract.go:611: Extract required 45 total requests.
+2026/11/28 21:15:45 extract.go:612: Extract transferred 2.7 MB (overfetch 0.05) for an archive size of 2.6 MB

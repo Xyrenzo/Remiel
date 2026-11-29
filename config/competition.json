@@ -1,0 +1,4 @@
+{
+  "missingPolicy": "literal",
+  "missingPolicyNote": "ADR-005: literal = any missing mandatory value (ТЗ §5 trip input, except fields the ТЗ marks optional) -> level insufficient_data + missing_fields; proven factors are still listed. 'kleene' is internal analysis only, not the competition default."
+}

@@ -1,0 +1,19 @@
+{
+ "tests": 40000,
+ "mismatch": 0,
+ "unreachable": 14206,
+ "sEqT": 524,
+ "ties": 3694,
+ "fallback": 1620,
+ "floatMismatch": 20,
+ "byClass": {
+  "int": 10000,
+  "dec": 10000,
+  "zero": 10000,
+  "mixed": 10000,
+  "int_ties": 1107,
+  "zero_ties": 1688,
+  "mixed_ties": 432,
+  "dec_ties": 467
+ }
+}

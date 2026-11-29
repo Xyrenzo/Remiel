@@ -1,0 +1,18 @@
+[out:json][timeout:180];
+area(3600215686)->.r;
+way(area.r)["highway"="trunk"]; out count;
+way(area.r)["highway"="primary"]; out count;
+way(area.r)["highway"="secondary"]; out count;
+way(area.r)["highway"="tertiary"]; out count;
+way(area.r)["highway"="unclassified"]; out count;
+way(area.r)["highway"="track"]; out count;
+way(area.r)["highway"="service"]; out count;
+way(area.r)["highway"="residential"]; out count;
+way(area.r)["highway"="path"]; out count;
+way(area.r)["highway"]; out count;
+way(area.r)["highway"]["surface"]; out count;
+way(area.r)["highway"]["tracktype"]; out count;
+way(area.r)["highway"="track"]["surface"]; out count;
+way(area.r)["highway"="track"]["tracktype"]; out count;
+way(area.r)["highway"]["smoothness"]; out count;
+way(area.r)["highway"]["4wd_only"]; out count;

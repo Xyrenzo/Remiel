@@ -1,0 +1,32 @@
+{
+ "node": "v24.16.0",
+ "n": 48957,
+ "m": 119158,
+ "giant": 47245,
+ "buildMs": 47.7,
+ "graphHeapMB": 12.8,
+ "rssMB": 120,
+ "singlePairMs": {
+  "median": 2.7,
+  "p95": 5.19,
+  "max": 10.14
+ },
+ "settledMedian": 24519,
+ "pathKmMedian": 306.8,
+ "fullSSSPms": {
+  "median": 4.83,
+  "p95": 5.49
+ },
+ "corner": {
+  "ms": 5.03,
+  "km": 778.315,
+  "edges": 460,
+  "fallback": false
+ },
+ "timeBounded60min": {
+  "medianMs": 0.15,
+  "lastNodes": 207,
+  "lastIntervals": 529,
+  "lastPartial": 61
+ }
+}

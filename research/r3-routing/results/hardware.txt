@@ -1,0 +1,6 @@
+date_utc: 2026-11-28T16:32:39Z
+node: v24.16.0
+os: MINGW64_NT-10.0-26300 Xyrenzo 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+12th Gen Intel(R) Core(TM) i5-12450H
+logical_cpus: 12
+ram_gb: 15.7

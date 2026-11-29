@@ -1,0 +1,11 @@
+{
+  "routing.backend": "dijkstra",
+  "ai.dense": true,
+  "ai.llm": false,
+  "ai.online": false,
+  "psp": true,
+  "vehicle.obd": true,
+  "predict.eta": true,
+  "predict.network": true,
+  "predict.location": true
+}

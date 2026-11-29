@@ -1,0 +1,50 @@
+# dependencies & builds
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+!packages/coverage/
+*.tsbuildinfo
+# Android
+apps/mobile/android/.gradle/
+apps/mobile/android/app/build/
+apps/mobile/android/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+# large/raw artifacts (fetched by scripts, never committed)
+.cache/
+models/
+*.gguf
+*.onnx
+*.pbf
+*.pmtiles
+# runtime state & secrets
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+*.key
+.claude/settings.local.json
+# research scratch
+research/**/node_modules/
+research/**/hf_cache/
+
+# python envs
+.venv/
+__pycache__/
+*.pyc
+.idea/
+research/mobile-poc/gradle-build.log
+
+# Release signing keys (local only)
+*.jks
+*.keystore
+signing/
+
+# Local logs
+.logs/

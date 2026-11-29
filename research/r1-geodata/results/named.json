@@ -1,0 +1,1431 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T16:22:21Z",
+    "timestamp_areas_base": "2026-11-28T11:02:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3016355999,
+  "lat": 44.1602062,
+  "lon": 52.9472117,
+  "tags": {
+    "name": "Бекет № 10",
+    "name:en": "Siding № 10",
+    "name:kk": "Бекет № 10",
+    "name:ru": "Разъезд № 10-Г",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3357640682,
+  "lat": 43.3333239,
+  "lon": 52.8510726,
+  "tags": {
+    "name": "Шерқала",
+    "tourism": "motel"
+  }
+},
+{
+  "type": "node",
+  "id": 3725910223,
+  "lat": 44.2548095,
+  "lon": 52.0062548,
+  "tags": {
+    "ele": "307",
+    "name": "Шеркала",
+    "name:en": "Sherkala",
+    "name:kk": "Шерқала",
+    "name:ru": "Шеркала",
+    "natural": "peak",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "node",
+  "id": 3751195748,
+  "lat": 43.5492500,
+  "lon": 53.3903364,
+  "tags": {
+    "name": "Шопан Ата",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3785014848,
+  "lat": 44.9542453,
+  "lon": 54.8075796,
+  "tags": {
+    "name": "Бекет № 2",
+    "name:en": "Siding № 2",
+    "name:kk": "Бекет № 2",
+    "name:ru": "Разъезд №2-Г",
+    "railway": "station",
+    "uic_name": "Rzd.n2-g",
+    "uic_ref": "2700399"
+  }
+},
+{
+  "type": "node",
+  "id": 3785019403,
+  "lat": 45.0788563,
+  "lon": 55.0482961,
+  "tags": {
+    "name": "Бекет № 1",
+    "name:en": "Siding № 1",
+    "name:kk": "Бекет № 1",
+    "name:ru": "Разъезд № 1",
+    "railway": "station",
+    "ref_name": "N1 Разъезд",
+    "uic_name": "Eskara",
+    "uic_ref": "2700708"
+  }
+},
+{
+  "type": "node",
+  "id": 3785023818,
+  "lat": 44.8338236,
+  "lon": 54.5442933,
+  "tags": {
+    "esr:user": "663005",
+    "name": "Устюрт",
+    "name:ru": "Устюрт",
+    "railway": "station",
+    "uic_name": "Ustjurt",
+    "uic_ref": "2704815"
+  }
+},
+{
+  "type": "node",
+  "id": 3785026318,
+  "lat": 44.5992193,
+  "lon": 54.0369517,
+  "tags": {
+    "name": "Бекет № 6",
+    "name:en": "Siding № 6",
+    "name:kk": "Бекет № 6",
+    "name:ru": "Разъезд № 6-Г",
+    "railway": "station",
+    "uic_name": "Rzd.n6-g",
+    "uic_ref": "2700397"
+  }
+},
+{
+  "type": "node",
+  "id": 4036867229,
+  "lat": 44.1601009,
+  "lon": 52.9472085,
+  "tags": {
+    "name": "Бекет № 10",
+    "name:en": "Siding № 10",
+    "name:kk": "Бекет № 10",
+    "name:ru": "Разъезд № 10-Г",
+    "railway": "station",
+    "uic_name": "Rzd.n10-g",
+    "uic_ref": "2700395"
+  }
+},
+{
+  "type": "node",
+  "id": 4164640493,
+  "lat": 43.6860836,
+  "lon": 51.2860617,
+  "tags": {
+    "alt_name:ru": "Мангистау-3",
+    "name": "Айрақты",
+    "name:kk": "Айрақты",
+    "name:ru": "Айрақты",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4282130412,
+  "lat": 43.4173442,
+  "lon": 54.1425867,
+  "tags": {
+    "ele": "287",
+    "int_name": "Bozjıra traktisi",
+    "man_made": "survey_point",
+    "name": "Бозжыра трактісі",
+    "name:kk": "Бозжыра трактісі",
+    "name:ru": "урочище Босжира",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4565144491,
+  "lat": 43.6778265,
+  "lon": 51.1600000,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Бекет",
+    "name:kk": "Бекет",
+    "operator": "Адам",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4565165790,
+  "lat": 44.2979278,
+  "lon": 51.4215102,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Бекет",
+    "name:kk": "Бекет"
+  }
+},
+{
+  "type": "node",
+  "id": 4693827695,
+  "lat": 44.4334126,
+  "lon": 51.1389113,
+  "tags": {
+    "amenity": "place_of_worship",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1760",
+    "location": "underground",
+    "name": "Шақпақ ата мешіті",
+    "name:en": "Shakpak Ata",
+    "name:kk": "Шақпақ ата мешіті",
+    "name:ru": "Шакпак-Ата",
+    "ref:whc": "1760-004",
+    "religion": "muslim",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2026",
+    "wikidata": "Q12570052",
+    "wikipedia": "kk:Шақпақ ата мешіті"
+  }
+},
+{
+  "type": "node",
+  "id": 5139284549,
+  "lat": 44.2374000,
+  "lon": 52.1261750,
+  "tags": {
+    "ele": "311",
+    "name": "Ктайайракты",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5139284550,
+  "lat": 44.2355556,
+  "lon": 52.0880667,
+  "tags": {
+    "ele": "351",
+    "name": "Жайракты",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5169606743,
+  "lat": 44.0498268,
+  "lon": 53.1722580,
+  "tags": {
+    "ele": "272",
+    "name": "Тузбаир",
+    "name:kk": "Тұзбайьір",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5784029453,
+  "lat": 44.0000000,
+  "lon": 55.9000000,
+  "tags": {
+    "fixme": "make relation",
+    "name": "Үстірт",
+    "name:cs": "Ustjurtská plošina",
+    "name:en": "Ustyurt Plateau",
+    "name:kk": "Үстірт",
+    "name:ru": "Устюрт",
+    "natural": "plateau",
+    "old_name": "Усть Урт",
+    "short_name:cs": "Ustjurt",
+    "wikidata": "Q913329",
+    "wikipedia": "ru:Устюрт"
+  }
+},
+{
+  "type": "node",
+  "id": 5912323460,
+  "lat": 43.9796297,
+  "lon": 51.7506909,
+  "tags": {
+    "name": "15 бекет",
+    "name:en": "15 beket",
+    "name:kk": "15 бекет",
+    "name:ru": "разъезд 15",
+    "place": "village",
+    "population": "54",
+    "population:date": "2021-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 6341794847,
+  "lat": 43.4228320,
+  "lon": 53.7990908,
+  "tags": {
+    "ele": "165",
+    "name": "Бокты",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 6458589385,
+  "lat": 44.0472415,
+  "lon": 53.1585989,
+  "tags": {
+    "name": "Вид на Тузбаир",
+    "name:kk": "сор Тұзбайьір",
+    "name:ru": "Вид на Тузбаир",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 6861329787,
+  "lat": 44.0389112,
+  "lon": 53.1585929,
+  "tags": {
+    "name": "Вид на Тузбаир",
+    "name:ru": "Вид на Тузбаир",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 7195503687,
+  "lat": 44.4083268,
+  "lon": 53.6782788,
+  "tags": {
+    "name": "Бекет № 7",
+    "name:en": "Siding № 7",
+    "name:kk": "Бекет № 7",
+    "name:ru": "Разъезд № 7",
+    "network": "КТЖ",
+    "operator": "Мангистаусское отделение",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7333171289,
+  "lat": 43.5971341,
+  "lon": 54.0701597,
+  "tags": {
+    "amenity": "place_of_worship",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1760",
+    "name": "Бекет-Ата",
+    "name:en": "Beket Ata underground mosque",
+    "name:ru": "Подземная мечеть Бекет-Ата",
+    "ref:whc": "1760-001",
+    "religion": "muslim",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2026",
+    "wikidata": "Q25490231",
+    "wikipedia": "kk:Маңғыстау жер асты мешіті"
+  }
+},
+{
+  "type": "node",
+  "id": 7944295885,
+  "lat": 42.5965093,
+  "lon": 54.2956521,
+  "tags": {
+    "name": "Карынжарык",
+    "name:ru": "Устюртский заповедник",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 8559121079,
+  "lat": 44.9544086,
+  "lon": 54.8073657,
+  "tags": {
+    "name": "Бекет № 2",
+    "name:en": "Siding № 2",
+    "name:ru": "Разъезд № 2",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10595886827,
+  "lat": 44.2485960,
+  "lon": 51.9882917,
+  "tags": {
+    "name": "Акмыш",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 11657911605,
+  "lat": 44.3187821,
+  "lon": 51.6666198,
+  "tags": {
+    "name": "Торыш",
+    "name:kk": "Торыш",
+    "name:ru": "Торыш",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11772083289,
+  "lat": 44.4713760,
+  "lon": 51.0122503,
+  "tags": {
+    "amenity": "place_of_worship",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1760",
+    "name": "Сұлтан епе мешіті",
+    "name:en": "Sultan-Epe",
+    "ref:whc": "1760-005",
+    "religion": "muslim",
+    "tourism": "attraction",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2026",
+    "wikidata": "Q12563915",
+    "wikipedia": "kk:Сұлтан епе жер асты мешіті"
+  }
+},
+{
+  "type": "node",
+  "id": 11775547571,
+  "lat": 43.5482040,
+  "lon": 53.3878591,
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "check_date": "2026-03-24",
+    "denomination": "sunni",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1760",
+    "name": "Шопан ата мешіті",
+    "name:en": "Shopan Ata underground mosque",
+    "name:ru": "Подземная мечеть Шопан Ата.",
+    "ref:whc": "1760-002",
+    "religion": "muslim",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2026",
+    "wikidata": "Q16431861",
+    "wikipedia": "kk:Шопан ата мешіті"
+  }
+},
+{
+  "type": "node",
+  "id": 11782631569,
+  "lat": 43.8998324,
+  "lon": 51.8727165,
+  "tags": {
+    "amenity": "place_of_worship",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1760",
+    "name": "Қараман ата мешіті",
+    "name:en": "Karaman Ata",
+    "ref:whc": "1760-003",
+    "religion": "muslim",
+    "whc:criteria": "(ii)(iii)",
+    "whc:inscription_date": "2026",
+    "wikidata": "Q12574605",
+    "wikipedia": "kk:Қараман ата жер асты мешіті"
+  }
+},
+{
+  "type": "node",
+  "id": 11787099369,
+  "lat": 44.0377379,
+  "lon": 53.1575737,
+  "tags": {
+    "name": "Вид на Тузбаир",
+    "name:ru": "Вид на Тузбаир",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 11890689571,
+  "lat": 43.5692177,
+  "lon": 51.7973496,
+  "tags": {
+    "name": "Қарақия",
+    "name:ru": "Впадина Карагие 132 м ниже уровня моря",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 13811335774,
+  "lat": 43.6783276,
+  "lon": 51.2811150,
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Şerqala",
+    "name:kk": "Шерқала",
+    "name:ru": "Шеркала",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 13811335775,
+  "lat": 43.6772840,
+  "lon": 51.3009785,
+  "tags": {
+    "name:en": "Bozjyra",
+    "name:kk": "Бозжыра",
+    "name:ru": "Бозжыра",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 210978712,
+  "center": {
+    "lat": 44.2592537,
+    "lon": 52.0063115
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "way",
+  "id": 226683226,
+  "center": {
+    "lat": 43.6841976,
+    "lon": 51.2750350
+  },
+  "tags": {
+    "addr:city": "Маңғыстау",
+    "highway": "residential",
+    "name": "жилой массив Айракты"
+  }
+},
+{
+  "type": "way",
+  "id": 226838132,
+  "center": {
+    "lat": 43.3372424,
+    "lon": 52.9041758
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Устюрт улица"
+  }
+},
+{
+  "type": "way",
+  "id": 226838134,
+  "center": {
+    "lat": 43.3205023,
+    "lon": 52.8971509
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 227889971,
+  "center": {
+    "lat": 45.3090464,
+    "lon": 55.1835614
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:housenumber": "39б",
+    "addr:street": "Аймаутова",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "name": "Детский сад Устюрт"
+  }
+},
+{
+  "type": "way",
+  "id": 232289907,
+  "center": {
+    "lat": 43.9804248,
+    "lon": 51.7525014
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "15 бекет",
+    "name:kk": "15 бекет",
+    "name:ru": "разъезд 15",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 251454569,
+  "center": {
+    "lat": 45.1853639,
+    "lon": 55.1050714
+  },
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Бекет Ата"
+  }
+},
+{
+  "type": "way",
+  "id": 327534093,
+  "center": {
+    "lat": 43.6601735,
+    "lon": 51.1595619
+  },
+  "tags": {
+    "addr:street": "25 микрорайон",
+    "amenity": "place_of_worship",
+    "building": "mosque",
+    "building:levels": "3",
+    "denomination": "sunni",
+    "name": "Бекет-Ата Орталық Мешіт",
+    "name:en": "Beket-Ata central mosque",
+    "name:ru": "Центральная мечеть Бекет-ата",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 366296114,
+  "center": {
+    "lat": 45.3080102,
+    "lon": 55.1823964
+  },
+  "tags": {
+    "amenity": "school",
+    "barrier": "fence",
+    "fence_type": "chain_link",
+    "name": "Үстірт орта мектебі",
+    "name:ru": "Устюрская средняя школа"
+  }
+},
+{
+  "type": "way",
+  "id": 369462360,
+  "center": {
+    "lat": 43.5488938,
+    "lon": 53.3890708
+  },
+  "tags": {
+    "landuse": "cemetery",
+    "name": "Шопан Ата",
+    "name:en": "Shopan Ata",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 375392103,
+  "center": {
+    "lat": 44.1714082,
+    "lon": 54.2655527
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "Бекет-Ата - А-33 (Overland road)",
+    "note": "от съезда с трассы А-33 до Бекет-Ата по степи вдоль дороги проставлены киллометровые столбики и указатели. Переодически они пропадают из-за этого нет гарантии, что именно эта дорога является официальной.",
+    "source": "lowres GPS;GPS;survey",
+    "surface": "compacted",
+    "usage": "main"
+  }
+},
+{
+  "type": "way",
+  "id": 392326311,
+  "center": {
+    "lat": 43.5948038,
+    "lon": 54.0811805
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Бекет-Ата",
+    "name:en": "Beket-Ata",
+    "name:kk": "Бекет-Ата",
+    "name:ru": "Бекет-Ата",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 413345091,
+  "center": {
+    "lat": 43.6591844,
+    "lon": 51.1770732
+  },
+  "tags": {
+    "addr:housenumber": "23/1",
+    "addr:street": "29А микрорайон",
+    "leisure": "sauna",
+    "name": "cауна Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 413345219,
+  "center": {
+    "lat": 43.6588582,
+    "lon": 51.1766886
+  },
+  "tags": {
+    "addr:housenumber": "23",
+    "addr:street": "29А микрорайон",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "1",
+    "delivery": "yes",
+    "name": "ШЕРКАЛА КЕШЕНІ",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 419469253,
+  "center": {
+    "lat": 43.6593614,
+    "lon": 51.1772927
+  },
+  "tags": {
+    "building": "yes",
+    "leisure": "sauna",
+    "name": "сауна Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 493654755,
+  "center": {
+    "lat": 42.7754315,
+    "lon": 54.2669205
+  },
+  "tags": {
+    "alt_name": "Үстірт қорығы",
+    "boundary": "national_park",
+    "leisure": "nature_reserve",
+    "name": "Үстірт мемлекеттік табиғи қорығы",
+    "name:de": "Naturreservat Ustjurt",
+    "name:en": "Ustyurt Nature Reserve",
+    "name:it": "Riserva naturale di Ustyurt",
+    "name:ru": "Устюртский национальный заповедник",
+    "name:tr": "Ustyurt Millî Korusu",
+    "source": "Bing",
+    "start_date": "1984-07-12",
+    "wikidata": "Q6680093",
+    "wikipedia": "kk:Үстірт қорығы"
+  }
+},
+{
+  "type": "way",
+  "id": 521260430,
+  "center": {
+    "lat": 43.6957573,
+    "lon": 51.2076191
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "highway": "residential",
+    "name": "Айракты"
+  }
+},
+{
+  "type": "way",
+  "id": 521260437,
+  "center": {
+    "lat": 43.6963525,
+    "lon": 51.2103540
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "highway": "residential",
+    "name": "Айракты"
+  }
+},
+{
+  "type": "way",
+  "id": 521327957,
+  "center": {
+    "lat": 43.6783266,
+    "lon": 51.2769323
+  },
+  "tags": {
+    "addr:city": "Маңғыстау",
+    "highway": "residential",
+    "name": "жилой массив Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 528535088,
+  "center": {
+    "lat": 44.6165429,
+    "lon": 50.8151203
+  },
+  "tags": {
+    "name": "Оползень Жыгылган (Упавшая земля)",
+    "name:ru": "Оползень Жыгылган (Упавшая земля)",
+    "natural": "scree"
+  }
+},
+{
+  "type": "way",
+  "id": 528959984,
+  "center": {
+    "lat": 44.2505213,
+    "lon": 51.9926342
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Акмыш",
+    "seasonal": "yes",
+    "waterway": "stream"
+  }
+},
+{
+  "type": "way",
+  "id": 568823118,
+  "center": {
+    "lat": 43.6229558,
+    "lon": 51.4040570
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "12-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 568823146,
+  "center": {
+    "lat": 43.6244696,
+    "lon": 51.4030088
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "11-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 568823156,
+  "center": {
+    "lat": 43.6250596,
+    "lon": 51.4051783
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "10-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 577108131,
+  "center": {
+    "lat": 43.3993055,
+    "lon": 51.6933334
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+    "name:ja": "カラキヤ・カラコル自然保護区",
+    "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:pl": "Państwowy rezerwat przyrody Karakiya-Karakol (zoologiczny)",
+    "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+    "old_name:en": "State Nature Sanctuary Qaraqïya-Qaraköl (zoological)",
+    "protect_class": "4",
+    "protection_title": "Государственный природный заказник",
+    "ref:WDPA": "62600",
+    "start_date": "1986",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+  }
+},
+{
+  "type": "way",
+  "id": 577108136,
+  "center": {
+    "lat": 43.5254647,
+    "lon": 51.3034203
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "leisure": "nature_reserve",
+    "name": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:en": "State Nature Sanctuary Karakiya-Karakol (zoological)",
+    "name:kk": "Қарақия-Қаракөл мемлекеттік табиғи қорығы (зоологиялық)",
+    "name:pl": "Państwowy rezerwat przyrody Karakiya-Karakol (zoologiczny)",
+    "name:ru": "Каракия-Каракольский государственный природный заказник (зоологический)",
+    "old_name:en": "State Nature Sanctuary Qaraqïya-Qaraköl (zoological)",
+    "protect_class": "4",
+    "protection_title": "Государственный природный заказник",
+    "wikidata": "Q12574879",
+    "wikipedia": "kk:Қарақия-Қаракөл қорықшасы"
+  }
+},
+{
+  "type": "way",
+  "id": 625617483,
+  "center": {
+    "lat": 43.3169326,
+    "lon": 52.9075225
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Шеркала",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 625617486,
+  "center": {
+    "lat": 43.3077505,
+    "lon": 52.9363345
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 689861270,
+  "center": {
+    "lat": 43.4210107,
+    "lon": 54.0810057
+  },
+  "tags": {
+    "int_name": "Bozjıra traktisi",
+    "name": "Бозжыра трактісі",
+    "name:kk": "Бозжыра трактісі",
+    "name:ru": "урочище Босжира"
+  }
+},
+{
+  "type": "way",
+  "id": 797768962,
+  "center": {
+    "lat": 43.6319667,
+    "lon": 51.4070114
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "4-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 806385490,
+  "center": {
+    "lat": 43.6876472,
+    "lon": 51.2193344
+  },
+  "tags": {
+    "addr:city": "Баскудук",
+    "highway": "residential",
+    "name": "шеркала улица"
+  }
+},
+{
+  "type": "way",
+  "id": 827087131,
+  "center": {
+    "lat": 43.6678581,
+    "lon": 51.1458717
+  },
+  "tags": {
+    "addr:housenumber": "50/5",
+    "addr:place": "17 микрорайон",
+    "addr:street": "17 микрорайон",
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Бекет-Ата",
+    "religion": "muslim"
+  }
+},
+{
+  "type": "way",
+  "id": 847395838,
+  "center": {
+    "lat": 43.6329947,
+    "lon": 51.4075595
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "3-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 847398088,
+  "center": {
+    "lat": 43.6276298,
+    "lon": 51.4046531
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "8-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 929205367,
+  "center": {
+    "lat": 45.2377750,
+    "lon": 55.1745961
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "highway": "residential",
+    "name": "Шеркала"
+  }
+},
+{
+  "type": "way",
+  "id": 929205396,
+  "center": {
+    "lat": 45.2675629,
+    "lon": 55.1739368
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:street": "Айракты",
+    "highway": "residential",
+    "name": "Айракты",
+    "surface": "unpaved"
+  }
+},
+{
+  "type": "way",
+  "id": 929205397,
+  "center": {
+    "lat": 45.2647382,
+    "lon": 55.1830967
+  },
+  "tags": {
+    "addr:city": "Бейнеу",
+    "addr:street": "Айракты",
+    "highway": "residential",
+    "name": "Айракты"
+  }
+},
+{
+  "type": "way",
+  "id": 992711459,
+  "center": {
+    "lat": 44.4095798,
+    "lon": 51.1256290
+  },
+  "tags": {
+    "name": "каньон Шакпактысай",
+    "natural": "earth_bank"
+  }
+},
+{
+  "type": "way",
+  "id": 1160143838,
+  "center": {
+    "lat": 43.6794876,
+    "lon": 51.2821598
+  },
+  "tags": {
+    "int_name": "Şerqala turğın awdanı",
+    "landuse": "residential",
+    "name": "Шерқала тұрғын ауданы",
+    "name:kk": "Шерқала тұрғын ауданы",
+    "name:ru": "жилой массив Шеркала",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1164433173,
+  "center": {
+    "lat": 43.6290535,
+    "lon": 51.4057551
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "микрорайон Шеркала",
+    "name:ru": "микрорайон Шеркала",
+    "place": "quarter"
+  }
+},
+{
+  "type": "way",
+  "id": 1184226366,
+  "center": {
+    "lat": 43.6872125,
+    "lon": 51.2812296
+  },
+  "tags": {
+    "int_name": "Ayraqtı turğın awdanı",
+    "landuse": "residential",
+    "name": "Айрақты тұрғын ауданы",
+    "name:kk": "Айрақты тұрғын ауданы",
+    "name:ru": "жилой массив Айракты",
+    "place": "subdistrict",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1238203504,
+  "center": {
+    "lat": 43.6774669,
+    "lon": 51.3005574
+  },
+  "tags": {
+    "int_name": "Bozjıra",
+    "landuse": "residential",
+    "name": "Бозжыра",
+    "name:kk": "Бозжыра",
+    "name:ru": "Бозжыра"
+  }
+},
+{
+  "type": "way",
+  "id": 1252734443,
+  "center": {
+    "lat": 43.6351719,
+    "lon": 51.4087281
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "1-я (микрорайон Шеркала)",
+    "name:ru": "1-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1252734461,
+  "center": {
+    "lat": 43.6340416,
+    "lon": 51.4081259
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "2-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1252734463,
+  "center": {
+    "lat": 43.6309034,
+    "lon": 51.4064396
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "5-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1252734464,
+  "center": {
+    "lat": 43.6297782,
+    "lon": 51.4058419
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "6-я (микрорайон Шеркала)",
+    "name:ru": "6-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1252734465,
+  "center": {
+    "lat": 43.6286944,
+    "lon": 51.4052657
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "7-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1252760135,
+  "center": {
+    "lat": 43.6265652,
+    "lon": 51.4041400
+  },
+  "tags": {
+    "addr:city": "Батыр",
+    "highway": "residential",
+    "name": "9-я (микрорайон Шеркала)"
+  }
+},
+{
+  "type": "way",
+  "id": 1383020821,
+  "center": {
+    "lat": 44.2635409,
+    "lon": 51.9894611
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Акмыш",
+    "seasonal": "yes",
+    "waterway": "stream"
+  }
+},
+{
+  "type": "way",
+  "id": 1383020822,
+  "center": {
+    "lat": 44.2600383,
+    "lon": 51.9838674
+  },
+  "tags": {
+    "intermittent": "yes",
+    "layer": "-1",
+    "name": "Акмыш",
+    "seasonal": "yes",
+    "tunnel": "culvert",
+    "waterway": "stream"
+  }
+},
+{
+  "type": "way",
+  "id": 1383296735,
+  "center": {
+    "lat": 43.3142136,
+    "lon": 52.9157174
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Шеркала",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1387064305,
+  "center": {
+    "lat": 44.2566582,
+    "lon": 52.0067628
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "way",
+  "id": 1387064306,
+  "center": {
+    "lat": 44.2550571,
+    "lon": 52.0030721
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "way",
+  "id": 1387064307,
+  "center": {
+    "lat": 44.2586350,
+    "lon": 52.0097708
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "way",
+  "id": 1387064309,
+  "center": {
+    "lat": 44.2557471,
+    "lon": 52.0095831
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "cliff",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+},
+{
+  "type": "way",
+  "id": 1474366159,
+  "center": {
+    "lat": 43.6674722,
+    "lon": 51.1561153
+  },
+  "tags": {
+    "addr:city": "Актау",
+    "addr:housenumber": "8",
+    "addr:place": "16 микрорайон",
+    "addr:postcode": "130000",
+    "building": "yes",
+    "building:levels": "10",
+    "landuse": "residential",
+    "name": "Бозжыра",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1496756246,
+  "center": {
+    "lat": 43.6840688,
+    "lon": 51.1672018
+  },
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "regional;breakfast;coffee_shop",
+    "name": "Жығылған"
+  }
+},
+{
+  "type": "way",
+  "id": 1573750991,
+  "center": {
+    "lat": 43.6824725,
+    "lon": 51.2887994
+  },
+  "tags": {
+    "addr:city": "Маңғыстау",
+    "highway": "residential",
+    "name": "жилой массив Айракты"
+  }
+},
+{
+  "type": "way",
+  "id": 1573750992,
+  "center": {
+    "lat": 43.6830130,
+    "lon": 51.2839518
+  },
+  "tags": {
+    "addr:city": "Маңғыстау",
+    "highway": "residential",
+    "name": "жилой массив Айракты",
+    "sidewalk:right": "separate"
+  }
+},
+{
+  "type": "relation",
+  "id": 222960,
+  "center": {
+    "lat": 42.8102541,
+    "lon": 53.6312805
+  },
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "int_name": "Qaraqïya awdanı",
+    "name": "Қарақия ауданы",
+    "name:en": "Qaraqïya District",
+    "name:ja": "カラキヤ地区",
+    "name:kk": "Қарақия ауданы",
+    "name:ru": "Каракиянский район",
+    "name:uk": "Каракіянський район",
+    "name:zh": "卡拉基亚区",
+    "type": "boundary",
+    "wikidata": "Q2476548",
+    "wikipedia": "kk:Қарақия ауданы"
+  }
+},
+{
+  "type": "relation",
+  "id": 5965693,
+  "center": {
+    "lat": 44.0008344,
+    "lon": 53.2782304
+  },
+  "tags": {
+    "intermittent": "yes",
+    "name": "Тұзбайыр",
+    "name:en": "Tuzbair",
+    "name:kk": "Тұзбайыр",
+    "name:ru": "Сор Тузбаир",
+    "name:tk": "Duzbaýyr",
+    "natural": "water",
+    "salt": "yes",
+    "type": "multipolygon",
+    "water": "lake"
+  }
+},
+{
+  "type": "relation",
+  "id": 19135069,
+  "center": {
+    "lat": 44.2572280,
+    "lon": 52.0063913
+  },
+  "tags": {
+    "name": "Шерқала",
+    "name:en": "Sherkala",
+    "natural": "fell",
+    "type": "multipolygon",
+    "wikidata": "Q616509",
+    "wikipedia": "en:Sherkala"
+  }
+}
+
+  ]
+}

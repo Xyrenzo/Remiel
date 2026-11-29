@@ -1,0 +1,453 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T16:10:06Z",
+    "timestamp_areas_base": "2026-11-28T11:02:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "52",
+    "ways": "37",
+    "relations": "0",
+    "areas": "0",
+    "total": "89"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "1",
+    "ways": "396",
+    "relations": "0",
+    "areas": "0",
+    "total": "397"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "2",
+    "relations": "1",
+    "areas": "0",
+    "total": "3"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "0"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "16",
+    "relations": "11",
+    "areas": "0",
+    "total": "27"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "0"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "0"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "18",
+    "relations": "4",
+    "areas": "0",
+    "total": "22"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "1",
+    "relations": "16",
+    "areas": "0",
+    "total": "17"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "14",
+    "relations": "44",
+    "areas": "0",
+    "total": "58"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "83",
+    "relations": "0",
+    "areas": "0",
+    "total": "83"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "0"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "15",
+    "relations": "4",
+    "areas": "0",
+    "total": "19"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "0"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "3",
+    "ways": "0",
+    "relations": "1",
+    "areas": "0",
+    "total": "4"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "4",
+    "ways": "2",
+    "relations": "3",
+    "areas": "0",
+    "total": "9"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "52",
+    "ways": "27",
+    "relations": "24",
+    "areas": "0",
+    "total": "103"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "24",
+    "ways": "3",
+    "relations": "2",
+    "areas": "0",
+    "total": "29"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "45",
+    "ways": "6",
+    "relations": "1",
+    "areas": "0",
+    "total": "52"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "18",
+    "ways": "44",
+    "relations": "0",
+    "areas": "0",
+    "total": "62"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "47",
+    "ways": "10",
+    "relations": "0",
+    "areas": "0",
+    "total": "57"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "36",
+    "ways": "3",
+    "relations": "0",
+    "areas": "0",
+    "total": "39"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "56",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "56"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "8",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "8"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "18",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "18"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "10",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "10"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "2",
+    "ways": "15",
+    "relations": "0",
+    "areas": "0",
+    "total": "17"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "10",
+    "ways": "8",
+    "relations": "0",
+    "areas": "0",
+    "total": "18"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "44",
+    "ways": "1",
+    "relations": "0",
+    "areas": "0",
+    "total": "45"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "60",
+    "ways": "22",
+    "relations": "0",
+    "areas": "0",
+    "total": "82"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "253",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "253"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "1",
+    "ways": "2",
+    "relations": "0",
+    "areas": "0",
+    "total": "3"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "8",
+    "ways": "12",
+    "relations": "0",
+    "areas": "0",
+    "total": "20"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "3",
+    "relations": "3",
+    "areas": "0",
+    "total": "6"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "4",
+    "relations": "2",
+    "areas": "0",
+    "total": "6"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "3",
+    "ways": "5",
+    "relations": "0",
+    "areas": "0",
+    "total": "8"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "0",
+    "ways": "16",
+    "relations": "0",
+    "areas": "0",
+    "total": "16"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "72",
+    "ways": "33",
+    "relations": "0",
+    "areas": "0",
+    "total": "105"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "45",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "45"
+  }
+},
+{
+  "type": "count",
+  "id": 0,
+  "tags": {
+    "nodes": "6",
+    "ways": "0",
+    "relations": "0",
+    "areas": "0",
+    "total": "6"
+  }
+}
+
+  ]
+}

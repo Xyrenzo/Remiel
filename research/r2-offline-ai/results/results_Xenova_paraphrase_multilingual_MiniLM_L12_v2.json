@@ -1,0 +1,259 @@
+{
+ "model": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+ "dtype": "q8",
+ "threads": 4,
+ "load_ms": 1303,
+ "rss_start_mb": 64,
+ "rss_after_load_mb": 526,
+ "rss_end_mb": 599,
+ "passages": 14,
+ "passage_encode_ms_total": 166,
+ "query_ms": {
+  "mean": 5.9,
+  "p50": 5.6,
+  "max": 8
+ },
+ "dim": 384,
+ "langid_acc": "20/20",
+ "hits": {
+  "bm25_naive": {
+   "ru": "top1 4/6, top3 6/6",
+   "kk": "top1 1/8, top3 6/8",
+   "en": "top1 3/6, top3 6/6"
+  },
+  "bm25_norm_stem": {
+   "ru": "top1 4/6, top3 6/6",
+   "kk": "top1 2/8, top3 8/8",
+   "en": "top1 3/6, top3 6/6"
+  },
+  "bm25_char3": {
+   "ru": "top1 5/6, top3 6/6",
+   "kk": "top1 3/8, top3 8/8",
+   "en": "top1 4/6, top3 6/6"
+  },
+  "dense": {
+   "ru": "top1 3/6, top3 5/6",
+   "kk": "top1 4/8, top3 4/8",
+   "en": "top1 6/6, top3 6/6"
+  },
+  "hybrid_rrf(stem+char3+dense)": {
+   "ru": "top1 5/6, top3 6/6",
+   "kk": "top1 7/8, top3 8/8",
+   "en": "top1 6/6, top3 6/6"
+  },
+  "hybrid_wrrf(dense*1,char3*0.3)": {
+   "ru": "top1 3/6, top3 5/6",
+   "kk": "top1 4/8, top3 6/8",
+   "en": "top1 6/6, top3 6/6"
+  }
+ },
+ "answerable_top1_cos": {
+  "min": 0.354,
+  "mean": 0.518
+ },
+ "unanswerable": [
+  {
+   "lang": "ru",
+   "q": "сколько стоит билет в бозжыру",
+   "top1": "bozzhyra#safety",
+   "cos": 0.325,
+   "detected": "ru"
+  },
+  {
+   "lang": "kk",
+   "q": "шеркалада қонақ үй бар ма",
+   "top1": "beket_ata#rules",
+   "cos": 0.492,
+   "detected": "kk"
+  },
+  {
+   "lang": "en",
+   "q": "is there a cafe at karagiye",
+   "top1": "shopan_ata#hours",
+   "cos": 0.436,
+   "detected": "en"
+  }
+ ],
+ "rows": [
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "какие правила посещения бекет аты",
+   "gold": "beket_ata#rules",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.354,
+   "hybrid_top1": "beket_ata#rules"
+  },
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "где заправиться в шетпе",
+   "gold": "fuel_shetpe#description",
+   "dense_top1": "beket_ata#access",
+   "dense_cos": 0.437,
+   "hybrid_top1": "dchs_shetpe#description"
+  },
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "можно ли проехать по тузбаиру после дождя",
+   "gold": "tuzbair#description",
+   "dense_top1": "tuzbair#description",
+   "dense_cos": 0.442,
+   "hybrid_top1": "tuzbair#description"
+  },
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "боджира опасно ехать одному?",
+   "gold": "bozzhyra#safety",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.495,
+   "hybrid_top1": "bozzhyra#safety"
+  },
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "больница в жанаозене ночью работает",
+   "gold": "hospital_zhanaozen#description",
+   "dense_top1": "hospital_zhanaozen#description",
+   "dense_cos": 0.751,
+   "hybrid_top1": "hospital_zhanaozen#description"
+  },
+  {
+   "lang": "ru",
+   "detected": "ru",
+   "q": "как доехать до бекет-ата",
+   "gold": "beket_ata#access",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.419,
+   "hybrid_top1": "beket_ata#access"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "бекет атаға қай жолмен барамыз",
+   "gold": "beket_ata#access",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.456,
+   "hybrid_top1": "beket_ata#access"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "бекет ата мешітінде өзімізді қалай ұстау керек",
+   "gold": "beket_ata#rules",
+   "dense_top1": "beket_ata#rules",
+   "dense_cos": 0.555,
+   "hybrid_top1": "beket_ata#rules"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "бозжырада байланыс бар ма",
+   "gold": "bozzhyra#safety",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.469,
+   "hybrid_top1": "bozzhyra#safety"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "шетпеде жанармай құятын жер бар ма",
+   "gold": "fuel_shetpe#description",
+   "dense_top1": "tuzbair#description",
+   "dense_cos": 0.558,
+   "hybrid_top1": "fuel_shetpe#description"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "жаңаөзенде аурухана түнде істей ме",
+   "gold": "hospital_zhanaozen#description",
+   "dense_top1": "hospital_zhanaozen#description",
+   "dense_cos": 0.541,
+   "hybrid_top1": "hospital_zhanaozen#description"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "тұзбайырға жаңбырдан кейін баруға бола ма",
+   "gold": "tuzbair#description",
+   "dense_top1": "tuzbair#description",
+   "dense_cos": 0.479,
+   "hybrid_top1": "tuzbair#description"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "bozjyrada baılanys bar ma",
+   "gold": "bozzhyra#safety",
+   "dense_top1": "beket_ata#access",
+   "dense_cos": 0.385,
+   "hybrid_top1": "bozzhyra#description"
+  },
+  {
+   "lang": "kk",
+   "detected": "kk",
+   "q": "бекет атага кай жолмен барамыз",
+   "gold": "beket_ata#access",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.446,
+   "hybrid_top1": "beket_ata#access"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "is it safe to drive to bozjyra alone",
+   "gold": "bozzhyra#safety",
+   "dense_top1": "bozzhyra#safety",
+   "dense_cos": 0.615,
+   "hybrid_top1": "bozzhyra#safety"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "dress code for beket ata mosque",
+   "gold": "beket_ata#rules",
+   "dense_top1": "beket_ata#rules",
+   "dense_cos": 0.624,
+   "hybrid_top1": "beket_ata#rules"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "where can I get fuel near shetpe",
+   "gold": "fuel_shetpe#description",
+   "dense_top1": "fuel_shetpe#description",
+   "dense_cos": 0.493,
+   "hybrid_top1": "fuel_shetpe#description"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "is tuzbair salt flat passable after rain",
+   "gold": "tuzbair#description",
+   "dense_top1": "tuzbair#description",
+   "dense_cos": 0.589,
+   "hybrid_top1": "tuzbair#description"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "shopan ata opening hours",
+   "gold": "shopan_ata#hours",
+   "dense_top1": "shopan_ata#hours",
+   "dense_cos": 0.534,
+   "hybrid_top1": "shopan_ata#hours"
+  },
+  {
+   "lang": "en",
+   "detected": "en",
+   "q": "where is the nearest hospital in zhanaozen",
+   "gold": "hospital_zhanaozen#description",
+   "dense_top1": "hospital_zhanaozen#description",
+   "dense_cos": 0.72,
+   "hybrid_top1": "hospital_zhanaozen#description"
+  }
+ ]
+}

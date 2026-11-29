@@ -1,0 +1,8 @@
+SELECT ?item ?en ?ru ?kk ?coord ?typeLabel WHERE {
+  SERVICE wikibase:box { ?item wdt:P625 ?coord . bd:serviceParam wikibase:cornerSouthWest "Point(50.0 41.2)"^^geo:wktLiteral . bd:serviceParam wikibase:cornerNorthEast "Point(56.1 45.7)"^^geo:wktLiteral . }
+  ?item wdt:P17 wd:Q232 .
+  OPTIONAL { ?item rdfs:label ?en FILTER(lang(?en)="en") }
+  OPTIONAL { ?item rdfs:label ?ru FILTER(lang(?ru)="ru") }
+  OPTIONAL { ?item rdfs:label ?kk FILTER(lang(?kk)="kk") }
+  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel)="en") }
+}

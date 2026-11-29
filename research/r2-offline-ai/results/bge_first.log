@@ -1,0 +1,77 @@
+{
+ "model": "Xenova/bge-m3",
+ "dtype": "q8",
+ "threads": 4,
+ "load_ms": 24507,
+ "rss_start_mb": 70,
+ "rss_after_load_mb": 1312,
+ "rss_end_mb": 1317,
+ "passages": 14,
+ "passage_encode_ms_total": 760,
+ "query_ms": {
+  "mean": 17.9,
+  "p50": 17.9,
+  "max": 21
+ },
+ "dim": 1024,
+ "langid_acc": "20/20",
+ "hits": {
+  "bm25_naive": {
+   "ru": "top1 4/6, top3 6/6",
+   "kk": "top1 1/8, top3 6/8",
+   "en": "top1 3/6, top3 6/6"
+  },
+  "bm25_norm_stem": {
+   "ru": "top1 4/6, top3 6/6",
+   "kk": "top1 2/8, top3 8/8",
+   "en": "top1 3/6, top3 6/6"
+  },
+  "bm25_char3": {
+   "ru": "top1 5/6, top3 6/6",
+   "kk": "top1 3/8, top3 8/8",
+   "en": "top1 4/6, top3 6/6"
+  },
+  "dense": {
+   "ru": "top1 6/6, top3 6/6",
+   "kk": "top1 8/8, top3 8/8",
+   "en": "top1 6/6, top3 6/6"
+  },
+  "hybrid_rrf(stem+char3+dense)": {
+   "ru": "top1 5/6, top3 6/6",
+   "kk": "top1 6/8, top3 8/8",
+   "en": "top1 4/6, top3 6/6"
+  }
+ },
+ "answerable_top1_cos": {
+  "min": 0.41,
+  "mean": 0.577
+ },
+ "unanswerable": [
+  {
+   "lang": "ru",
+   "q": "сколько стоит билет в бозжыру",
+   "top1": "bozzhyra#description",
+   "cos": 0.481,
+   "detected": "ru"
+  },
+  {
+   "lang": "kk",
+   "q": "шеркалада қонақ үй бар ма",
+   "top1": "sherkala#description",
+   "cos": 0.51,
+   "detected": "kk"
+  },
+  {
+   "lang": "en",
+   "q": "is there a cafe at karagiye",
+   "top1": "karagiye#description",
+   "cos": 0.527,
+   "detected": "en"
+  }
+ ]
+}
+MISS ru | как доехать до бекет-ата | gold beket_ata#access | dense beket_ata#access | hybrid beket_ata#rules
+MISS kk | бозжырада байланыс бар ма | gold bozzhyra#safety | dense bozzhyra#safety | hybrid bozzhyra#description
+MISS kk | bozjyrada baılanys bar ma | gold bozzhyra#safety | dense bozzhyra#safety | hybrid bozzhyra#description
+MISS en | where can I get fuel near shetpe | gold fuel_shetpe#description | dense fuel_shetpe#description | hybrid dchs_shetpe#description
+MISS en | where is the nearest hospital in zhanaozen | gold hospital_zhanaozen#description | dense hospital_zhanaozen#description | hybrid fuel_zhanaozen#description

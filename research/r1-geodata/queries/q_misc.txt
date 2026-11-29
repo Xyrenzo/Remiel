@@ -1,0 +1,4 @@
+[out:json][timeout:180];
+area(3600215686)->.r;
+(nwr(area.r)["emergency"]; nwr(area.r)["boundary"="protected_area"]; nwr(area.r)["leisure"="nature_reserve"]; nwr(area.r)["natural"="wetland"]; nwr(area.r)["amenity"="fuel"]; nwr(area.r)["landuse"="military"]; nwr(area.r)["military"]; nwr(area.r)["natural"="water"]["salt"="yes"]; nwr(area.r)["amenity"~"hospital|clinic"];);
+out tags center;

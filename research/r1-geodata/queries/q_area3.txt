@@ -1,0 +1,4 @@
+[out:json][timeout:60];
+is_in(43.65,51.17)->.a;
+area.a["boundary"="administrative"];
+out tags;
