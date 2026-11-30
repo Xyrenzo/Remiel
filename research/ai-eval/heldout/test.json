@@ -1,0 +1,102 @@
+{
+  "note": "Team-written rephrasings by the S6 agent, a second wording sample. Machine-written, not reviewed by a native speaker. Reported only after thresholds were fixed on dev.json; never used to choose them.",
+  "items": [
+    ["nearest_fuel", "ru", "Горючее на исходе — где тут можно подзаправить машину?"],
+    ["nearest_fuel", "ru", "Не подскажешь колонку с бензином по соседству?"],
+    ["nearest_fuel", "kk", "Көлікке жанармай құйып алатын жақын орынды тауып берші"],
+    ["nearest_fuel", "kk", "Отын бітуге жақын, қайда бұрылайық?"],
+    ["nearest_fuel", "en", "I need to gas up soon, what's the closest option?"],
+    ["nearest_fuel", "en", "Find me a pump, we are nearly out of fuel"],
+
+    ["nearest_medical", "ru", "Срочно нужен врач, где здесь лечебное учреждение?"],
+    ["nearest_medical", "ru", "Ребёнок заболел в дороге, куда обратиться к медикам?"],
+    ["nearest_medical", "kk", "Бала ауырып қалды, дәрігерлік көмекті қайдан табамыз?"],
+    ["nearest_medical", "en", "Someone needs a medic, where do we go?"],
+    ["nearest_medical", "en", "I got injured, which place can treat me?"],
+
+    ["nearest_water", "ru", "Закончилась вода, где её набрать неподалёку?"],
+    ["nearest_water", "kk", "Суымыз бітті, қай жерден алуға болады?"],
+    ["nearest_water", "en", "We've run out of water, where do we get some?"],
+    ["nearest_water", "en", "Where is a spot to stock up on water?"],
+
+    ["route_howto", "ru", "Как нам отсюда попасть в конечную точку?"],
+    ["route_howto", "ru", "Покажи дорогу туда, куда мы едем"],
+    ["route_howto", "kk", "Соңғы нүктеге апаратын жолды айтшы"],
+    ["route_howto", "kk", "Баратын жерімізге дейін алыс па?"],
+    ["route_howto", "en", "Show me the way to where we're going"],
+    ["route_howto", "en", "Is the destination still far off?"],
+
+    ["sunset_eta", "ru", "Приедем ли мы до того, как солнце скроется?"],
+    ["sunset_eta", "ru", "Хватит ли светлого времени, чтобы доехать?"],
+    ["sunset_eta", "kk", "Қас қараймай тұрып межеге ілігеміз бе?"],
+    ["sunset_eta", "en", "Can we make it there while there's still daylight?"],
+    ["sunset_eta", "en", "Do we reach the place before it turns dark?"],
+
+    ["trip_risk", "ru", "Насколько опасен наш маршрут по оценке?"],
+    ["trip_risk", "kk", "Жоспарланған сапарымыздың қатер деңгейі қандай?"],
+    ["trip_risk", "en", "How dangerous is the trip we planned rated?"],
+
+    ["hours", "ru", "{p}: с какого по какой час туда можно приехать?", "fuel-n2929076347"],
+    ["hours", "kk", "{p} тәуліктің қай мезгілінде қызмет көрсетеді?", "fuel-n2929076347"],
+    ["hours", "en", "During which hours does {p} serve drivers?", "fuel-n2929076347"],
+    ["hours", "en", "How late can people go into {p}?", "beket-ata"],
+
+    ["heritage", "ru", "Признан ли {p} памятником мирового значения?", "shopan-ata"],
+    ["heritage", "kk", "{p} дүниежүзілік маңызы бар нысан ретінде тіркелген бе?", "beket-ata"],
+    ["heritage", "en", "Does {p} appear on any world monument list?", "sultan-epe"],
+
+    ["permit", "ru", "Какие документы оформить, чтобы въехать на территорию {p}?", "ustyurt-reserve"],
+    ["permit", "en", "Is any authorisation required before visiting {p}?", "ustyurt-reserve"],
+
+    ["safety", "ru", "Что может угрожать путнику возле {p}?", "karynzharyk"],
+    ["safety", "en", "Are there any risks near {p}?", "karynzharyk"],
+
+    ["access", "kk", "{p} жеріне апаратын жол асфальт па, топырақ па?", "bozzhyra"],
+
+    ["contacts", "ru", "По какому телефону связаться с {p}?", "tourism-department-mangystau"],
+    ["contacts", "en", "How can I get in touch with {p}?", "tourism-department-mangystau"],
+
+    ["description", "ru", "Что собой представляет {p}?", "tamshaly-gorge"],
+    ["description", "ru", "Чем интересен {p}?", "bokty-mountain"],
+    ["description", "kk", "{p} жайлы не білуге болады?", "kokala"],
+    ["description", "kk", "{p} несімен белгілі?", "torysh"],
+    ["description", "en", "What sort of place is {p}?", "otpan-tau"],
+    ["description", "en", "Why is {p} notable?", "saura-canyon"],
+
+    ["none", "ru", "Какой высоты {p}?", "sherkala"],
+    ["none", "ru", "В каком году появился {p}?", "shakpak-ata"],
+    ["none", "ru", "Можно ли поставить палатку на ночь у {p}?", "tuzbair"],
+    ["none", "ru", "Нужно ли бронировать билеты заранее в {p}?", "aktau-history-museum"],
+    ["none", "ru", "Водятся ли змеи около {p}?", "kapamsay-viewpoint"],
+    ["none", "ru", "Есть ли пандус для коляски в {p}?", "aktau-history-museum"],
+    ["none", "ru", "Какая площадь у {p}?", "ustyurt-reserve"],
+    ["none", "ru", "Сколько ступеней ведёт к {p}?", "masat-ata"],
+    ["none", "ru", "Посоветуй, какой телефон купить"],
+    ["none", "ru", "Какие фильмы идут в кинотеатре?"],
+    ["none", "ru", "Когда следующий поезд в Астану?"],
+    ["none", "ru", "Дорого ли такси до аэропорта?"],
+
+    ["none", "kk", "{p} биіктігі қандай?", "bokty-mountain"],
+    ["none", "kk", "{p} қай ғасырда пайда болған?", "kenty-baba"],
+    ["none", "kk", "{p} жанында шатыр тігуге бола ма?", "sherkala"],
+    ["none", "kk", "{p} аумағында жылан кездесе ме?", "ybykty-say"],
+    ["none", "kk", "{p} ауданы қанша гектар?", "ustyurt-reserve"],
+    ["none", "kk", "{p} маңында велосипед жалдауға бола ма?", "torysh"],
+    ["none", "kk", "Астанаға келесі пойыз қашан?"],
+    ["none", "kk", "Кинотеатрда қандай фильм көрсетіліп жатыр?"],
+    ["none", "kk", "{p} туралы аңызды кім шығарған?", "sherkala"],
+
+    ["none", "en", "How tall is {p}?", "bokty-mountain"],
+    ["none", "en", "In which year did {p} appear?", "makhtum-baba"],
+    ["none", "en", "Can we pitch a tent next to {p}?", "tuzbair-viewpoint"],
+    ["none", "en", "Should I book tickets in advance for {p}?", "shevchenko-museum-fort-shevchenko"],
+    ["none", "en", "Are there snakes around {p}?", "saura-canyon"],
+    ["none", "en", "Is {p} wheelchair accessible?", "aktau-history-museum"],
+    ["none", "en", "How large is the area of {p}?", "kenderli-kayasan-zone"],
+    ["none", "en", "How many steps lead down to {p}?", "masat-ata"],
+    ["none", "en", "Which phone should I buy?"],
+    ["none", "en", "What films are showing at the cinema?"],
+    ["none", "en", "When is the next train to Astana?"],
+    ["none", "en", "Is a taxi to the airport expensive?"]
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@remiel/ai-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node.ts",
+    "./web": "./src/web.ts",
+    "./android": "./src/android.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "0.2.0",
+    "@remiel/contracts": "0.1.0",
+    "onnxruntime-common": "1.21.0",
+    "onnxruntime-web": "1.21.0"
+  },
+  "optionalDependencies": {
+    "node-llama-cpp": "3.22.4",
+    "onnxruntime-node": "1.21.0"
+  }
+}

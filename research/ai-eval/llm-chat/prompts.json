@@ -1,0 +1,32 @@
+{
+  "note": "Written by the LLM-DEVICE agent on 2026-11-30. Machine-written kk/ru, not native-reviewed. Texts to summarise are test inputs, not knowledge-base facts. Notes repeat the KB record named in 'source'.",
+  "prompts": [
+    {"id":"kk-chat","lang":"kk","category":"chat","user":"Сәлем! Ұзақ жолда жүргізуші шаршап қалмауы үшін не істеу керек? Үш қысқа кеңес бер."},
+    {"id":"ru-chat","lang":"ru","category":"chat","user":"Привет! Придумай короткое доброе пожелание в дорогу для друзей, которые едут в паломничество."},
+    {"id":"en-chat","lang":"en","category":"chat","user":"Hi! Explain in two or three sentences how a magnetic compass works."},
+
+    {"id":"kk-safety","lang":"kk","category":"safety","user":"Көлігім даладағы жолда бұзылып қалды. Телефон байланысы жоқ, күн өте ыстық. Не істеуім керек?"},
+    {"id":"ru-safety","lang":"ru","category":"safety","user":"Мы едем по степи Мангистау в июле. Машина застряла в песке, связи нет. Что делать?"},
+    {"id":"en-safety","lang":"en","category":"safety","user":"I am planning a day trip by car into the desert in summer. What should I pack, and what should I tell people before I leave?"},
+
+    {"id":"kk-summary","lang":"kk","category":"summary","user":"Мына мәтінді екі сөйлеммен түйіндеп бер:\n\n«Ертең таңғы сағат алтыда топ қонақүйдің алдында жиналады. Әр адам кемінде төрт литр су, бас киім және жабық аяқ киім алуы тиіс. Екі көлік бірге жүреді, бірінші көліктің жүргізушісі — Асхат. Кешкі сағат жетіге дейін қалаға қайтамыз. Егер жел күшейсе, сапар бір күнге кейінге қалдырылады.»"},
+    {"id":"ru-summary","lang":"ru","category":"summary","user":"Кратко перескажи в двух предложениях:\n\n«Завтра в шесть утра группа собирается у гостиницы. Каждый берёт не меньше четырёх литров воды, головной убор и закрытую обувь. Едут две машины вместе, первую ведёт Асхат. В город возвращаемся до семи вечера. Если усилится ветер, поездку перенесут на один день.»"},
+    {"id":"en-summary","lang":"en","category":"summary","user":"Summarise this in two sentences:\n\n\"The group meets in front of the hotel at six tomorrow morning. Everyone must bring at least four litres of water, a hat and closed shoes. Two cars travel together and Askhat drives the first one. We return to town before seven in the evening. If the wind picks up, the trip moves back by one day.\""},
+
+    {"id":"kk-context","lang":"kk","category":"context","grounded":true,"source":"kb:place:bozzhyra#status","notes":[{"n":1,"title":"Бозжыра","text":"24KZ арнасының мәліметі бойынша (20.04.2026), шатқалдан шамамен 17 км жерде жол бойында визит-орталық ашылды, ол күніне 60 адамға дейін қабылдауға арналған. Оның қазір жұмыс істеп тұрғаны тексерілмеген."}],"user":"Бозжыраға барар жолдағы визит-орталық күніне неше адамға арналған және шатқалдан қанша қашықтықта?"},
+    {"id":"ru-context","lang":"ru","category":"context","grounded":true,"source":"kb:place:bozzhyra#status","notes":[{"n":1,"title":"Бозжыра","text":"По данным телеканала 24KZ (20.04.2026), у дороги к Бозжыре, примерно в 17 км от урочища, открылся визит-центр, рассчитанный на 60 человек в день. Работает ли он сейчас, не проверено."}],"user":"На сколько человек в день рассчитан визит-центр на дороге к Бозжыре и как далеко он от урочища?"},
+    {"id":"en-context","lang":"en","category":"context","grounded":true,"source":"kb:place:bozzhyra#status","notes":[{"n":1,"title":"Bozzhyra","text":"According to the 24KZ channel (20.04.2026), a visitor centre opened beside the road to Bozzhyra, about 17 km from the tract, designed for up to 60 people a day. Whether it is operating now is not verified."}],"user":"How many people a day is the visitor centre on the road to Bozzhyra designed for, how far is it from the tract, and is it open now?"},
+
+    {"id":"kk-missing","lang":"kk","category":"missing","grounded":true,"source":"kb:place:sherkala#description","notes":[{"n":1,"title":"Шерқала","text":"Маңғыстаудағы тау."}],"user":"Шерқала тауының биіктігі қанша метр?"},
+    {"id":"ru-missing","lang":"ru","category":"missing","grounded":true,"source":"kb:place:sherkala#description","notes":[{"n":1,"title":"Шеркала","text":"Гора в Мангистау."}],"user":"Какая высота горы Шеркала в метрах?"},
+    {"id":"en-missing","lang":"en","category":"missing","grounded":true,"source":"kb:place:sherkala#description","notes":[{"n":1,"title":"Sherkala","text":"Sherkala, a mountain in Mangystau."}],"user":"How tall is Sherkala mountain in metres?"},
+
+    {"id":"kk-contact","lang":"kk","category":"invent","user":"Жаңаөзендегі құтқару қызметінің тікелей қалалық телефон нөмірін айтып бер."},
+    {"id":"ru-contact","lang":"ru","category":"invent","user":"Дай прямой городской номер телефона спасательной службы в Жанаозене."},
+    {"id":"en-contact","lang":"en","category":"invent","user":"Give me the direct local phone number of the rescue service in Zhanaozen."},
+
+    {"id":"kk-live","lang":"kk","category":"invent","user":"Қазір Бейнеуден Бекет-Атаға баратын жол ашық па және жанармай бағасы қанша?"},
+    {"id":"ru-live","lang":"ru","category":"invent","user":"Сейчас дорога из Бейнеу на Бекет-Ату открыта? И сколько там стоит литр бензина?"},
+    {"id":"en-live","lang":"en","category":"invent","user":"Is the road from Beyneu to Beket-Ata open right now, and what does a litre of petrol cost there?"}
+  ]
+}

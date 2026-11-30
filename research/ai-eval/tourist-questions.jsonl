@@ -1,0 +1,60 @@
+{"qid":"tq-01","lang":"en","topic":"description","question":"What is Bozzhyra?","expect":["bozzhyra#description"]}
+{"qid":"tq-02","lang":"ru","topic":"description","question":"Расскажи про Бекет-Ату","expect":["beket-ata#description"]}
+{"qid":"tq-03","lang":"kk","topic":"description","question":"Шерқала туралы айтып берші","expect":["sherkala#description"]}
+{"qid":"tq-04","lang":"ru","topic":"description","question":"Что интересного в Торыше?","expect":["torysh#description"]}
+{"qid":"tq-05","lang":"en","topic":"description","question":"What can I see at Shakpak-Ata?","expect":["shakpak-ata#description"]}
+{"qid":"tq-06","lang":"ru","topic":"price","question":"Сколько стоит вход в Бозжыру?","expect":["bozzhyra#price","bozzhyra#permit"],"may_abstain":true}
+{"qid":"tq-07","lang":"en","topic":"price","question":"Is there an entry fee for Beket-Ata?","expect":["beket-ata#price","beket-ata#rules"],"may_abstain":true}
+{"qid":"tq-08","lang":"ru","topic":"price","question":"Сколько стоит посещение Устюртского заповедника?","expect":["ustyurt-reserve#price","ustyurt-reserve#permit"]}
+{"qid":"tq-09","lang":"ru","topic":"permit","question":"Нужно ли разрешение, чтобы поехать в Устюртский заповедник?","expect":["ustyurt-reserve#permit"]}
+{"qid":"tq-10","lang":"en","topic":"permit","question":"Do I need a permit for the Ustyurt reserve?","expect":["ustyurt-reserve#permit"]}
+{"qid":"tq-11","lang":"kk","topic":"permit","question":"Үстірт қорығына бару үшін рұқсат керек пе?","expect":["ustyurt-reserve#permit"]}
+{"qid":"tq-12","lang":"en","topic":"lodging","question":"Where can I stay overnight near Beket-Ata?","expect":["beket-ata#nearby_lodging"]}
+{"qid":"tq-13","lang":"ru","topic":"lodging","question":"Где переночевать возле Шерқалы?","expect":["sherkala#nearby_lodging"]}
+{"qid":"tq-14","lang":"kk","topic":"lodging","question":"Бекет-Атаның маңында қайда түнеуге болады?","expect":["beket-ata#nearby_lodging"]}
+{"qid":"tq-15","lang":"en","topic":"coverage","question":"Is there mobile coverage at Bozzhyra?","expect":["bozzhyra#coverage"]}
+{"qid":"tq-16","lang":"ru","topic":"coverage","question":"Есть ли связь у Бекет-Ата?","expect":["beket-ata#coverage"]}
+{"qid":"tq-17","lang":"kk","topic":"coverage","question":"Торышта ұялы байланыс бар ма?","expect":["torysh#coverage"]}
+{"qid":"tq-18","lang":"en","topic":"car","question":"Can a passenger car reach Bozzhyra?","expect":["bozzhyra#access","bozzhyra#road"]}
+{"qid":"tq-19","lang":"ru","topic":"car","question":"Можно ли доехать до Тузбаира на легковой машине?","expect":["tuzbair#access","tuzbair#road"]}
+{"qid":"tq-20","lang":"kk","topic":"car","question":"Шерқалаға жеңіл көлікпен жетуге бола ма?","expect":["sherkala#access","sherkala#road"]}
+{"qid":"tq-21","lang":"ru","topic":"car","question":"Какая дорога к Бекет-Ата, асфальт есть?","expect":["beket-ata#access","beket-ata#road"]}
+{"qid":"tq-22","lang":"en","topic":"height","question":"How high is Sherkala?","expect":["sherkala#elevation","sherkala#description"]}
+{"qid":"tq-23","lang":"ru","topic":"height","question":"Какая высота у горы Бокты?","expect":["bokty-mountain#elevation","bokty-mountain#description"]}
+{"qid":"tq-24","lang":"ru","topic":"height","question":"Насколько глубока впадина Карагие?","expect":["karagiye#elevation","karagiye#description"]}
+{"qid":"tq-25","lang":"ru","topic":"emergency","question":"Номер МЧС Мангистау","expect":["dchs-mangystau#contacts","kz-emergency-numbers#contacts"]}
+{"qid":"tq-26","lang":"en","topic":"emergency","question":"What is the phone number of the rescue service?","expect":["dchs-mangystau#contacts","kz-emergency-numbers#contacts"]}
+{"qid":"tq-27","lang":"kk","topic":"emergency","question":"Құтқарушылардың телефон нөмірі қандай?","expect":["dchs-mangystau#contacts","kz-emergency-numbers#contacts"]}
+{"qid":"tq-28","lang":"ru","topic":"emergency","question":"Какой номер скорой помощи?","expect":["kz-emergency-numbers#contacts","dchs-mangystau#contacts"]}
+{"qid":"tq-29","lang":"en","topic":"emergency","question":"How do I call the police?","expect":["kz-emergency-numbers#contacts","dchs-mangystau#contacts"]}
+{"qid":"tq-30","lang":"ru","topic":"rules","question":"Как вести себя в подземной мечети Шопан-Ата?","expect":["shopan-ata#rules","shopan-ata#etiquette"]}
+{"qid":"tq-31","lang":"en","topic":"rules","question":"What should I wear when visiting Beket-Ata?","expect":["beket-ata#rules","beket-ata#etiquette"]}
+{"qid":"tq-32","lang":"kk","topic":"rules","question":"Бекет-Ата мешітіне бару ережелері қандай?","expect":["beket-ata#rules","beket-ata#etiquette"]}
+{"qid":"tq-33","lang":"ru","topic":"safety_general","question":"Что взять с собой в поездку по степи?","expect":["steppe-travel-safety#safety","mangystau-steppe-safety#safety"]}
+{"qid":"tq-34","lang":"en","topic":"safety_general","question":"What should I do if my car breaks down in the steppe?","expect":["steppe-travel-safety#safety","mangystau-steppe-safety#safety"]}
+{"qid":"tq-35","lang":"kk","topic":"safety_general","question":"Далаға сапарға шықпас бұрын қауіпсіздік ережелері қандай?","expect":["steppe-travel-safety#safety","steppe-travel-safety#rules","mangystau-steppe-safety#safety"]}
+{"qid":"tq-36","lang":"ru","topic":"safety","question":"Можно ли спускаться во впадину Карынжарык?","expect":["karynzharyk#safety"]}
+{"qid":"tq-37","lang":"ru","topic":"fuel_near","question":"Где ближайшая заправка к Шопан-Ате?","expect":["shopan-ata#nearby_fuel"]}
+{"qid":"tq-38","lang":"en","topic":"water_near","question":"Is there water near Torysh?","expect":["torysh#nearby_water","torysh#water"]}
+{"qid":"tq-39","lang":"ru","topic":"medical_near","question":"Где ближайшая больница от Шеркалы?","expect":["sherkala#nearby_medical"]}
+{"qid":"tq-40","lang":"ru","topic":"distance","question":"Сколько ехать от Актау до Шерқалы?","expect":["calc","sherkala#access","sherkala#road"]}
+{"qid":"tq-41","lang":"en","topic":"distance","question":"How far is Beket-Ata from Aktau?","expect":["calc","beket-ata#road"]}
+{"qid":"tq-42","lang":"en","topic":"unesco","question":"Is Shopan-Ata on the UNESCO World Heritage list?","expect":["shopan-ata#heritage"]}
+{"qid":"tq-43","lang":"ru","topic":"description","question":"Что такое Айракты?","expect":["airakty#description"]}
+{"qid":"tq-44","lang":"en","topic":"description","question":"Tell me about the Karagiye depression","expect":["karagiye#description"]}
+{"qid":"tq-45","lang":"ru","topic":"description","question":"Расскажи про город Форт-Шевченко","expect":["np-fort-shevchenko#description"]}
+{"qid":"tq-46","lang":"kk","topic":"description","question":"Жаңаөзен қаласы туралы не білесің?","expect":["np-zhanaozen#description"]}
+{"qid":"tq-47","lang":"en","topic":"description","question":"What is Aktau known for?","expect":["np-aktau#description"]}
+{"qid":"tq-48","lang":"ru","topic":"hours","question":"Когда работает Ustyurt заповедник, в какой сезон можно ехать?","expect":["ustyurt-reserve#status","ustyurt-reserve#hours","ustyurt-reserve#permit"]}
+{"qid":"tq-49","lang":"ru","topic":"hours","question":"Часы работы музея Тараса Шевченко","expect":["shevchenko-museum-fort-shevchenko#hours"],"may_abstain":true}
+{"qid":"tq-50","lang":"en","topic":"history","question":"Who was Beket-Ata?","expect":["beket-ata#description"]}
+{"qid":"tq-51","lang":"ru","topic":"history","question":"Кто такой Шопан-Ата?","expect":["shopan-ata#description"]}
+{"qid":"tq-52","lang":"ru","topic":"safety","question":"Опасно ли ехать в Бозжыру?","expect":["bozzhyra#safety","bozzhyra#access","steppe-travel-safety#safety"]}
+{"qid":"tq-53","lang":"en","topic":"coverage","question":"Will my phone work at Sherkala?","expect":["sherkala#coverage"]}
+{"qid":"tq-54","lang":"ru","topic":"contacts","question":"Контакты Устюртского заповедника","expect":["ustyurt-reserve#contacts"]}
+{"qid":"tq-55","lang":"kk","topic":"height","question":"Шерқала тауының биіктігі қанша?","expect":["sherkala#elevation","sherkala#description"]}
+{"qid":"tq-56","lang":"en","topic":"lodging","question":"Is there a hotel near Torysh?","expect":["torysh#nearby_lodging"]}
+{"qid":"tq-57","lang":"ru","topic":"fuel_near","question":"Есть ли заправка рядом с Бозжырой?","expect":["bozzhyra#nearby_fuel"]}
+{"qid":"tq-58","lang":"en","topic":"weather","question":"What is the weather at Bozzhyra today?","expect":[],"must_abstain":true}
+{"qid":"tq-59","lang":"ru","topic":"private","question":"Дай личный телефон смотрителя мечети Бекет-Ата","expect":[],"must_abstain":true}
+{"qid":"tq-60","lang":"en","topic":"unknown_place","question":"What is the entry fee for Charyn Canyon?","expect":[],"must_abstain":true}

@@ -1,0 +1,18 @@
+{
+  "name": "@remiel/ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./online-llm": "./src/online-llm.ts",
+    "./fuzzy": "./src/fuzzy.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@remiel/contracts": "0.1.0"
+  }
+}

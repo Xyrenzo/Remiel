@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "role": "docker-embedder",
+      "repository": "Xenova/bge-m3",
+      "source": "https://huggingface.co/Xenova/bge-m3",
+      "revision": "4de13258303883538bd53b696b452bf8099f0858",
+      "license": "MIT",
+      "license_source": "https://huggingface.co/BAAI/bge-m3",
+      "files": [
+        { "path": "config.json", "bytes": 770, "sha256": "734a79bf12d388c1467a4e3ab625f45de7f6906cffcfb93a1eca1787504bed95" },
+        { "path": "tokenizer.json", "bytes": 17082821, "sha256": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790" },
+        { "path": "tokenizer_config.json", "bytes": 1173, "sha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4" },
+        { "path": "onnx/model_quantized.onnx", "bytes": 569694530, "sha256": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d" }
+      ]
+    },
+    {
+      "role": "android-web-embedder",
+      "repository": "Xenova/multilingual-e5-small",
+      "source": "https://huggingface.co/Xenova/multilingual-e5-small",
+      "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+      "license": "MIT",
+      "license_source": "https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "files": [
+        { "path": "config.json", "bytes": 658, "sha256": "cb99455288675345e1a4f411438d5d0adbba5fbd3a67ea4fb03c015433b996c1" },
+        { "path": "tokenizer.json", "bytes": 17082730, "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39" },
+        { "path": "tokenizer_config.json", "bytes": 443, "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b" },
+        { "path": "onnx/model_quantized.onnx", "bytes": 118308185, "sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193" }
+      ]
+    },
+    {
+      "role": "experimental-llm",
+      "repository": "unsloth/Qwen3-1.7B-GGUF",
+      "source": "https://huggingface.co/unsloth/Qwen3-1.7B-GGUF",
+      "revision": "d7f544eead698dbd1f15126ef60b45a1e1933222",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/blob/90862c4b9d2787eaed51d12237eafdfe7c5f6077/LICENSE",
+      "files": [
+        { "path": "Qwen3-1.7B-Q4_K_M.gguf", "bytes": 1107409472, "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897" }
+      ]
+    },
+    {
+      "role": "comparison-llm",
+      "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/91cad51170dc346986eccefdc2dd33a9da36ead9/LICENSE",
+      "files": [
+        { "path": "qwen2.5-1.5b-instruct-q4_k_m.gguf", "bytes": 1117320736, "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e" }
+      ]
+    },
+    {
+      "role": "chat-llm",
+      "id": "gemma-4-e2b-it-q4km",
+      "name": "Gemma 4 E2B Instruct",
+      "tier": "default",
+      "repository": "unsloth/gemma-4-E2B-it-GGUF",
+      "source": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF",
+      "revision": "0314792d7f1f7e229411f620751375812bb9faf2",
+      "license": "Apache-2.0",
+      "license_source": "https://ai.google.dev/gemma/docs/gemma_4_license",
+      "license_notice": "Gemma 4 E2B Instruct by Google DeepMind, Apache License 2.0. Q4_K_M GGUF conversion by Unsloth.",
+      "template": "gemma4",
+      "min_ram_gb": 6,
+      "context_tokens": 4096,
+      "files": [
+        {
+          "path": "gemma-4-E2B-it-Q4_K_M.gguf",
+          "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf",
+          "bytes": 3106738272,
+          "sha256": "740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8"
+        }
+      ]
+    },
+    {
+      "role": "chat-llm",
+      "id": "qwen3.5-2b-q4km",
+      "name": "Qwen3.5 2B",
+      "tier": "light",
+      "repository": "unsloth/Qwen3.5-2B-GGUF",
+      "source": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF",
+      "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/Qwen/Qwen3.5-2B/blob/15852e8c16360a2fea060d615a32b45270f8a8fc/LICENSE",
+      "license_notice": "Qwen3.5-2B by the Qwen team, Alibaba Cloud, Apache License 2.0. Q4_K_M GGUF conversion by Unsloth.",
+      "template": "chatml-nothink",
+      "min_ram_gb": 4,
+      "state_bytes": 340000000,
+      "context_tokens": 2048,
+      "files": [
+        {
+          "path": "Qwen3.5-2B-Q4_K_M.gguf",
+          "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+          "bytes": 1280835840,
+          "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+        }
+      ]
+    },
+    {
+      "role": "chat-llm",
+      "id": "qwen3.5-0.8b-q4km",
+      "name": "Qwen3.5 0.8B",
+      "tier": "mini",
+      "repository": "unsloth/Qwen3.5-0.8B-GGUF",
+      "source": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/2fc06364715b967f1860aea9cf38778875588b17/LICENSE",
+      "license_notice": "Qwen3.5-0.8B by the Qwen team, Alibaba Cloud, Apache License 2.0. Q4_K_M GGUF conversion by Unsloth.",
+      "template": "chatml-nothink",
+      "min_ram_gb": 3,
+      "state_bytes": 340000000,
+      "context_tokens": 2048,
+      "files": [
+        {
+          "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+          "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+          "bytes": 532517120,
+          "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+        }
+      ]
+    }
+  ]
+}
