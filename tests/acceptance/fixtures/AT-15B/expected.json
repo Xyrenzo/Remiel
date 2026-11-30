@@ -1,0 +1,13 @@
+{
+  "case": "AT-15B",
+  "title": "Exactly 100 km and exactly 120 min",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15B",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

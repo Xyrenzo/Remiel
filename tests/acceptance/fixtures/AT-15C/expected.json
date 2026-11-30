@@ -1,0 +1,19 @@
+{
+  "case": "AT-15C",
+  "title": "100.001 km without coverage",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15C",
+      "risk": "yellow",
+      "factors": [
+        [
+          "no_coverage_long",
+          "A-B",
+          1
+        ]
+      ]
+    }
+  ]
+}

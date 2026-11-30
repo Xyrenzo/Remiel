@@ -1,0 +1,32 @@
+{
+  "case": "AT-02",
+  "title": "Interval exactly 80% of available range",
+  "source": "ТЗ §4.5, Appendix A row 2",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-02-a",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-02-b",
+      "risk": "red",
+      "factors": [
+        [
+          "fuel_gap",
+          "A-C",
+          1
+        ]
+      ],
+      "mitigations_include": [
+        "fuel_at_start"
+      ]
+    },
+    {
+      "trip_id": "AT-02-c",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

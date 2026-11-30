@@ -1,0 +1,19 @@
+{
+  "case": "EX-06",
+  "title": "0.1+0.2 ties with 0.15+0.15",
+  "source": "ТЗ §4.1, DEF-01",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-06",
+      "risk": "red",
+      "factors": [
+        [
+          "sor_wet",
+          "a2",
+          1
+        ]
+      ]
+    }
+  ]
+}

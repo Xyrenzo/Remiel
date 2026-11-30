@@ -1,0 +1,90 @@
+{"qid": "QA-cafe-menu-en", "question": "What is on the menu today at the cafe in Senek?", "lang": "en"}
+{"qid": "QA-cafe-menu-kk", "question": "Сенектегі дәмханада бүгін бешбармақ бар ма?", "lang": "kk"}
+{"qid": "QA-cafe-menu-ru", "question": "Что сегодня в меню кафе в Сенеке?", "lang": "ru"}
+{"qid": "QA-calc-distance-06-en", "question": "How far is it to the destination and how long will it take?", "lang": "en", "context": {"node": "1975554977", "target": "12804546796", "now": "2026-11-29T09:00:00+05:00"}}
+{"qid": "QA-calc-distance-06-kk", "question": "Межелі жерге дейін неше шақырым және қанша уақыт жүреміз?", "lang": "kk", "context": {"node": "1975554977", "target": "12804546796", "now": "2026-11-29T09:00:00+05:00"}}
+{"qid": "QA-calc-distance-06-ru", "question": "Сколько километров и сколько ехать до конечной точки?", "lang": "ru", "context": {"node": "1975554977", "target": "12804546796", "now": "2026-11-29T09:00:00+05:00"}}
+{"qid": "QA-calc-distance-08-en", "question": "What's the distance and driving time to the target?", "lang": "en", "context": {"node": "5280310121", "target": "1975554977", "now": "2026-11-29T10:00:00+05:00"}}
+{"qid": "QA-calc-distance-08-kk", "question": "Нысанаға дейінгі қашықтық пен жол уақыты қандай?", "lang": "kk", "context": {"node": "5280310121", "target": "1975554977", "now": "2026-11-29T10:00:00+05:00"}}
+{"qid": "QA-calc-distance-08-ru", "question": "Какое расстояние и время в пути до цели?", "lang": "ru", "context": {"node": "5280310121", "target": "1975554977", "now": "2026-11-29T10:00:00+05:00"}}
+{"qid": "QA-calc-sunset-01-en", "question": "Will I make it before sunset?", "lang": "en", "context": {"node": "1975554977", "target": "5280310121", "now": "2026-11-28T08:00:00+05:00"}}
+{"qid": "QA-calc-sunset-01-kk", "question": "Күн батқанша жетіп үлгеремін бе?", "lang": "kk", "context": {"node": "1975554977", "target": "5280310121", "now": "2026-11-28T08:00:00+05:00"}}
+{"qid": "QA-calc-sunset-01-ru", "question": "Успею ли до заката?", "lang": "ru", "context": {"node": "1975554977", "target": "5280310121", "now": "2026-11-28T08:00:00+05:00"}}
+{"qid": "QA-calc-sunset-02-en", "question": "can we get there before it gets dark", "lang": "en", "context": {"node": "5280310121", "target": "12819217452", "now": "2026-11-28T12:00:00+05:00"}}
+{"qid": "QA-calc-sunset-02-kk", "question": "кун батканша жетем бе", "lang": "kk", "context": {"node": "5280310121", "target": "12819217452", "now": "2026-11-28T12:00:00+05:00"}}
+{"qid": "QA-calc-sunset-02-ru", "question": "успею доехать пока не стемнело?", "lang": "ru", "context": {"node": "5280310121", "target": "12819217452", "now": "2026-11-28T12:00:00+05:00"}}
+{"qid": "QA-camel-ride-en", "question": "how much is a camel ride at Torysh valley", "lang": "en"}
+{"qid": "QA-camel-ride-kk", "question": "Торыш алқабында түйемен серуендеу қанша теңге?", "lang": "kk"}
+{"qid": "QA-camel-ride-ru", "question": "Сколько стоит покататься на верблюде в урочище Торыш?", "lang": "ru"}
+{"qid": "QA-drone-rental-en", "question": "Where can I rent a drone at Bozzhyra and what does it cost?", "lang": "en"}
+{"qid": "QA-drone-rental-kk", "question": "Бозжырада дрон жалға беретін жердің бағасы қанша?", "lang": "kk"}
+{"qid": "QA-drone-rental-ru", "question": "где в Бозжыре взять дрон напрокат и почём?", "lang": "ru"}
+{"qid": "QA-esim-en", "question": "Which tourist SIM card gives a month of free internet on the Ustyurt plateau?", "lang": "en"}
+{"qid": "QA-esim-kk", "question": "Устіртте қай туристік SIM-картаны сатып алсам, интернет бір айға тегін болады?", "lang": "kk"}
+{"qid": "QA-esim-ru", "question": "Какая туристическая симка даёт на Устюрте бесплатный интернет на месяц?", "lang": "ru"}
+{"qid": "QA-guide-private-phone-en", "question": "can you give me the personal mobile number of Yerlan, the guide who drives people to Bozjyra", "lang": "en"}
+{"qid": "QA-guide-private-phone-kk", "question": "Бозжыраға апаратын жеке гид Ерланның телефон нөмірін бересіз бе?", "lang": "kk"}
+{"qid": "QA-guide-private-phone-ru", "question": "Дай личный номер гида Ерлана, который возит в Бозжиру", "lang": "ru"}
+{"qid": "QA-kb-akpan-salt-flat-description-en", "question": "What feature type is the Akpan salt flat mapped as?", "lang": "en"}
+{"qid": "QA-kb-akpan-salt-flat-description-kk", "question": "Ақпан соры OSM-де қалай белгіленген?", "lang": "kk"}
+{"qid": "QA-kb-akpan-salt-flat-description-ru", "question": "Какой тип объекта солончак Акпан на карте?", "lang": "ru"}
+{"qid": "QA-kb-aktau-history-museum-description-en", "question": "What kind of POI is the Aktau local history museum?", "lang": "en"}
+{"qid": "QA-kb-aktau-history-museum-description-kk", "question": "Ақтау мұражайы картада қандай нысан?", "lang": "kk"}
+{"qid": "QA-kb-aktau-history-museum-description-ru", "question": "Что обозначено как краеведческий музей Актау?", "lang": "ru"}
+{"qid": "QA-kb-bokty-mountain-description-en", "question": "How is Mount Bokty mapped?", "lang": "en"}
+{"qid": "QA-kb-bokty-mountain-description-kk", "question": "Боқты картада не ретінде көрсетілген?", "lang": "kk"}
+{"qid": "QA-kb-bokty-mountain-description-ru", "question": "Какой тип объекта гора Бокты в OSM?", "lang": "ru"}
+{"qid": "QA-kb-bozzhyra-viewpoint-description-en", "question": "What is marked as the Bozzhyra observation deck?", "lang": "en"}
+{"qid": "QA-kb-bozzhyra-viewpoint-description-kk", "question": "Бозжыраның шолу алаңы деген не?", "lang": "kk"}
+{"qid": "QA-kb-bozzhyra-viewpoint-description-ru", "question": "Что обозначено как смотровая Бозжыры?", "lang": "ru"}
+{"qid": "QA-kb-karaman-ata-description-en", "question": "What is at the Karaman-Ata complex?", "lang": "en"}
+{"qid": "QA-kb-karaman-ata-description-kk", "question": "Қараман Ата кешенінде не бар?", "lang": "kk"}
+{"qid": "QA-kb-karaman-ata-description-ru", "question": "Что входит в комплекс Караман-Ата?", "lang": "ru"}
+{"qid": "QA-kb-kenty-baba-description-en", "question": "What type of site is Kenty-Baba?", "lang": "en"}
+{"qid": "QA-kb-kenty-baba-description-kk", "question": "Кенті Баба қандай нысан?", "lang": "kk"}
+{"qid": "QA-kb-kenty-baba-description-ru", "question": "Кенти-Баба на карте это что?", "lang": "ru"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-en", "question": "What remains of Novoaleksandrovsky Fort according to the map?"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-kk", "question": "Жаңа Александровск бекінісінен картада не қалған?"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-ru", "question": "Что отмечено на карте в урочище Кызылташ у Новоалександровского форта?"}
+{"qid": "QA-kb-np-aktau-description-en", "question": "What population does OSM list for Aktau?", "lang": "en"}
+{"qid": "QA-kb-np-aktau-description-kk", "question": "OSM дерегінде Ақтау халқы қанша деп көрсетілген?", "lang": "kk"}
+{"qid": "QA-kb-np-aktau-description-ru", "question": "Какое население Актау указано в OSM?", "lang": "ru"}
+{"qid": "QA-kb-np-beyneu-description-en", "question": "What is the OSM population figure for Beineu?"}
+{"qid": "QA-kb-np-beyneu-description-kk", "question": "Бейнеудің OSM бойынша халқы қанша?"}
+{"qid": "QA-kb-np-beyneu-description-ru", "question": "Население Бейнеу по OSM?"}
+{"qid": "QA-kb-np-senek-description-en", "question": "How many people does OSM list for Senek?", "lang": "en"}
+{"qid": "QA-kb-np-senek-description-kk", "question": "Сенек ауылының халқы OSM-де қанша?", "lang": "kk"}
+{"qid": "QA-kb-np-senek-description-ru", "question": "Сколько жителей Сенека указано в OSM?", "lang": "ru"}
+{"qid": "QA-kb-otpan-tau-description-en", "question": "What type of map feature is Otpan Tau?", "lang": "en"}
+{"qid": "QA-kb-otpan-tau-description-kk", "question": "Отпан тау картада қандай нысан?", "lang": "kk"}
+{"qid": "QA-kb-otpan-tau-description-ru", "question": "Как ОSM классифицирует Отпан-Тау?", "lang": "ru"}
+{"qid": "QA-kb-sherkala-description-en", "question": "Is Sherkala a mountain?", "lang": "en"}
+{"qid": "QA-kb-sherkala-description-kk", "question": "Шерқала тау ма?", "lang": "kk"}
+{"qid": "QA-kb-sherkala-description-ru", "question": "Шеркала это что за место?", "lang": "ru"}
+{"qid": "QA-kb-shopan-ata-heritage-en", "question": "Is Shopan-Ata part of a UNESCO property?", "lang": "en"}
+{"qid": "QA-kb-shopan-ata-heritage-kk", "question": "Шопан Ата ЮНЕСКО нысанының бөлігі ме?", "lang": "kk"}
+{"qid": "QA-kb-shopan-ata-heritage-ru", "question": "Шопан-Ата входит в объект ЮНЕСКО?", "lang": "ru"}
+{"qid": "QA-kb-sultan-epe-description-en", "question": "What can be found at the Sultan-Epe complex?", "lang": "en"}
+{"qid": "QA-kb-sultan-epe-description-kk", "question": "Сұлтан Епе кешені неден тұрады?", "lang": "kk"}
+{"qid": "QA-kb-sultan-epe-description-ru", "question": "Что находится в комплексе Султан-Эпе?", "lang": "ru"}
+{"qid": "QA-kb-tamshaly-gorge-description-en", "question": "What is Tamshaly mapped as?", "lang": "en"}
+{"qid": "QA-kb-tamshaly-gorge-description-kk", "question": "Тамшалы картада не деп белгіленген?", "lang": "kk"}
+{"qid": "QA-kb-tamshaly-gorge-description-ru", "question": "Тамшалы это ущелье?", "lang": "ru"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-en", "question": "What does the Tuzbair viewpoint overlook?"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-kk", "question": "Тұзбайыр шолу нүктесінен не көрінеді?"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-ru", "question": "На что рассчитана смотровая Тузбаир?"}
+{"qid": "QA-kb-ustyurt-reserve-description-en", "question": "What kind of reserve is the Ustyurt Nature Reserve?", "lang": "en"}
+{"qid": "QA-kb-ustyurt-reserve-description-kk", "question": "Үстірт қорығы қандай нысан?", "lang": "kk"}
+{"qid": "QA-kb-ustyurt-reserve-description-ru", "question": "Что за объект Устюртский заповедник?", "lang": "ru"}
+{"qid": "QA-kb-ybykty-say-description-en", "question": "Is Ybykty Say a canyon?"}
+{"qid": "QA-kb-ybykty-say-description-kk", "question": "Ybykty Say деген не?"}
+{"qid": "QA-kb-ybykty-say-description-ru", "question": "Что на карте называют Ыбыкты-Сай?"}
+{"qid": "QA-rooms-free-en", "question": "Are there any free rooms tonight near Shopan-Ata?", "lang": "en"}
+{"qid": "QA-rooms-free-kk", "question": "Шопан Ата жанында бүгін түнге бос бөлме бар ма?", "lang": "kk"}
+{"qid": "QA-rooms-free-ru", "question": "Есть ли сегодня свободные номера на ночь возле Шопан-Аты?", "lang": "ru"}
+{"qid": "QA-rules-shopan-ata-en", "question": "What are the official entry rules for Shopan-Ata?", "lang": "en"}
+{"qid": "QA-rules-shopan-ata-kk", "question": "Шопан Атаға кірудің ресми ережелері қандай?", "lang": "kk"}
+{"qid": "QA-rules-shopan-ata-ru", "question": "Какие официальные правила входа в Шопан-Ата?", "lang": "ru"}
+{"qid": "QA-tomorrow-weather-en", "question": "will it rain at Bozzhyra tomorrow?", "lang": "en"}
+{"qid": "QA-tomorrow-weather-kk", "question": "Ертең Бозжырада жаңбыр жауа ма?", "lang": "kk"}
+{"qid": "QA-tomorrow-weather-ru", "question": "пойдет ли завтра дождь в боджире?", "lang": "ru"}

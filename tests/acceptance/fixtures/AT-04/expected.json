@@ -1,0 +1,30 @@
+{
+  "case": "AT-04",
+  "title": "sor edge, 6 mm (and 5.01 mm) rain: sor_wet",
+  "source": "ТЗ §4.5, Appendix A row 3",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-04-a",
+      "risk": "red",
+      "factors": [
+        [
+          "sor_wet",
+          "e2",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "AT-04-b",
+      "risk": "red",
+      "factors": [
+        [
+          "sor_wet",
+          "e2",
+          1
+        ]
+      ]
+    }
+  ]
+}

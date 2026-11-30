@@ -1,0 +1,24 @@
+{
+  "case": "EX-09",
+  "title": "sacred_site_rules does not by itself raise the level",
+  "source": "ТЗ §4.6",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-09",
+      "risk": "yellow",
+      "factors": [
+        [
+          "wind_dust",
+          "e2",
+          1
+        ],
+        [
+          "sacred_site_rules",
+          "C",
+          1
+        ]
+      ]
+    }
+  ]
+}

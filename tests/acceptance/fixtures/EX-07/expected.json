@@ -1,0 +1,20 @@
+{
+  "case": "EX-07",
+  "title": "Shortest by length even when slower",
+  "source": "ТЗ §4.1",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-07",
+      "risk": "green",
+      "factors": [],
+      "segments": [
+        {
+          "id": "A-C",
+          "distance_km": 50,
+          "drive_min": 200
+        }
+      ]
+    }
+  ]
+}

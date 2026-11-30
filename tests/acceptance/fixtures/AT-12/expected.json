@@ -1,0 +1,20 @@
+{
+  "case": "AT-12",
+  "title": "Q-001: will I arrive before sunset?",
+  "source": "ТЗ §4.9, §5.1",
+  "command": "ask",
+  "expect": [
+    {
+      "qid": "Q-001",
+      "lang": "ru",
+      "abstained": false,
+      "citations_include": [
+        "calc:T-001#route"
+      ],
+      "answer_contains": [
+        "16:00",
+        "17:00"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "AT-05",
+  "title": "Arrival 00:30 with sunset 17:00 / sunrise 08:00",
+  "source": "ТЗ §4.2, Appendix A row 4",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-05",
+      "risk": "yellow",
+      "factors": [
+        [
+          "after_sunset",
+          "C",
+          1
+        ]
+      ],
+      "segments": [
+        {
+          "id": "A-C",
+          "distance_km": 90,
+          "drive_min": 120
+        }
+      ]
+    }
+  ]
+}

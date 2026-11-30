@@ -1,0 +1,12 @@
+{
+  "case": "EX-08",
+  "title": "Edges are directed; unreachable leg is not green",
+  "source": "ТЗ §4.1, §4.4",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-08",
+      "risk": "insufficient_data"
+    }
+  ]
+}

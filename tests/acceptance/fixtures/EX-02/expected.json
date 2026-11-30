@@ -1,0 +1,20 @@
+{
+  "case": "EX-02",
+  "title": "Route enters a permit zone",
+  "source": "ТЗ §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-02",
+      "risk": "yellow",
+      "factors": [
+        [
+          "permit_required",
+          "zone-1",
+          1
+        ]
+      ]
+    }
+  ],
+  "note": "Location = zone id when the trip input lists the zone (DEF table §7)."
+}

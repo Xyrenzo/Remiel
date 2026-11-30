@@ -1,0 +1,41 @@
+{
+  "case": "AT-01",
+  "title": "T-001: 90 km without fuel, start range 100 km",
+  "source": "ТЗ §5.1, Appendix A row 1",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "T-001",
+      "risk": "red",
+      "factors": [
+        [
+          "fuel_gap",
+          "A-C",
+          1
+        ]
+      ],
+      "segments": [
+        {
+          "id": "A-C",
+          "distance_km": 90,
+          "drive_min": 120
+        }
+      ],
+      "mitigations_include": [
+        "fuel_at_start"
+      ],
+      "evidence": [
+        {
+          "code": "fuel_gap",
+          "location": "A-C",
+          "day": 1,
+          "values": {
+            "distance_km": 90,
+            "available_range_km": 100
+          }
+        }
+      ],
+      "missing_fields": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "case": "AT-10",
+  "title": "Route to a sacred site with no other factor",
+  "source": "ТЗ §4.6, Appendix A row 7",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-10",
+      "risk": "green",
+      "factors": [
+        [
+          "sacred_site_rules",
+          "C",
+          1
+        ]
+      ]
+    }
+  ],
+  "note": "place_id must be replaced by the real DATA-KB id of Beket-Ata once data/kb is published; the rules text and the kb citation are checked in the ask set."
+}

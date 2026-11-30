@@ -1,0 +1,19 @@
+{
+  "case": "EX-04",
+  "title": "A new day does not refuel",
+  "source": "ТЗ §4.3, §4.7 (day of interval end)",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-04",
+      "risk": "red",
+      "factors": [
+        [
+          "fuel_gap",
+          "A-C",
+          2
+        ]
+      ]
+    }
+  ]
+}

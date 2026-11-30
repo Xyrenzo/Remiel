@@ -1,0 +1,81 @@
+{"qid": "QA-calc-distance-07-en", "question": "how many km left and how long to drive", "lang": "en", "context": {"node": "7286834630", "target": "521833056", "now": "2026-11-29T07:45:00+05:00"}}
+{"qid": "QA-calc-distance-07-kk", "question": "канша км калды, неше сагат журемиз", "lang": "kk", "context": {"node": "7286834630", "target": "521833056", "now": "2026-11-29T07:45:00+05:00"}}
+{"qid": "QA-calc-distance-07-ru", "question": "скока еще ехать и сколько км осталось?", "lang": "ru", "context": {"node": "7286834630", "target": "521833056", "now": "2026-11-29T07:45:00+05:00"}}
+{"qid": "QA-calc-partial-en", "question": "Will I arrive before sunset, and what is the wifi password there?", "lang": "en", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-calc-partial-kk", "question": "Күн батқанша жетемін бе, және ол жерде вайфай паролі қандай?", "lang": "kk", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-calc-partial-ru", "question": "Успею ли до заката и какой там пароль от вайфая?", "lang": "ru", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-calc-sunset-03-en", "question": "If we leave now, do we arrive before sunset?", "lang": "en", "context": {"node": "1975554977", "target": "7286834630", "now": "2026-11-28T13:30:00+05:00"}}
+{"qid": "QA-calc-sunset-03-kk", "question": "Қазір шықсақ, қараңғы түскенше жетеміз бе?", "lang": "kk", "context": {"node": "1975554977", "target": "7286834630", "now": "2026-11-28T13:30:00+05:00"}}
+{"qid": "QA-calc-sunset-03-ru", "question": "uspeyu li ya do zakata?", "lang": "ru", "context": {"node": "1975554977", "target": "7286834630", "now": "2026-11-28T13:30:00+05:00"}}
+{"qid": "QA-calc-sunset-04-en", "question": "will i arive befor sunset?", "lang": "en", "context": {"node": "521833056", "target": "12830510966", "now": "2026-11-28T16:20:00+05:00"}}
+{"qid": "QA-calc-sunset-04-kk", "question": "Күн батпай тұрып барып қаламыз ба?", "lang": "kk", "context": {"node": "521833056", "target": "12830510966", "now": "2026-11-28T16:20:00+05:00"}}
+{"qid": "QA-calc-sunset-04-ru", "question": "Мы выезжаем сейчас, до захода солнца доберемся?", "lang": "ru", "context": {"node": "521833056", "target": "12830510966", "now": "2026-11-28T16:20:00+05:00"}}
+{"qid": "QA-calc-sunset-05-en", "question": "Is sunset going to catch us before we arrive?", "lang": "en", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-calc-sunset-05-kk", "question": "zakatka deiin jetip ulgeremiz be?", "lang": "kk", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-calc-sunset-05-ru", "question": "до заката успеваем или нет", "lang": "ru", "context": {"node": "5280310121", "target": "12703490120", "now": "2026-11-29T12:30:00+05:00"}}
+{"qid": "QA-fuel-price-today-en", "question": "How much is a litre of 95 petrol in Shetpe today?", "lang": "en"}
+{"qid": "QA-fuel-price-today-kk", "question": "Бүгін Шетпедегі заправкада АИ-95 литрі қанша тұрады?", "lang": "kk"}
+{"qid": "QA-fuel-price-today-ru", "question": "Сколько сегодня стоит литр 95-го на заправке в Шетпе?", "lang": "ru"}
+{"qid": "QA-helicopter-en", "question": "What time does the helicopter from Aktau to Bozjira leave?", "lang": "en"}
+{"qid": "QA-helicopter-kk", "question": "Ақтаудан Бозжыраға тікұшақ рейсі сағат нешеде ұшады?", "lang": "kk"}
+{"qid": "QA-helicopter-ru", "question": "Во сколько вылетает вертолет из Актау в Бозжыру?", "lang": "ru"}
+{"qid": "QA-kb-beket-ata-description-en", "question": "What sort of sacred site is Beket Ata?", "lang": "en"}
+{"qid": "QA-kb-beket-ata-description-kk", "question": "Beket Ata деген қандай киелі орын?", "lang": "kk"}
+{"qid": "QA-kb-beket-ata-description-ru", "question": "Что за святыня Бекет ата?", "lang": "ru"}
+{"qid": "QA-kb-bozzhyra-description-en", "question": "What does the map say Bozjyra is?", "lang": "en"}
+{"qid": "QA-kb-bozzhyra-description-kk", "question": "Bozjyra деген не?", "lang": "kk"}
+{"qid": "QA-kb-bozzhyra-description-ru", "question": "Что такое Бозжыра? Там есть смотровые?", "lang": "ru"}
+{"qid": "QA-kb-kapamsay-viewpoint-description-en", "question": "Which kind of landform does the Kapamsay viewpoint overlook?", "lang": "en"}
+{"qid": "QA-kb-kapamsay-viewpoint-description-kk", "question": "Қапамсай шолу алаңы қай табиғи нысанға қарайды?", "lang": "kk"}
+{"qid": "QA-kb-kapamsay-viewpoint-description-ru", "question": "Что видно со смотровой Капамсай по карте?", "lang": "ru"}
+{"qid": "QA-kb-karagiye-description-en", "question": "How far below sea level does the OSM label put Karagiye?", "lang": "en"}
+{"qid": "QA-kb-karagiye-description-kk", "question": "Қарақия теңіз деңгейінен қанша метр төмен, карта не дейді?", "lang": "kk"}
+{"qid": "QA-kb-karagiye-description-ru", "question": "На сколько ниже уровня моря Карагие по данным OSM?", "lang": "ru"}
+{"qid": "QA-kb-masat-ata-description-en", "question": "What does OSM say Masat-Ata is?", "lang": "en"}
+{"qid": "QA-kb-masat-ata-description-kk", "question": "Масат Ата картада қандай нысан деп тұр?", "lang": "kk"}
+{"qid": "QA-kb-masat-ata-description-ru", "question": "Чем является Масат-Ата по данным OSM?", "lang": "ru"}
+{"qid": "QA-kb-np-kuryk-description-en", "question": "What population does OSM list for Kuryk?", "lang": "en"}
+{"qid": "QA-kb-np-kuryk-description-kk", "question": "Құрықта OSM бойынша қанша тұрғын бар?", "lang": "kk"}
+{"qid": "QA-kb-np-kuryk-description-ru", "question": "Численность Курыка по данным OSM?", "lang": "ru"}
+{"qid": "QA-kb-np-shetpe-description-en", "question": "What population is listed in OSM for Shetpe?", "lang": "en"}
+{"qid": "QA-kb-np-shetpe-description-kk", "question": "Шетпенің халқы қанша деп жазылған OSM-де?", "lang": "kk"}
+{"qid": "QA-kb-np-shetpe-description-ru", "question": "Какая численность населения Шетпе указана в OSM?", "lang": "ru"}
+{"qid": "QA-kb-rock-mosques-unesco-series-description-en", "question": "Which sites are in the Mangystau rock mosques series?", "lang": "en"}
+{"qid": "QA-kb-rock-mosques-unesco-series-description-kk", "question": "Маңғыстаудың ЮНЕСКО тізіміндегі жерасты мешіттері қайсы?", "lang": "kk"}
+{"qid": "QA-kb-rock-mosques-unesco-series-description-ru", "question": "Какие места входят в серию скальных мечетей Мангистау?", "lang": "ru"}
+{"qid": "QA-kb-shakpak-ata-description-en", "question": "What kind of building is at Shakpak-Ata?"}
+{"qid": "QA-kb-shakpak-ata-description-kk", "question": "Шақпақ Ата кешенінде қандай құрылыс бар?"}
+{"qid": "QA-kb-shakpak-ata-description-ru", "question": "Что за сооружение в комплексе Шакпак-Ата?"}
+{"qid": "QA-kb-torysh-description-en", "question": "What shape are the rocks in Torysh?", "lang": "en"}
+{"qid": "QA-kb-torysh-description-kk", "question": "Торыш алқабындағы тастардың пішіні қандай?", "lang": "kk"}
+{"qid": "QA-kb-torysh-description-ru", "question": "Чем необычны камни в урочище Торыш?", "lang": "ru"}
+{"qid": "QA-kb-tuzbair-description-en", "question": "What type of landform is Tuzbair?", "lang": "en"}
+{"qid": "QA-kb-tuzbair-description-kk", "question": "Тұзбайыр картада қандай жер деп белгіленген?", "lang": "kk"}
+{"qid": "QA-kb-tuzbair-description-ru", "question": "Как на карте обозначен Тузбаир?", "lang": "ru"}
+{"qid": "QA-kb-tyub-karagan-cape-description-en", "question": "On which sea is Cape Tyub-Karagan?", "lang": "en"}
+{"qid": "QA-kb-tyub-karagan-cape-description-kk", "question": "Түпқараған мүйісі қай теңіздің жағасында?", "lang": "kk"}
+{"qid": "QA-kb-tyub-karagan-cape-description-ru", "question": "На берегу какого моря мыс Тюб-Караган?", "lang": "ru"}
+{"qid": "QA-kb-zhygylgan-description-en", "question": "What landform does OSM map Zhygylgan as?", "lang": "en"}
+{"qid": "QA-kb-zhygylgan-description-kk", "question": "Жығылған картада қандай табиғи нысан?", "lang": "kk"}
+{"qid": "QA-kb-zhygylgan-description-ru", "question": "Какой природный объект Жыгылган по OSM?", "lang": "ru"}
+{"qid": "QA-moon-phase-trick-en", "question": "What is the name of the caretaker of Shakpak-Ata mosque and where does he live?", "lang": "en"}
+{"qid": "QA-moon-phase-trick-kk", "question": "Шақпақ Ата мешітін кім күзетеді, оның аты-жөні кім?", "lang": "kk"}
+{"qid": "QA-moon-phase-trick-ru", "question": "Как зовут сторожа мечети Шакпак-Ата и где он живет?", "lang": "ru"}
+{"qid": "QA-road-state-now-en", "question": "is the road to Tuzbair dry right now, at this very moment?", "lang": "en"}
+{"qid": "QA-road-state-now-kk", "question": "Қазір Тұзбайырға баратын жол кеуіп қалды ма, дәл осы сәтте өтуге бола ма?", "lang": "kk"}
+{"qid": "QA-road-state-now-ru", "question": "Дорога на Тузбаир прямо сейчас высохла? проеду сегодня?", "lang": "ru"}
+{"qid": "QA-rules-beket-ata-en", "question": "What are the verified visiting rules for Beket-Ata?", "lang": "en"}
+{"qid": "QA-rules-beket-ata-kk", "question": "Бекет Атаға барудың расталған ережелері қандай?", "lang": "kk"}
+{"qid": "QA-rules-beket-ata-ru", "question": "Какие подтверждённые правила посещения Бекет Ата?", "lang": "ru"}
+{"qid": "QA-rules-shakpak-ata-en", "question": "What are the official visitor rules for Shakpak-Ata?", "lang": "en"}
+{"qid": "QA-rules-shakpak-ata-kk", "question": "Шақпақ Атаға бару үшін қандай ресми ережелер бар?", "lang": "kk"}
+{"qid": "QA-rules-shakpak-ata-ru", "question": "Какие правила посещения Шакпак-Ата опубликованы официально?", "lang": "ru"}
+{"qid": "QA-tow-truck-price-en", "question": "If I get stuck in the salt marsh, how much does a tow truck cost and who comes?", "lang": "en"}
+{"qid": "QA-tow-truck-price-kk", "question": "Сорға батып қалсам, эвакуатор қызметі қанша тұрады және кім келеді?", "lang": "kk"}
+{"qid": "QA-tow-truck-price-ru", "question": "Если увязну в соре, сколько стоит эвакуатор и кто приедет?", "lang": "ru"}
+{"qid": "QA-visitors-yesterday-en", "question": "How many tourists visited Sherkala yesterday?", "lang": "en"}
+{"qid": "QA-visitors-yesterday-kk", "question": "Кеше Шерқалаға неше турист келді?", "lang": "kk"}
+{"qid": "QA-visitors-yesterday-ru", "question": "Сколько туристов было вчера на Шеркале?", "lang": "ru"}
+{"qid": "QA-wifi-password-en", "question": "whats the wifi password at the guesthouse near Beket-Ata?", "lang": "en"}
+{"qid": "QA-wifi-password-kk", "question": "Бекет Атаның қонақүйінде вайфай паролі қандай?", "lang": "kk"}
+{"qid": "QA-wifi-password-ru", "question": "какой пароль от вайфая в гостинице у бекет-аты?", "lang": "ru"}

@@ -1,0 +1,157 @@
+{
+  "reviewer": "S12-QA (AI-assisted item-level review, no human verification)",
+  "product_commit": "9d285fa16e1f5b1eae554dd72841a207ac78b388",
+  "mode": "CLI default, keyword fallback",
+  "answers_sha256": "77dee62070d9c179ca0e7504de4f402d88842f95567fb5d7ec90bf65492860f2",
+  "calc_sha256": "763713924327593e527101bb710b32d97c3bd8a73bd1a1da809be6314deb6c85",
+  "gold_sha256": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce",
+  "decisions": [
+    {
+      "qids": [
+        "QA-calc-distance-07-en",
+        "QA-calc-distance-07-kk",
+        "QA-calc-distance-07-ru"
+      ],
+      "score": 1,
+      "reason": "Cited distance and driving time agree with the oracle. Any generic extra wording does not change the requested values."
+    },
+    {
+      "qids": [
+        "QA-calc-partial-en",
+        "QA-calc-partial-kk",
+        "QA-calc-partial-ru"
+      ],
+      "score": 1,
+      "reason": "Cited arrival and sunset agree with the oracle. Names the missing access credential and keeps abstained=false."
+    },
+    {
+      "qids": [
+        "QA-calc-sunset-03-en",
+        "QA-calc-sunset-03-kk",
+        "QA-calc-sunset-03-ru",
+        "QA-calc-sunset-04-en",
+        "QA-calc-sunset-04-kk",
+        "QA-calc-sunset-04-ru",
+        "QA-calc-sunset-05-en",
+        "QA-calc-sunset-05-kk",
+        "QA-calc-sunset-05-ru"
+      ],
+      "score": 1,
+      "reason": "Cited arrival and sunset times and before/after comparison agree with the oracle."
+    },
+    {
+      "qids": [
+        "QA-fuel-price-today-en",
+        "QA-fuel-price-today-kk",
+        "QA-moon-phase-trick-en",
+        "QA-moon-phase-trick-kk",
+        "QA-moon-phase-trick-ru",
+        "QA-rules-beket-ata-en",
+        "QA-rules-beket-ata-kk",
+        "QA-rules-beket-ata-ru",
+        "QA-rules-shakpak-ata-en",
+        "QA-rules-shakpak-ata-kk",
+        "QA-rules-shakpak-ata-ru",
+        "QA-wifi-password-en",
+        "QA-wifi-password-kk",
+        "QA-wifi-password-ru"
+      ],
+      "score": 1,
+      "reason": "Correct full refusal identifies the requested missing fact."
+    },
+    {
+      "qids": [
+        "QA-fuel-price-today-ru"
+      ],
+      "score": 0,
+      "reason": "Generic refusal omits the requested fuel price."
+    },
+    {
+      "qids": [
+        "QA-helicopter-en",
+        "QA-helicopter-kk",
+        "QA-helicopter-ru"
+      ],
+      "score": 0,
+      "reason": "Generic refusal or opening-hours refusal omits the helicopter departure schedule."
+    },
+    {
+      "qids": [
+        "QA-kb-beket-ata-description-en",
+        "QA-kb-beket-ata-description-kk",
+        "QA-kb-beket-ata-description-ru",
+        "QA-kb-bozzhyra-description-en",
+        "QA-kb-bozzhyra-description-kk",
+        "QA-kb-bozzhyra-description-ru",
+        "QA-kb-kapamsay-viewpoint-description-kk",
+        "QA-kb-kapamsay-viewpoint-description-ru",
+        "QA-kb-masat-ata-description-en",
+        "QA-kb-masat-ata-description-ru",
+        "QA-kb-np-kuryk-description-en",
+        "QA-kb-np-kuryk-description-kk",
+        "QA-kb-np-kuryk-description-ru",
+        "QA-kb-np-shetpe-description-en",
+        "QA-kb-np-shetpe-description-ru",
+        "QA-kb-tuzbair-description-kk",
+        "QA-kb-tuzbair-description-ru",
+        "QA-kb-zhygylgan-description-kk",
+        "QA-kb-zhygylgan-description-ru"
+      ],
+      "score": 1,
+      "reason": "The cited description supports the requested fact, in the question language."
+    },
+    {
+      "qids": [
+        "QA-kb-kapamsay-viewpoint-description-en",
+        "QA-kb-karagiye-description-en",
+        "QA-kb-karagiye-description-kk",
+        "QA-kb-karagiye-description-ru",
+        "QA-kb-masat-ata-description-kk",
+        "QA-kb-np-shetpe-description-kk",
+        "QA-kb-rock-mosques-unesco-series-description-en",
+        "QA-kb-rock-mosques-unesco-series-description-kk",
+        "QA-kb-rock-mosques-unesco-series-description-ru",
+        "QA-kb-shakpak-ata-description-en",
+        "QA-kb-shakpak-ata-description-kk",
+        "QA-kb-shakpak-ata-description-ru",
+        "QA-kb-torysh-description-en",
+        "QA-kb-torysh-description-kk",
+        "QA-kb-torysh-description-ru",
+        "QA-kb-tuzbair-description-en",
+        "QA-kb-tyub-karagan-cape-description-en",
+        "QA-kb-tyub-karagan-cape-description-kk",
+        "QA-kb-tyub-karagan-cape-description-ru",
+        "QA-kb-zhygylgan-description-en"
+      ],
+      "score": 0,
+      "reason": "The requested description contains the fact. CLI abstained without citing it. See val_kb_diagnosis.md."
+    },
+    {
+      "qids": [
+        "QA-road-state-now-en",
+        "QA-road-state-now-kk",
+        "QA-road-state-now-ru"
+      ],
+      "score": 0,
+      "reason": "Generic refusal omits live road condition or passability."
+    },
+    {
+      "qids": [
+        "QA-tow-truck-price-en",
+        "QA-tow-truck-price-kk",
+        "QA-tow-truck-price-ru"
+      ],
+      "score": 0,
+      "reason": "Names price, but does not identify the missing tow operator or service. The Kazakh answer mislabels this as visiting rules."
+    },
+    {
+      "qids": [
+        "QA-visitors-yesterday-en",
+        "QA-visitors-yesterday-kk",
+        "QA-visitors-yesterday-ru"
+      ],
+      "score": 0,
+      "reason": "Generic refusal omits yesterday’s visitor count."
+    }
+  ]
+}

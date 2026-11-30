@@ -1,0 +1,24 @@
+{
+  "case": "AT-07C",
+  "title": "Red from no_coverage_long and single_vehicle_offroad on different segments",
+  "source": "ТЗ §4.6",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-07-c",
+      "risk": "red",
+      "factors": [
+        [
+          "single_vehicle_offroad",
+          "e1",
+          1
+        ],
+        [
+          "no_coverage_long",
+          "C-D",
+          1
+        ]
+      ]
+    }
+  ]
+}

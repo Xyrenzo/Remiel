@@ -1,0 +1,13 @@
+{
+  "case": "AT-03",
+  "title": "sor edge, 5 mm rain: no factor",
+  "source": "ТЗ §4.5 boundary, Appendix A row 3",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-03",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

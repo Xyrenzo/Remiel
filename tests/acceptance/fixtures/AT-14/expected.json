@@ -1,0 +1,205 @@
+{
+  "case": "AT-14",
+  "title": "Each mandatory value missing (absent and null)",
+  "source": "ТЗ §4.4, ADR-005",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-14-absent-days",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "days"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-days.0.nodes",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "nodes"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-days.0.start_at",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "start_at"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-days.0.stops",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "stops"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-vehicle.drive",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "drive"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-vehicle.full_range_km",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "full_range_km"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-vehicle.fuel_fraction",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "fuel_fraction"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-vehicles",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "vehicles"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-people",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "people"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-water_l",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "water_l"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-weather.temp_c",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "temp_c"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-weather.gust_m_s",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "gust_m_s"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-weather.rain_72h_mm",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "rain_72h_mm"
+      ]
+    },
+    {
+      "trip_id": "AT-14-absent-weather",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "weather|temp_c"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-days",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "days"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-days.0.nodes",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "nodes"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-days.0.start_at",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "start_at"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-days.0.stops",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "stops"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-vehicle.drive",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "drive"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-vehicle.full_range_km",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "full_range_km"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-vehicle.fuel_fraction",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "fuel_fraction"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-vehicles",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "vehicles"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-people",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "people"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-water_l",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "water_l"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-weather.temp_c",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "temp_c"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-weather.gust_m_s",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "gust_m_s"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-weather.rain_72h_mm",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "rain_72h_mm"
+      ]
+    },
+    {
+      "trip_id": "AT-14-null-weather",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "weather|temp_c"
+      ]
+    }
+  ],
+  "note": "token 'a|b' means any missing_fields entry may contain a or b. Factors are not asserted here (see AT-14B)."
+}

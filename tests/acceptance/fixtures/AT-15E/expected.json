@@ -1,0 +1,13 @@
+{
+  "case": "AT-15E",
+  "title": "Exactly 120 min on dirt",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15E",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

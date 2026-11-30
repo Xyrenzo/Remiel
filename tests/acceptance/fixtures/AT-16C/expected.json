@@ -1,0 +1,24 @@
+{
+  "case": "AT-16C",
+  "title": "Driving through midnight counts for the same days element",
+  "source": "ТЗ §4.2",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-16C",
+      "risk": "yellow",
+      "factors": [
+        [
+          "long_drive",
+          "day-1",
+          1
+        ],
+        [
+          "after_sunset",
+          "C",
+          1
+        ]
+      ]
+    }
+  ]
+}

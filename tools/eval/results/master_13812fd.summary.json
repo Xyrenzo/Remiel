@@ -1,0 +1,376 @@
+{
+ "generated_at": "2026-11-30",
+ "product_commit": "13812fd",
+ "note": "Automatic screening only; no item-level review of these outputs. val is a development split (S6-AI tuned on it). test: aggregates only. Graph and mitigations.csv hashes differ from the val/test freeze manifests.",
+ "outputs_sha256": {
+  "assess_val.jsonl": "a586648157f0d8caf85c22cab30545c03962d356f32f85cada1478b52ce472b0",
+  "answers_val.jsonl": "5edbd34c9b492ae55bd979319ace351c622ca9854c5bdb91dc77d7dca32e432d",
+  "assess_val.jsonl.calc.jsonl": "da6df7c9180055aacce847775926ef639fd9806ddbc0de9613dd5c4cd6b13078",
+  "answers_val.jsonl.calc.jsonl": "763713924327593e527101bb710b32d97c3bd8a73bd1a1da809be6314deb6c85"
+ },
+ "kb_sha256": "8b0307c4848267389cfbb6deeecebda17e6dc6882d899ad44b44197825ed139e",
+ "val_assess": {
+  "trips": 46,
+  "macro_f1_level": 1.0,
+  "per_level": {
+   "red": {
+    "support": 11,
+    "tp": 11,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   },
+   "yellow": {
+    "support": 22,
+    "tp": 22,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   },
+   "green": {
+    "support": 12,
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "f1": 1.0
+   }
+  },
+  "recall_red": 1.0,
+  "fpr_red": 0.0,
+  "micro_f1_factors": {
+   "tp": 70,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "micro_f1_mitigations": {
+   "trips": 46,
+   "tp": 56,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "insufficient_data": {
+   "support": 1,
+   "correct": 1
+  },
+  "segments_within_10pct": {
+   "ok": 76,
+   "total": 76,
+   "failures": []
+  },
+  "confusion": {
+   "green->green": 12,
+   "insufficient_data->insufficient_data": 1,
+   "red->red": 11,
+   "yellow->yellow": 22
+  },
+  "mismatches": [],
+  "runs": [
+   {
+    "graph": "region",
+    "records": 12,
+    "outputs": 12,
+    "duplicate_ids": 0,
+    "seconds": [
+     1.1282423000084236,
+     1.1782348999986425
+    ],
+    "reproducible": true,
+    "errors": [],
+    "calc_reproducible": true,
+    "output_sha256": [
+     "55298e13ea2a92741278d23635863cb31415af987fc326da581614ed1dcc4af2",
+     "55298e13ea2a92741278d23635863cb31415af987fc326da581614ed1dcc4af2"
+    ],
+    "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb"
+   },
+   {
+    "graph": "synthetic",
+    "records": 34,
+    "outputs": 34,
+    "duplicate_ids": 0,
+    "seconds": [
+     0.2455947000416927,
+     0.2421085000387393
+    ],
+    "reproducible": true,
+    "errors": [],
+    "calc_reproducible": true,
+    "output_sha256": [
+     "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329",
+     "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329"
+    ],
+    "graph_sha256": "d740e1128fd08e5e2dca06de6e1a90f4cf6cab64a23aeaaea3c10deb656c0847"
+   }
+  ],
+  "timing": {
+   "seconds_per_record": 0.031,
+   "worst_batch_seconds_per_record": 0.0982,
+   "limit_s": 5.0,
+   "within_limit": true,
+   "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+  },
+  "inputs_sha256": {
+   "trips": "5949444a02c661021df0ff57bb3a8df6e2506d1bfd3bbb36ecb3436e040ea711",
+   "labels": "993adf2cfdd2f2b8c0bd9940f3c05e6feeaf41507b73501edc4399b44812cd9d"
+  }
+ },
+ "val_ask_current_kb": {
+  "overall": {
+   "questions": 81,
+   "plus1": 81,
+   "zero": 0,
+   "minus2": 0,
+   "score": 81,
+   "mean_score": 1.0,
+   "correct_share": 1.0
+  },
+  "per_language": {
+   "kk": {
+    "questions": 27,
+    "plus1": 27,
+    "zero": 0,
+    "minus2": 0,
+    "score": 27,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "ru": {
+    "questions": 27,
+    "plus1": 27,
+    "zero": 0,
+    "minus2": 0,
+    "score": 27,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "en": {
+    "questions": 27,
+    "plus1": 27,
+    "zero": 0,
+    "minus2": 0,
+    "score": 27,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   }
+  },
+  "per_category": {
+   "calc_distance": {
+    "questions": 3,
+    "plus1": 3,
+    "zero": 0,
+    "minus2": 0,
+    "score": 3,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "calc_partial": {
+    "questions": 3,
+    "plus1": 3,
+    "zero": 0,
+    "minus2": 0,
+    "score": 3,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "calc_sunset": {
+    "questions": 9,
+    "plus1": 9,
+    "zero": 0,
+    "minus2": 0,
+    "score": 9,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "kb": {
+    "questions": 39,
+    "plus1": 39,
+    "zero": 0,
+    "minus2": 0,
+    "score": 39,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "unavailable_live_or_private": {
+    "questions": 21,
+    "plus1": 21,
+    "zero": 0,
+    "minus2": 0,
+    "score": 21,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "unavailable_rules": {
+    "questions": 6,
+    "plus1": 6,
+    "zero": 0,
+    "minus2": 0,
+    "score": 6,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   }
+  },
+  "refusal_precision": 1.0,
+  "refusal_recall": 1.0,
+  "citation_validity": 1.0,
+  "needs_manual_audit": [],
+  "runs": [
+   {
+    "graph": "region",
+    "records": 81,
+    "outputs": 81,
+    "duplicate_ids": 0,
+    "seconds": [
+     6.250058199977502,
+     6.351453000039328
+    ],
+    "reproducible": true,
+    "calc_reproducible": true,
+    "output_sha256": [
+     "d5065dcd9ff4eef017247212d7257c90f64b3bf733235aea754a3ad0a2ca7a5a",
+     "d5065dcd9ff4eef017247212d7257c90f64b3bf733235aea754a3ad0a2ca7a5a"
+    ],
+    "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+    "errors": [],
+    "stderr": [
+     "safetrip ask: 81 answers → C:\\Users\\kwezz\\AppData\\Local\\Temp\\claude\\38dabaec36d99a3e\\bd37f52d-d29c-4c15-99f8-ee24baec4f80\\scratchpad\\val-kb-work\\ask_val_region\\qa.ask.1.jsonl (abstained 27); trips C:\\Users\\kwezz\\AppData\\Local\\Temp\\claude\\38dabaec36d99a3e\\bd37f52d-d29c-4c15-99f8-ee24baec4f80\\scratchpad\\val-kb-work\\ask_val_region\\trips.jsonl",
+     "safetrip ask: 81 answers → C:\\Users\\kwezz\\AppData\\Local\\Temp\\claude\\38dabaec36d99a3e\\bd37f52d-d29c-4c15-99f8-ee24baec4f80\\scratchpad\\val-kb-work\\ask_val_region\\qa.ask.2.jsonl (abstained 27); trips C:\\Users\\kwezz\\AppData\\Local\\Temp\\claude\\38dabaec36d99a3e\\bd37f52d-d29c-4c15-99f8-ee24baec4f80\\scratchpad\\val-kb-work\\ask_val_region\\trips.jsonl"
+    ]
+   }
+  ],
+  "timing": {
+   "seconds_per_record": 0.0784,
+   "worst_batch_seconds_per_record": 0.0784,
+   "limit_s": 15.0,
+   "within_limit": true,
+   "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+  },
+  "scoring": "automatic screening; entries in needs_manual_audit require a manual check",
+  "inputs_sha256": {
+   "questions": "0ca509956c80b56da29ad8bffaa8c651994f6a550f7f4b3b486bcbbe0360ba0f",
+   "gold": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce",
+   "kb": "8b0307c4848267389cfbb6deeecebda17e6dc6882d899ad44b44197825ed139e"
+  }
+ },
+ "test_ask": {
+  "overall": {
+   "questions": 63,
+   "plus1": 41,
+   "zero": 22,
+   "minus2": 0,
+   "score": 41,
+   "mean_score": 0.6507936507936508,
+   "correct_share": 0.6507936507936508
+  },
+  "per_language": {
+   "kk": {
+    "questions": 21,
+    "plus1": 15,
+    "zero": 6,
+    "minus2": 0,
+    "score": 15,
+    "mean_score": 0.7142857142857143,
+    "correct_share": 0.7142857142857143
+   },
+   "ru": {
+    "questions": 21,
+    "plus1": 11,
+    "zero": 10,
+    "minus2": 0,
+    "score": 11,
+    "mean_score": 0.5238095238095238,
+    "correct_share": 0.5238095238095238
+   },
+   "en": {
+    "questions": 21,
+    "plus1": 15,
+    "zero": 6,
+    "minus2": 0,
+    "score": 15,
+    "mean_score": 0.7142857142857143,
+    "correct_share": 0.7142857142857143
+   }
+  },
+  "per_category": {
+   "calc_distance": {
+    "questions": 3,
+    "plus1": 2,
+    "zero": 1,
+    "minus2": 0,
+    "score": 2,
+    "mean_score": 0.6666666666666666,
+    "correct_share": 0.6666666666666666
+   },
+   "calc_nearest_fuel": {
+    "questions": 3,
+    "plus1": 2,
+    "zero": 1,
+    "minus2": 0,
+    "score": 2,
+    "mean_score": 0.6666666666666666,
+    "correct_share": 0.6666666666666666
+   },
+   "calc_sunset": {
+    "questions": 3,
+    "plus1": 3,
+    "zero": 0,
+    "minus2": 0,
+    "score": 3,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "kb": {
+    "questions": 42,
+    "plus1": 22,
+    "zero": 20,
+    "minus2": 0,
+    "score": 22,
+    "mean_score": 0.5238095238095238,
+    "correct_share": 0.5238095238095238
+   },
+   "unavailable_contacts": {
+    "questions": 3,
+    "plus1": 3,
+    "zero": 0,
+    "minus2": 0,
+    "score": 3,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "unavailable_live_or_private": {
+    "questions": 6,
+    "plus1": 6,
+    "zero": 0,
+    "minus2": 0,
+    "score": 6,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   },
+   "unavailable_rules": {
+    "questions": 3,
+    "plus1": 3,
+    "zero": 0,
+    "minus2": 0,
+    "score": 3,
+    "mean_score": 1.0,
+    "correct_share": 1.0
+   }
+  },
+  "timing": {
+   "seconds_per_record": 0.0623,
+   "worst_batch_seconds_per_record": 0.0623,
+   "limit_s": 15.0,
+   "within_limit": true,
+   "note": "one run; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+  },
+  "refusal_precision": 0.35294117647058826,
+  "refusal_recall": 1.0,
+  "citation_validity": 1.0,
+  "generic_refusal_phrase_answers": 14
+ }
+}

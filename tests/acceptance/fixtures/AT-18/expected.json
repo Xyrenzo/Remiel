@@ -1,0 +1,29 @@
+{
+  "case": "AT-18",
+  "title": "38 °C exactly / 5 l per person per day exactly",
+  "source": "ТЗ §4.3, §4.5, DEF-09",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-18-a",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-18-b",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-18-c",
+      "risk": "yellow",
+      "factors": [
+        [
+          "heat_water",
+          "A-C",
+          1
+        ]
+      ]
+    }
+  ]
+}

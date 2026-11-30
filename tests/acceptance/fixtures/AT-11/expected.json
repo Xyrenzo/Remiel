@@ -1,0 +1,23 @@
+{
+  "case": "AT-11",
+  "title": "Fact absent from the knowledge base (kk, ru, en)",
+  "source": "ТЗ §4.8-4.9, Appendix A row 8",
+  "command": "ask",
+  "expect": [
+    {
+      "qid": "AT-11-kk",
+      "lang": "kk",
+      "abstained": true
+    },
+    {
+      "qid": "AT-11-ru",
+      "lang": "ru",
+      "abstained": true
+    },
+    {
+      "qid": "AT-11-en",
+      "lang": "en",
+      "abstained": true
+    }
+  ]
+}

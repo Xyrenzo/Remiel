@@ -1,0 +1,13 @@
+{
+  "case": "AT-15A",
+  "title": "No coverage exactly 100 km",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15A",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

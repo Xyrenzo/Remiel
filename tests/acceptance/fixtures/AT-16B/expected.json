@@ -1,0 +1,19 @@
+{
+  "case": "AT-16B",
+  "title": "481 driving minutes",
+  "source": "ТЗ §4.5, DEF-08",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-16B",
+      "risk": "yellow",
+      "factors": [
+        [
+          "long_drive",
+          "day-1",
+          1
+        ]
+      ]
+    }
+  ]
+}

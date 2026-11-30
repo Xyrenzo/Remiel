@@ -1,0 +1,13 @@
+{
+  "case": "AT-15H",
+  "title": "A covered edge breaks the run",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15H",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "e1",
+      "properties": {
+        "id": "e1",
+        "from": "A",
+        "to": "B",
+        "length_km": 100,
+        "surface": "asphalt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": true,
+        "sor": false,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.2,
+            43.65
+          ],
+          [
+            51.9,
+            43.6
+          ]
+        ]
+      }
+    }
+  ]
+}

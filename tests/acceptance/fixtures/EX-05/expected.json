@@ -1,0 +1,19 @@
+{
+  "case": "EX-05",
+  "title": "Equal length: lexicographically first edge-id sequence (ordinal)",
+  "source": "ТЗ §4.1, DEF-02",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-05",
+      "risk": "red",
+      "factors": [
+        [
+          "sor_wet",
+          "e1",
+          1
+        ]
+      ]
+    }
+  ]
+}

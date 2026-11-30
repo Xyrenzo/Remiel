@@ -1,0 +1,45 @@
+{
+  "case": "AT-07",
+  "title": "One vehicle, 120 km offroad without coverage",
+  "source": "ТЗ §4.6, Appendix A row 5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-07-a",
+      "risk": "red",
+      "factors": [
+        [
+          "no_coverage_long",
+          "A-B",
+          1
+        ],
+        [
+          "single_vehicle_offroad",
+          "e1",
+          1
+        ]
+      ],
+      "evidence": [
+        {
+          "code": "no_coverage_long",
+          "location": "A-B",
+          "day": 1,
+          "values": {
+            "distance_km": 120
+          }
+        }
+      ]
+    },
+    {
+      "trip_id": "AT-07-b",
+      "risk": "yellow",
+      "factors": [
+        [
+          "no_coverage_long",
+          "A-B",
+          1
+        ]
+      ]
+    }
+  ]
+}

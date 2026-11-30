@@ -1,0 +1,19 @@
+{
+  "case": "AT-15D",
+  "title": "Only the time limit exceeded (120.02 min)",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15D",
+      "risk": "yellow",
+      "factors": [
+        [
+          "no_coverage_long",
+          "A-B",
+          1
+        ]
+      ]
+    }
+  ]
+}

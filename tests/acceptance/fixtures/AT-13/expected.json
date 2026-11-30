@@ -1,0 +1,19 @@
+{
+  "case": "AT-13",
+  "title": "Sor dry on day 1, wet on day 2",
+  "source": "ТЗ §4.7 example",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "T-002",
+      "risk": "red",
+      "factors": [
+        [
+          "sor_wet",
+          "S",
+          2
+        ]
+      ]
+    }
+  ]
+}

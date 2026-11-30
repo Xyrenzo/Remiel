@@ -1,0 +1,13 @@
+{
+  "case": "AT-15F",
+  "title": "Three edges summing to exactly 100 km (decimal arithmetic)",
+  "source": "ТЗ §4.3, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-15F",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

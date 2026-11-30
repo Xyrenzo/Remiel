@@ -1,0 +1,40 @@
+{
+  "case": "AT-06",
+  "title": "Arrival exactly at sunset / sunrise, and one minute inside",
+  "source": "ТЗ §4.2 control example, Appendix A row 4",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-06-sunset",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-06-sunrise",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-06-after-sunset",
+      "risk": "yellow",
+      "factors": [
+        [
+          "after_sunset",
+          "C",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "AT-06-before-sunrise",
+      "risk": "yellow",
+      "factors": [
+        [
+          "after_sunset",
+          "C",
+          1
+        ]
+      ]
+    }
+  ]
+}

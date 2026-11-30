@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "a1",
+      "properties": {
+        "id": "a1",
+        "from": "A",
+        "to": "B",
+        "length_km": 0.1,
+        "surface": "asphalt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": false,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.2,
+            43.65
+          ],
+          [
+            51.9,
+            43.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "a2",
+      "properties": {
+        "id": "a2",
+        "from": "B",
+        "to": "C",
+        "length_km": 0.2,
+        "surface": "asphalt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": true,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.9,
+            43.6
+          ],
+          [
+            52.3,
+            43.55
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b1",
+      "properties": {
+        "id": "b1",
+        "from": "A",
+        "to": "D",
+        "length_km": 0.15,
+        "surface": "asphalt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": false,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.2,
+            43.65
+          ],
+          [
+            52.7,
+            43.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "b2",
+      "properties": {
+        "id": "b2",
+        "from": "D",
+        "to": "C",
+        "length_km": 0.15,
+        "surface": "asphalt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": false,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            52.7,
+            43.5
+          ],
+          [
+            52.3,
+            43.55
+          ]
+        ]
+      }
+    }
+  ]
+}

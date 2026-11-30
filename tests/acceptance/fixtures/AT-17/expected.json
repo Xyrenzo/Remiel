@@ -1,0 +1,24 @@
+{
+  "case": "AT-17",
+  "title": "Gusts exactly 15 and 15.1 m/s on open terrain",
+  "source": "ТЗ §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-17-a",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-17-b",
+      "risk": "yellow",
+      "factors": [
+        [
+          "wind_dust",
+          "e2",
+          1
+        ]
+      ]
+    }
+  ]
+}

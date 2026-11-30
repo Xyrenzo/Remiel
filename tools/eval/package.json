@@ -1,0 +1,7 @@
+{
+  "name": "@remiel/eval",
+  "private": true,
+  "scripts": {
+    "eval": "python evaluate.py --artifacts-dir results"
+  }
+}

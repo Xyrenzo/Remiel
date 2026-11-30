@@ -1,0 +1,34 @@
+{
+  "case": "AT-14B",
+  "title": "ADR-005: proven factors listed; [] is a value; night_windows optional",
+  "source": "ADR-005 §2-4, ТЗ §5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-14B-red-proven",
+      "risk": "insufficient_data",
+      "missing_fields_include": [
+        "water_l"
+      ],
+      "factors_include": [
+        [
+          "fuel_gap",
+          "A-C",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "AT-14B-empty-stops",
+      "risk": "green",
+      "factors": [],
+      "missing_fields": []
+    },
+    {
+      "trip_id": "AT-14B-no-night-windows",
+      "risk": "green",
+      "factors": [],
+      "missing_fields": []
+    }
+  ]
+}

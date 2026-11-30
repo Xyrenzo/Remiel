@@ -1,0 +1,35 @@
+{
+  "case": "EX-03",
+  "title": "Fuel intervals and refuelling to full",
+  "source": "ТЗ §4.3",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-03-a",
+      "risk": "red",
+      "factors": [
+        [
+          "fuel_gap",
+          "A-C",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "EX-03-b",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "EX-03-c",
+      "risk": "red",
+      "factors": [
+        [
+          "fuel_gap",
+          "A-B",
+          1
+        ]
+      ]
+    }
+  ]
+}

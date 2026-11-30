@@ -1,0 +1,13 @@
+{
+  "case": "AT-17B",
+  "title": "Strong gusts on non-open terrain",
+  "source": "ТЗ §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-17B",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

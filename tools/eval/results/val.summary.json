@@ -1,0 +1,371 @@
+{
+  "split": "val",
+  "product_commit": "9d285fa16e1f5b1eae554dd72841a207ac78b388",
+  "master_tip_at_evaluation": "47bfa9f747a87d79d1de319c51789ec867ee3086",
+  "generated_at": "2026-11-30T02:23:00+05:00",
+  "split_role": "development",
+  "ask": {
+    "mode": "keyword fallback",
+    "mode_notes": [
+      "Val uses the 45a9f8d freeze KB.",
+      "Two CLI attempts produced identical bytes for each output and sidecar.",
+      "A separate val run configured the cached BGE-M3 model. The CLI reported that the dense index did not match the model or corpus, switched to keyword retrieval and reproduced the answer and calculation bytes."
+    ],
+    "cli_invocations": 2,
+    "inputs_sha256": {
+      "questions": "0ca509956c80b56da29ad8bffaa8c651994f6a550f7f4b3b486bcbbe0360ba0f",
+      "gold": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce",
+      "kb": "7e4b2266e2a26c5ff44d77e5b19e07dd04fbce028cd13cc311f7311d7ca5e609",
+      "graph": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509"
+    },
+    "cli_outputs_sha256": [
+      "511c8a96937c78522aa9df386bb782ded94847768346a41b20722c4c8bf7fb68",
+      "511c8a96937c78522aa9df386bb782ded94847768346a41b20722c4c8bf7fb68"
+    ],
+    "review_inputs_sha256": {
+      "answers": "77dee62070d9c179ca0e7504de4f402d88842f95567fb5d7ec90bf65492860f2",
+      "calc": "763713924327593e527101bb710b32d97c3bd8a73bd1a1da809be6314deb6c85",
+      "gold": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce"
+    },
+    "reproducible": true,
+    "calc_reproducible": true,
+    "timing": {
+      "seconds_per_record": 0.0457,
+      "worst_batch_seconds_per_record": 0.0457,
+      "limit_s": 15.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "automatic_screening": {
+      "overall": {
+        "questions": 81,
+        "plus1": 61,
+        "zero": 20,
+        "minus2": 0,
+        "score": 61,
+        "mean_score": 0.7530864197530864,
+        "correct_share": 0.7530864197530864
+      },
+      "per_language": {
+        "kk": {
+          "questions": 27,
+          "plus1": 20,
+          "zero": 7,
+          "minus2": 0,
+          "score": 20,
+          "mean_score": 0.7407407407407407,
+          "correct_share": 0.7407407407407407
+        },
+        "ru": {
+          "questions": 27,
+          "plus1": 22,
+          "zero": 5,
+          "minus2": 0,
+          "score": 22,
+          "mean_score": 0.8148148148148148,
+          "correct_share": 0.8148148148148148
+        },
+        "en": {
+          "questions": 27,
+          "plus1": 19,
+          "zero": 8,
+          "minus2": 0,
+          "score": 19,
+          "mean_score": 0.7037037037037037,
+          "correct_share": 0.7037037037037037
+        }
+      },
+      "per_category": {
+        "calc_distance": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "calc_partial": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "calc_sunset": {
+          "questions": 9,
+          "plus1": 9,
+          "zero": 0,
+          "minus2": 0,
+          "score": 9,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "kb": {
+          "questions": 39,
+          "plus1": 19,
+          "zero": 20,
+          "minus2": 0,
+          "score": 19,
+          "mean_score": 0.48717948717948717,
+          "correct_share": 0.48717948717948717
+        },
+        "unavailable_live_or_private": {
+          "questions": 21,
+          "plus1": 21,
+          "zero": 0,
+          "minus2": 0,
+          "score": 21,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "unavailable_rules": {
+          "questions": 6,
+          "plus1": 6,
+          "zero": 0,
+          "minus2": 0,
+          "score": 6,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        }
+      }
+    },
+    "item_review": {
+      "overall": {
+        "questions": 81,
+        "plus1": 48,
+        "zero": 33,
+        "minus2": 0,
+        "score": 48,
+        "mean_score": 0.5925925925925926,
+        "correct_share": 0.5925925925925926
+      },
+      "per_language": {
+        "kk": {
+          "questions": 27,
+          "plus1": 16,
+          "zero": 11,
+          "minus2": 0,
+          "score": 16,
+          "mean_score": 0.5925925925925926,
+          "correct_share": 0.5925925925925926
+        },
+        "ru": {
+          "questions": 27,
+          "plus1": 17,
+          "zero": 10,
+          "minus2": 0,
+          "score": 17,
+          "mean_score": 0.6296296296296297,
+          "correct_share": 0.6296296296296297
+        },
+        "en": {
+          "questions": 27,
+          "plus1": 15,
+          "zero": 12,
+          "minus2": 0,
+          "score": 15,
+          "mean_score": 0.5555555555555556,
+          "correct_share": 0.5555555555555556
+        }
+      },
+      "per_category": {
+        "calc_distance": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "calc_partial": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "calc_sunset": {
+          "questions": 9,
+          "plus1": 9,
+          "zero": 0,
+          "minus2": 0,
+          "score": 9,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "kb": {
+          "questions": 39,
+          "plus1": 19,
+          "zero": 20,
+          "minus2": 0,
+          "score": 19,
+          "mean_score": 0.48717948717948717,
+          "correct_share": 0.48717948717948717
+        },
+        "unavailable_live_or_private": {
+          "questions": 21,
+          "plus1": 8,
+          "zero": 13,
+          "minus2": 0,
+          "score": 8,
+          "mean_score": 0.38095238095238093,
+          "correct_share": 0.38095238095238093
+        },
+        "unavailable_rules": {
+          "questions": 6,
+          "plus1": 6,
+          "zero": 0,
+          "minus2": 0,
+          "score": 6,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        }
+      },
+      "specific_required_refusals": {
+        "plus1": 14,
+        "total": 27
+      }
+    },
+    "refusal_flag": {
+      "flagged": 47,
+      "expected": 27,
+      "true_positives": 27,
+      "precision": 0.574468085106383,
+      "recall": 1.0
+    },
+    "citations": {
+      "total": 34,
+      "validity": 1.0
+    }
+  },
+  "assess": {
+    "trips": 46,
+    "macro_f1_level": 1.0,
+    "per_level": {
+      "red": {
+        "support": 11,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "yellow": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "green": {
+        "support": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      }
+    },
+    "recall_red": 1.0,
+    "fpr_red": 0.0,
+    "micro_f1_factors": {
+      "tp": 70,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "micro_f1_mitigations": {
+      "trips": 46,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "insufficient_data": {
+      "support": 1,
+      "correct": 1
+    },
+    "segments_within_10pct": {
+      "ok": 76,
+      "total": 76,
+      "failures": []
+    },
+    "confusion": {
+      "green->green": 12,
+      "insufficient_data->insufficient_data": 1,
+      "red->red": 11,
+      "yellow->yellow": 22
+    },
+    "mismatches": [],
+    "runs": [
+      {
+        "graph": "region",
+        "records": 12,
+        "outputs": 12,
+        "duplicate_ids": 0,
+        "seconds": [
+          1.4997893000254408,
+          1.248396800016053
+        ],
+        "reproducible": true,
+        "errors": [],
+        "calc_reproducible": true,
+        "output_sha256": [
+          "01df5df31eb36b2962ff5a90cdaed8d2ef6de7fd395c74f2285fe6e43b36c900",
+          "01df5df31eb36b2962ff5a90cdaed8d2ef6de7fd395c74f2285fe6e43b36c900"
+        ],
+        "graph_sha256": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509"
+      },
+      {
+        "graph": "synthetic",
+        "records": 34,
+        "outputs": 34,
+        "duplicate_ids": 0,
+        "seconds": [
+          0.33088119997410104,
+          0.3010012000449933
+        ],
+        "reproducible": true,
+        "errors": [],
+        "calc_reproducible": true,
+        "output_sha256": [
+          "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329",
+          "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329"
+        ],
+        "graph_sha256": "d740e1128fd08e5e2dca06de6e1a90f4cf6cab64a23aeaaea3c10deb656c0847"
+      }
+    ],
+    "timing": {
+      "seconds_per_record": 0.0398,
+      "worst_batch_seconds_per_record": 0.125,
+      "limit_s": 5.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "inputs_sha256": {
+      "trips": "5949444a02c661021df0ff57bb3a8df6e2506d1bfd3bbb36ecb3436e040ea711",
+      "labels": "993adf2cfdd2f2b8c0bd9940f3c05e6feeaf41507b73501edc4399b44812cd9d"
+    },
+    "mitigations_sha256": "9a408051b11d4d556044fcf4a5a86c6c1a01c2df0a87faa04eb45640933327f6",
+    "localization_catalog_drift": "Three display-text changes since val freeze. Mitigation codes and parameter types were preserved.",
+    "single_regional_trip_host": {
+      "seconds": [
+        1.4931203999440186,
+        1.3983548000105657,
+        1.3201845999574289,
+        1.1090406000148505,
+        1.1044004000141285
+      ],
+      "median_s": 1.3201845999574289,
+      "max_s": 1.4931203999440186
+    }
+  }
+}

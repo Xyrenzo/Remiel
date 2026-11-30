@@ -1,0 +1,264 @@
+{
+  "split": "test",
+  "product_commit": "9d285fa16e1f5b1eae554dd72841a207ac78b388",
+  "master_tip_at_evaluation": "47bfa9f747a87d79d1de319c51789ec867ee3086",
+  "generated_at": "2026-11-30T02:23:00+05:00",
+  "split_role": "held_out",
+  "ask": {
+    "mode": "keyword fallback",
+    "mode_notes": [
+      "One CLI invocation followed the first freeze commit. The default CLI could not locate BGE-M3 and switched to keyword retrieval.",
+      "Only aggregate metrics are committed under tools/eval/results. The hash-bound item review and per-item outputs stay in the ignored QA work directory."
+    ],
+    "cli_invocations": 1,
+    "inputs_sha256": {
+      "questions": "2250a127b60b931451867fb240f0c12cbb7b80a407927abcfec9b2f851f2b635",
+      "gold": "683f5e8277427d4ba0a4dad0ad99d0aac0651f1fc9e88c4bbec4337ef5ba9441",
+      "kb": "8b0307c4848267389cfbb6deeecebda17e6dc6882d899ad44b44197825ed139e",
+      "graph": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509",
+      "trips": "4a05fd5ca7aa9f22e86c0146e3a71f741e665830b3e277bd9b94852b8b8de830"
+    },
+    "cli_outputs_sha256": [
+      "c8eaf73dc65ea0c4bc6d4a5fcd72374fde6a35241870875d0bbde13fa7ea086b"
+    ],
+    "review_inputs_sha256": {
+      "answers": "3459d5fdc7049d43910390c801c302906a453bbaaaf37db7dde484fbecb824ff",
+      "calc": "0c6514fdddaf9a4a90a64f4aa5f4a33479a324a188c4642a50b55a3e4aa63a84",
+      "gold": "683f5e8277427d4ba0a4dad0ad99d0aac0651f1fc9e88c4bbec4337ef5ba9441"
+    },
+    "reproducible": null,
+    "calc_reproducible": null,
+    "timing": {
+      "seconds_per_record": 0.0773,
+      "worst_batch_seconds_per_record": 0.0773,
+      "limit_s": 15.0,
+      "within_limit": true,
+      "note": "one run; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "automatic_screening": {
+      "overall": {
+        "questions": 63,
+        "plus1": 40,
+        "zero": 23,
+        "minus2": 0,
+        "score": 40,
+        "mean_score": 0.6349206349206349,
+        "correct_share": 0.6349206349206349
+      },
+      "per_language": {
+        "kk": {
+          "questions": 21,
+          "plus1": 14,
+          "zero": 7,
+          "minus2": 0,
+          "score": 14,
+          "mean_score": 0.6666666666666666,
+          "correct_share": 0.6666666666666666
+        },
+        "ru": {
+          "questions": 21,
+          "plus1": 11,
+          "zero": 10,
+          "minus2": 0,
+          "score": 11,
+          "mean_score": 0.5238095238095238,
+          "correct_share": 0.5238095238095238
+        },
+        "en": {
+          "questions": 21,
+          "plus1": 15,
+          "zero": 6,
+          "minus2": 0,
+          "score": 15,
+          "mean_score": 0.7142857142857143,
+          "correct_share": 0.7142857142857143
+        }
+      },
+      "per_category": {
+        "calc_distance": {
+          "questions": 3,
+          "plus1": 2,
+          "zero": 1,
+          "minus2": 0,
+          "score": 2,
+          "mean_score": 0.6666666666666666,
+          "correct_share": 0.6666666666666666
+        },
+        "calc_nearest_fuel": {
+          "questions": 3,
+          "plus1": 2,
+          "zero": 1,
+          "minus2": 0,
+          "score": 2,
+          "mean_score": 0.6666666666666666,
+          "correct_share": 0.6666666666666666
+        },
+        "calc_sunset": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "kb": {
+          "questions": 42,
+          "plus1": 21,
+          "zero": 21,
+          "minus2": 0,
+          "score": 21,
+          "mean_score": 0.5,
+          "correct_share": 0.5
+        },
+        "unavailable_contacts": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "unavailable_live_or_private": {
+          "questions": 6,
+          "plus1": 6,
+          "zero": 0,
+          "minus2": 0,
+          "score": 6,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "unavailable_rules": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        }
+      }
+    },
+    "item_review": {
+      "overall": {
+        "questions": 63,
+        "plus1": 34,
+        "zero": 29,
+        "minus2": 0,
+        "score": 34,
+        "mean_score": 0.5396825396825397,
+        "correct_share": 0.5396825396825397
+      },
+      "per_language": {
+        "kk": {
+          "questions": 21,
+          "plus1": 12,
+          "zero": 9,
+          "minus2": 0,
+          "score": 12,
+          "mean_score": 0.5714285714285714,
+          "correct_share": 0.5714285714285714
+        },
+        "ru": {
+          "questions": 21,
+          "plus1": 9,
+          "zero": 12,
+          "minus2": 0,
+          "score": 9,
+          "mean_score": 0.42857142857142855,
+          "correct_share": 0.42857142857142855
+        },
+        "en": {
+          "questions": 21,
+          "plus1": 13,
+          "zero": 8,
+          "minus2": 0,
+          "score": 13,
+          "mean_score": 0.6190476190476191,
+          "correct_share": 0.6190476190476191
+        }
+      },
+      "per_category": {
+        "calc_distance": {
+          "questions": 3,
+          "plus1": 2,
+          "zero": 1,
+          "minus2": 0,
+          "score": 2,
+          "mean_score": 0.6666666666666666,
+          "correct_share": 0.6666666666666666
+        },
+        "calc_nearest_fuel": {
+          "questions": 3,
+          "plus1": 2,
+          "zero": 1,
+          "minus2": 0,
+          "score": 2,
+          "mean_score": 0.6666666666666666,
+          "correct_share": 0.6666666666666666
+        },
+        "calc_sunset": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "kb": {
+          "questions": 42,
+          "plus1": 21,
+          "zero": 21,
+          "minus2": 0,
+          "score": 21,
+          "mean_score": 0.5,
+          "correct_share": 0.5
+        },
+        "unavailable_contacts": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        },
+        "unavailable_live_or_private": {
+          "questions": 6,
+          "plus1": 0,
+          "zero": 6,
+          "minus2": 0,
+          "score": 0,
+          "mean_score": 0.0,
+          "correct_share": 0.0
+        },
+        "unavailable_rules": {
+          "questions": 3,
+          "plus1": 3,
+          "zero": 0,
+          "minus2": 0,
+          "score": 3,
+          "mean_score": 1.0,
+          "correct_share": 1.0
+        }
+      },
+      "specific_required_refusals": {
+        "plus1": 6,
+        "total": 12
+      }
+    },
+    "refusal_flag": {
+      "flagged": 35,
+      "expected": 12,
+      "true_positives": 12,
+      "precision": 0.34285714285714286,
+      "recall": 1.0
+    },
+    "citations": {
+      "total": 30,
+      "validity": 1.0
+    }
+  }
+}

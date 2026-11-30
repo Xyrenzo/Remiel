@@ -1,0 +1,29 @@
+{
+  "case": "EX-01",
+  "title": "requires_4wd with 2WD / AWD / 4WD",
+  "source": "ТЗ §4.5, DEF-11",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "EX-01-2wd",
+      "risk": "red",
+      "factors": [
+        [
+          "vehicle_mismatch",
+          "e2",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "EX-01-awd",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "EX-01-4wd",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

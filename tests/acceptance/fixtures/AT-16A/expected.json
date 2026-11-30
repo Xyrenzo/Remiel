@@ -1,0 +1,20 @@
+{
+  "case": "AT-16A",
+  "title": "Exactly 480 driving minutes plus a 60 min stop",
+  "source": "ТЗ §4.2, §4.5",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-16A",
+      "risk": "green",
+      "factors": [],
+      "segments": [
+        {
+          "id": "A-C",
+          "distance_km": 480,
+          "drive_min": 480
+        }
+      ]
+    }
+  ]
+}

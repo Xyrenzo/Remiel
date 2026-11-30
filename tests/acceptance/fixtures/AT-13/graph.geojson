@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "S",
+      "properties": {
+        "id": "S",
+        "from": "A",
+        "to": "B",
+        "length_km": 10,
+        "surface": "dirt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": true,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.2,
+            43.65
+          ],
+          [
+            51.9,
+            43.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "R",
+      "properties": {
+        "id": "R",
+        "from": "B",
+        "to": "A",
+        "length_km": 12,
+        "surface": "dirt",
+        "offroad": false,
+        "requires_4wd": false,
+        "no_coverage": false,
+        "sor": false,
+        "open_terrain": false,
+        "restricted": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            51.9,
+            43.6
+          ],
+          [
+            51.2,
+            43.65
+          ]
+        ]
+      }
+    }
+  ]
+}

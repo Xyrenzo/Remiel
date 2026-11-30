@@ -1,0 +1,30 @@
+{
+  "case": "AT-09",
+  "title": "Camp 29 m (and 29.999 m) from cliff",
+  "source": "ТЗ §4.5, Appendix A row 6",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-09-a",
+      "risk": "yellow",
+      "factors": [
+        [
+          "cliff_camp",
+          "camp-1",
+          1
+        ]
+      ]
+    },
+    {
+      "trip_id": "AT-09-b",
+      "risk": "yellow",
+      "factors": [
+        [
+          "cliff_camp",
+          "camp-1",
+          1
+        ]
+      ]
+    }
+  ]
+}

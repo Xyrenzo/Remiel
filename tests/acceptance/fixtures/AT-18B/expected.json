@@ -1,0 +1,29 @@
+{
+  "case": "AT-18B",
+  "title": "Water is divided by people and by the number of days",
+  "source": "ТЗ §4.3, DEF-09",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-18B-a",
+      "risk": "green",
+      "factors": []
+    },
+    {
+      "trip_id": "AT-18B-b",
+      "risk": "yellow",
+      "factors": [
+        [
+          "heat_water",
+          "A-B",
+          1
+        ],
+        [
+          "heat_water",
+          "B-C",
+          2
+        ]
+      ]
+    }
+  ]
+}

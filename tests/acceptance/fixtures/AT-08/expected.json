@@ -1,0 +1,13 @@
+{
+  "case": "AT-08",
+  "title": "Camp exactly 30 m from cliff",
+  "source": "ТЗ §4.5 boundary, Appendix A row 6",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-08",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}

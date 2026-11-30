@@ -1,0 +1,13 @@
+{
+  "case": "AT-16D",
+  "title": "300 + 300 minutes on two days: no long_drive",
+  "source": "ТЗ §4.2",
+  "command": "assess",
+  "expect": [
+    {
+      "trip_id": "AT-16D",
+      "risk": "green",
+      "factors": []
+    }
+  ]
+}
