@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0891b2"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">R</text>
-</svg>
+<svg font-family="-apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="400" data-d-component="svg" fill="currentColor" style="color:rgb(237, 237, 237)" viewBox="0 0 160 160" width="136px" xmlns="http://www.w3.org/2000/svg"><rect width="160" height="160" rx="30" fill="#12191c"/><g fill="#e7e4db"><path d="M24 35 L72 58 L72 83 L36 64 Z"/><path d="M136 35 L88 58 L88 83 L124 64 Z"/><path d="M39 77 L72 94 L72 115 L50 100 Z"/><path d="M121 77 L88 94 L88 115 L110 100 Z"/><path d="M80 36 L90 51 L80 66 L70 51 Z"/><path d="M80 84 L87 121 L80 133 L73 121 Z"/></g></svg>
