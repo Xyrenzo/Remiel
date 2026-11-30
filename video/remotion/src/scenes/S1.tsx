@@ -5,7 +5,7 @@ import type { SceneProps } from '../Main';
 import { C } from '../theme';
 import { Caption, Honesty, SceneFade, Tag, Vignette, ease, easeInOut, lerp, ramp, useSec, window01 } from '../ui';
 import { useTerrain } from '../three/terrain';
-import { CoverageGap, RouteLine, Rig, Sky, Stage, TerrainMesh, atKm, routePoints } from '../three/World';
+import { CoverageGap, RegionBackdrop, RouteLine, Rig, Sky, Stage, TerrainMesh, atKm, routePoints } from '../three/World';
 import { project } from '../three/project';
 import beket from '../data/route-beket.json';
 
@@ -15,6 +15,7 @@ const DAWN = { top: '#2c3a43', horizon: '#d8bfa4', haze: '#c9b49e', sun: [0.95, 
 const LowPass: React.FC<{ t: number }> = ({ t }) => {
   const { width, height } = useVideoConfig();
   const ter = useTerrain('bozzhyra');
+  const reg = useTerrain('region');
   if (!ter) return null;
   const k = ramp(t, 0, 8.2, (x) => x);
   const a = ter.at(54.045, 43.36, 0);
@@ -26,10 +27,11 @@ const LowPass: React.FC<{ t: number }> = ({ t }) => {
     <Stage>
       <Rig pos={pos} target={target} fov={44} />
       <Sky top={DAWN.top} horizon={DAWN.haze} ground={DAWN.haze} sunDir={DAWN.sun} sunSize={0.0009} />
-      <fog attach="fog" args={[DAWN.haze, 7, 30]} />
+      <fog attach="fog" args={[DAWN.haze, 6, 36]} />
       <hemisphereLight args={['#f2dcc0', '#2a2622', 0.55]} />
       <directionalLight position={[DAWN.sun[0] * 50, DAWN.sun[1] * 50 + 3, DAWN.sun[2] * 50]} intensity={2.4} color="#ffd2a1" />
-      <TerrainMesh t={ter} tint="#efe6da" skirt="#b49c80" />
+      <TerrainMesh t={ter} tint="#efe6da" />
+      <RegionBackdrop detail={ter} region={reg} />
     </Stage>
   );
 };

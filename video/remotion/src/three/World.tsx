@@ -32,7 +32,7 @@ float hash(vec3 p){ p = fract(p*0.3183099+.1); p*=17.0; return fract(p.x*p.y*p.z
 void main(){
   vec3 d = normalize(vDir);
   float h = d.y;
-  vec3 col = mix(horizon, top, smoothstep(0.0, 0.45, h));
+  vec3 col = mix(horizon, top, smoothstep(0.0, 0.6, h));
   col = mix(col, ground, 1.0 - smoothstep(-0.08, 0.0, h));
   float s = max(dot(d, normalize(sunDir)), 0.0);
   col += sunColor * (pow(s, 8.0) * 0.18 + pow(s, 80.0) * 0.4 + smoothstep(1.0 - sunSize, 1.0, s) * 1.2);
@@ -43,6 +43,8 @@ void main(){
     col += vec3(st * stars * (0.5 + 0.5 * fract(r * 91.0)));
   }
   gl_FragColor = vec4(col, 1.0);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
 }`;
 
 export const Sky: React.FC<{ top: string; horizon: string; ground?: string; sunDir: V3; sunColor?: string; sunSize?: number; stars?: number }> = ({ top, horizon, ground = '#1a1d1c', sunDir, sunColor = '#ffcf8a', sunSize = 0.0006, stars = 0 }) => {
@@ -154,6 +156,19 @@ export const CoverageGap: React.FC<{ pts: RoutePt[]; opacity: number; width?: nu
   return (
     <group>
       {runs.map((r, i) => <Line key={i} points={r} color="#a9bcc4" lineWidth={width} transparent opacity={opacity * 0.2} depthTest={false} renderOrder={4} />)}
+    </group>
+  );
+};
+
+/** The regional terrain placed under a detail area so the horizon is real land, not the edge of the tile. */
+export const RegionBackdrop: React.FC<{ detail: Terrain; region: Terrain | null; tint?: string; dim?: number }> = ({ detail, region, tint = '#efe6da', dim = 1 }) => {
+  if (!region) return null;
+  const lonC = (detail.m.west + detail.m.east) / 2;
+  const latC = (detail.m.south + detail.m.north) / 2;
+  const c = region.at(lonC, latC, 0);
+  return (
+    <group position={[-c.x, -0.045, -c.z]}>
+      <TerrainMesh t={region} tint={tint} dim={dim} skirt="#8a7056" />
     </group>
   );
 };

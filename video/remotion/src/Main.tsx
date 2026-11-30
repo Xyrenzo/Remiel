@@ -39,8 +39,8 @@ export const Main: React.FC<MainProps> = ({ scenes, recs, draft, music }) => {
   const hasMusic = music && getStaticFiles().some((f) => f.name === 'music/score.wav');
   // music ducks under the voice (−10 dB), fades in and out
   const musicVol = (f: number) => {
-    const inVo = voWindows.some(([a, b]) => f >= a - 8 && f <= b + 8);
-    const base = inVo ? 0.32 : 1;
+    const d = Math.min(...voWindows.map(([a, b]) => (f < a ? a - f : f > b ? f - b : 0)));
+    const base = interpolate(d, [0, fps * 0.6], [0.32, 1], { extrapolateRight: 'clamp' });
     const fadeIn = interpolate(f, [0, fps * 2], [0, 1], { extrapolateRight: 'clamp' });
     const fadeOut = interpolate(f, [durationInFrames - fps * 4, durationInFrames - 2], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
     return 0.55 * base * fadeIn * fadeOut;

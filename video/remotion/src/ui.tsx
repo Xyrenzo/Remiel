@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig, Freeze } from 'remotion';
+import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, Freeze } from 'remotion';
 import { C, FONT } from './theme';
 import { PLACEHOLDER, type RecId, type RecInfo } from './timing';
 
@@ -134,3 +134,26 @@ export const Vignette: React.FC<{ strength?: number }> = ({ strength = 0.55 }) =
 );
 
 export const Grain: React.FC = () => null;
+
+/** Start children at scene time `t` seconds (relative timeline for videos inside). */
+export const At: React.FC<{ t: number; dur?: number; children: React.ReactNode }> = ({ t, dur, children }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <Sequence from={Math.round(t * fps)} durationInFrames={dur ? Math.round(dur * fps) : undefined} layout="none">
+      {children}
+    </Sequence>
+  );
+};
+
+/** Screen recording that starts at scene time `t` and fills `slot` seconds; fades in over 0.3 s. */
+export const Screen: React.FC<{ id: RecId; recs: Record<string, RecInfo>; from: number; slot: number; now: number; startAt?: number }> = ({ id, recs, from, slot, now, startAt }) => {
+  const o = ramp(now, from - 0.05, from + 0.3, ease);
+  if (now < from - 0.1 || now > from + slot + 0.6) return null;
+  return (
+    <AbsoluteFill style={{ opacity: o }}>
+      <At t={from}>
+        <AbsoluteFill><RecScreen id={id} recs={recs} slot={slot} startAt={startAt} /></AbsoluteFill>
+      </At>
+    </AbsoluteFill>
+  );
+};

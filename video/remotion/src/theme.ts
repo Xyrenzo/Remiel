@@ -8,6 +8,7 @@ export const C = {
   teal: '#0e4a42',
   tealLight: '#74cdb9', // dark-theme --primary
   sand: '#f0b544', // accent: destination / main action only
+  accentInk: '#1f1a0e',
   warn: '#f2b45c',
   danger: '#ff8a7f',
   ok: '#79d396',
