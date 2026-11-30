@@ -1,0 +1,121 @@
+{
+  "dataset": "packages/weather/data/mangystau-era5-1991-2020.json",
+  "sha256": "8f89e30e26ff87c8337e3b8ab7cdfd147f7103a820698100e83755612531bd11",
+  "generated_at_utc": "2026-11-30T04:49:52+00:00",
+  "archive": {
+    "name": "Open-Meteo Historical Weather API — Copernicus ERA5",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+    "query": {
+      "start_date": "1990-12-30",
+      "end_date": "2020-12-31",
+      "daily": "temperature_2m_min,temperature_2m_max,wind_gusts_10m_max,precipitation_sum",
+      "timezone": "Etc/GMT-5",
+      "temperature_unit": "celsius",
+      "wind_speed_unit": "ms",
+      "precipitation_unit": "mm",
+      "models": "era5",
+      "cell_selection": "land"
+    },
+    "inputs": [
+      {
+        "coordinates": [
+          49.5,
+          41
+        ],
+        "sha256": "6c16a6406783510de0bcf82451f39b5e11ddce92b5a4e93ad150c6d3a4133bf8"
+      },
+      {
+        "coordinates": [
+          52,
+          41
+        ],
+        "sha256": "2250b11bf95625ac68aa4369dca0f2397ba2ec4d053fc06decb724a2c134c017"
+      },
+      {
+        "coordinates": [
+          54.5,
+          41
+        ],
+        "sha256": "47828dcd70ae98264c2075c9be00c8282c5485b1295bce3becc5852f6076582c"
+      },
+      {
+        "coordinates": [
+          57,
+          41
+        ],
+        "sha256": "1a42af27f06c6760d1062f501c07a00ad7b9927bceb28a2f35850b36cb268c73"
+      },
+      {
+        "coordinates": [
+          49.5,
+          44
+        ],
+        "sha256": "fe39a0b65a4a5b97bbf570c20a7e8cbd4fb12ed5e6eadc486228e6012997e6e3"
+      },
+      {
+        "coordinates": [
+          52,
+          44
+        ],
+        "sha256": "182f1d2b6aed76c8c75812349a96794b4cab6fa264b7423e43e5e0dcf2eb6629"
+      },
+      {
+        "coordinates": [
+          54.5,
+          44
+        ],
+        "sha256": "30013f7b405e2ad40d7efbc645807e47f067d9730e78c78b82e23a65324ebb81"
+      },
+      {
+        "coordinates": [
+          57,
+          44
+        ],
+        "sha256": "48f9eeb71185b31220b3f4f8fdbadda833259656ffd76ad8df81eb691f57af9f"
+      },
+      {
+        "coordinates": [
+          49.5,
+          47
+        ],
+        "sha256": "f83b506e3d1ddc9c0f4dbb5e1928661786e867671d56a78dc5fa1878912296c2"
+      },
+      {
+        "coordinates": [
+          52,
+          47
+        ],
+        "sha256": "750de9b7636d21617f90e40876fb9b91471fa0114993dbb837ec5e73c9cf8849"
+      },
+      {
+        "coordinates": [
+          54.5,
+          47
+        ],
+        "sha256": "5a9a304291953d7876bff6d1d06492d29f0e71974a0379f8cbe8797896dd52d6"
+      },
+      {
+        "coordinates": [
+          57,
+          47
+        ],
+        "sha256": "6c274287c8622cbe494c168d3cf6b46046ad429f9dc87f8ce82a0326a10dca03"
+      }
+    ],
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "provider_attribution": "https://open-meteo.com/en/licence",
+    "upstream_dataset": "https://doi.org/10.24381/cds.adbb2d47",
+    "upstream_attribution": "Contains modified Copernicus Climate Change Service information (1991–2020)."
+  },
+  "forecast": {
+    "endpoint": "https://api.open-meteo.com/v1/forecast",
+    "model": "ecmwf_ifs025",
+    "license": "CC BY 4.0",
+    "terms": "https://open-meteo.com/en/terms",
+    "free_endpoint_use": "non-commercial",
+    "provider_attribution": "Weather data by Open-Meteo.com",
+    "attribution_url": "https://open-meteo.com/"
+  },
+  "method": "1991–2020 inclusive. Daily values at fixed UTC+05:00. Climatological means of daily temperature minima and maxima, nearest-rank empirical p90 of daily maximum gusts and three consecutive daily precipitation totals grouped by the ending day, and mean monthly count of days with at least 1 mm precipitation. Archive includes two days of spin-up. Monthly values rounded to two decimals."
+}
