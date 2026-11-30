@@ -1,0 +1,28 @@
+{
+  "name": "remiel-video",
+  "private": true,
+  "type": "module",
+  "description": "REMIEL hackathon demo video (Remotion). Not part of the product workspaces.",
+  "scripts": {
+    "studio": "remotion studio",
+    "animatic": "remotion render Remiel out/animatic.mp4 --scale 0.6667 --props \"{\\\"draft\\\":true}\" --concurrency 4 --gl angle",
+    "render": "remotion render Remiel out/remiel_raw.mp4 --codec h264 --crf 16 --concurrency 4 --gl angle"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.6",
+    "@react-three/fiber": "9.4.0",
+    "@remotion/cli": "4.0.544",
+    "@remotion/media-utils": "4.0.544",
+    "@remotion/three": "4.0.544",
+    "@remotion/fonts": "4.0.544",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.544",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.170.0",
+    "typescript": "5.6.3"
+  }
+}
