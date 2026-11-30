@@ -1,0 +1,1429 @@
+{
+ "source": {
+  "url": "https://www.wikidata.org/w/api.php",
+  "license": "CC0 1.0",
+  "accessed_at": "2026-11-29"
+ },
+ "entities": {
+  "Q198989": {
+   "labels": {
+    "en": "Aktau",
+    "kk": "Ақтау",
+    "ru": "Актау"
+   },
+   "aliases": {
+    "en": [
+     "Aqtau"
+    ],
+    "ru": [
+     "Шевченко",
+     "Белая гора",
+     "Актауский"
+    ]
+   },
+   "descriptions": {
+    "en": "city in western Kazakhstan",
+    "kk": "Қазақстанның оңтүстік-батысындағы қала",
+    "ru": "морской город-порт в Казахстане; административный центр Мангистауской области"
+   },
+   "p625": [
+    51.1575,
+    43.6525
+   ]
+  },
+  "Q378582": {
+   "labels": {
+    "en": "Karagiye",
+    "kk": "Қарақия ойпаты",
+    "ru": "Карагие"
+   },
+   "aliases": {
+    "ru": [
+     "Батыр (впадина)"
+    ]
+   },
+   "descriptions": {
+    "en": "depression",
+    "ru": "впадина на полуострове Мангышлак близ восточного побережья Каспийского моря"
+   },
+   "p625": [
+    52.83333,
+    42.91667
+   ]
+  },
+  "Q616509": {
+   "labels": {
+    "en": "Sherkala",
+    "kk": "Шерқала",
+    "ru": "Шеркала"
+   },
+   "aliases": {
+    "kk": [
+     "Шерқала қырқасы",
+     "ШЕРҚАЛА ҚЫРҚАСЫ"
+    ]
+   },
+   "descriptions": {
+    "en": "mountain"
+   },
+   "p625": [
+    52.0061111,
+    44.2563889
+   ]
+  },
+  "Q638946": {
+   "labels": {
+    "en": "Mangistau",
+    "kk": "Маңғыстау",
+    "ru": "Мангистау"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "rural locality in Mangystau Province, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.3044444,
+    43.6936111
+   ]
+  },
+  "Q648355": {
+   "labels": {
+    "en": "Tolep",
+    "kk": "Төлеп",
+    "kk-latn": "Tölep",
+    "ru": "Толеп"
+   },
+   "aliases": {
+    "en": [
+     "Tolep (Beineusky district)",
+     "Tolep (Beineu district)"
+    ],
+    "ru": [
+     "Толеп (Бейнеуский район)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    54.5463889,
+    44.8316667
+   ]
+  },
+  "Q648369": {
+   "labels": {
+    "en": "Mangyshlak Bay",
+    "kk": "Маңғыстау шығанағы",
+    "kk-latn": "Mañğıstaw şığanağı",
+    "ru": "Мангышлакский залив"
+   },
+   "aliases": {
+    "en": [
+     "Mangistau bay"
+    ]
+   },
+   "descriptions": {
+    "en": "bay"
+   },
+   "p625": [
+    50.9166667,
+    44.75
+   ]
+  },
+  "Q650715": {
+   "labels": {
+    "en": "Beyneu",
+    "kk": "Бейнеу",
+    "kk-latn": "Beýnew",
+    "ru": "Бейнеу"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село и административный центр Бейнеуского района, Мангистауская область, Казаxстан"
+   },
+   "p625": [
+    55.2,
+    45.3166667
+   ]
+  },
+  "Q720404": {
+   "labels": {
+    "en": "Bautino",
+    "kk": "Баутино",
+    "kk-latn": "Bawtïno",
+    "ru": "Баутино"
+   },
+   "aliases": {
+    "kk": [
+     "Баутин"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    50.2463889,
+    44.5447222
+   ]
+  },
+  "Q720417": {
+   "labels": {
+    "en": "Akshukyr",
+    "kk": "Ақшұқыр",
+    "kk-latn": "Aqşuqır",
+    "ru": "Акшукур"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.065,
+    43.78
+   ]
+  },
+  "Q769028": {
+   "labels": {
+    "en": "Omirzaq",
+    "kk": "Өмірзақ",
+    "kk-latn": "Ömirzaq",
+    "ru": "Умирзак"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "human settlement",
+    "ru": "посёлок"
+   },
+   "p625": [
+    51.255,
+    43.5963889
+   ]
+  },
+  "Q913329": {
+   "labels": {
+    "en": "Ustyurt Plateau",
+    "kk": "Үстірт",
+    "kk-latn": "Üstirt",
+    "ru": "Устюрт"
+   },
+   "aliases": {
+    "en": [
+     "Ustyurt Platosi"
+    ],
+    "kk": [
+     "Üstirt"
+    ],
+    "ru": [
+     "Плато Устюрт",
+     "Усть-Юрт"
+    ]
+   },
+   "descriptions": {
+    "en": "plateau"
+   },
+   "p625": [
+    55.55,
+    43.2833333
+   ]
+  },
+  "Q958039": {
+   "labels": {
+    "en": "Kulaly",
+    "kk": "Құлалы",
+    "ru": "Кулалы"
+   },
+   "aliases": {
+    "en": [
+     "Kulaly Aral"
+    ]
+   },
+   "descriptions": {},
+   "p625": [
+    50.033581,
+    44.927695
+   ]
+  },
+  "Q1000852": {
+   "labels": {
+    "en": "Zhanaozen",
+    "kk": "Жаңаөзен",
+    "kk-latn": "Jañaözen",
+    "ru": "Жанаозен"
+   },
+   "aliases": {
+    "en": [
+     "Novy Uzen",
+     "Zhanaozen、Zhanaözen"
+    ],
+    "kk": [
+     "Жаңаөзен — маңғыстау обл-ндағы қала",
+     "Жаңаөзен қаласы"
+    ],
+    "ru": [
+     "Новый Узень"
+    ]
+   },
+   "descriptions": {
+    "en": "town in Mangystau Province, Kazakhstan",
+    "ru": "город в Мангистауской области, Казахстан"
+   },
+   "p625": [
+    52.8555556,
+    43.3388889
+   ]
+  },
+  "Q1192007": {
+   "labels": {
+    "en": "Fort-Shevchenko",
+    "kk": "Форт-Шевченко",
+    "kk-latn": "Fort-Şevçenko",
+    "ru": "Форт-Шевченко"
+   },
+   "aliases": {
+    "en": [
+     "Fort Shevchenko"
+    ],
+    "ru": [
+     "Баутино",
+     "Форт-Александровский"
+    ]
+   },
+   "descriptions": {
+    "en": "human settlement",
+    "ru": "город в Казахстане"
+   },
+   "p625": [
+    50.2666667,
+    44.5166667
+   ]
+  },
+  "Q4179772": {
+   "labels": {
+    "en": "Zhetibay",
+    "kk": "Жетібай",
+    "ru": "Жетыбай"
+   },
+   "aliases": {
+    "en": [
+     "Zhetybay"
+    ]
+   },
+   "descriptions": {
+    "en": "place in Mangystau, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.1033333,
+    43.5941667
+   ]
+  },
+  "Q4208098": {
+   "labels": {
+    "en": "Kazakh Bay",
+    "kk": "Қазақ шығанағы",
+    "ru": "Казахский залив"
+   },
+   "aliases": {
+    "kk": [
+     "Қазақ Шығанағы",
+     "ҚАЗАҚ ШЫҒАНАҒЫ"
+    ]
+   },
+   "descriptions": {
+    "en": "Bay of Kazakhstan"
+   },
+   "p625": [
+    51.8408,
+    42.5
+   ]
+  },
+  "Q4208594": {
+   "labels": {
+    "en": "Kaydak Inlet",
+    "kk": "Қайдақ",
+    "ru": "Кайдак"
+   },
+   "aliases": {
+    "en": [
+     "Sor Kaydak"
+    ]
+   },
+   "descriptions": {
+    "en": "inlet in Mangystau Region, Kazakhstan"
+   },
+   "p625": [
+    53.4166667,
+    44.6833333
+   ]
+  },
+  "Q4249095": {
+   "labels": {
+    "en": "Kuryk",
+    "kk": "Құрық",
+    "ru": "Курык"
+   },
+   "aliases": {
+    "ru": [
+     "Ералиев"
+    ]
+   },
+   "descriptions": {
+    "en": "settlement of Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.6833333,
+    43.1833333
+   ]
+  },
+  "Q4310520": {
+   "labels": {
+    "en": "Dead Kultuk",
+    "ru": "Мёртвый Култук"
+   },
+   "aliases": {
+    "en": [
+     "Komsomolets Shyghanaghy (obsolete)"
+    ],
+    "ru": [
+     "Залив Мертвый Култык",
+     "Мертвый Култык",
+     "Мертвый Култук (залив)",
+     "Мёртвый Култык",
+     "Комсомолец (залив)",
+     "Мертвый Култук"
+    ]
+   },
+   "descriptions": {
+    "en": "bay in Mangystau Region, Kazakhstan"
+   },
+   "p625": [
+    54.017,
+    45.407
+   ]
+  },
+  "Q4416130": {
+   "labels": {
+    "en": "Senek",
+    "kk": "Сенек",
+    "ru": "Сенек"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    53.3963,
+    43.3636281
+   ]
+  },
+  "Q4454607": {
+   "labels": {
+    "en": "Tenge",
+    "kk": "Теңге",
+    "ru": "Тенге"
+   },
+   "aliases": {
+    "en": [
+     "Tengge"
+    ],
+    "ru": [
+     "Тенге (посёлок)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.8575,
+    43.3138889
+   ]
+  },
+  "Q4523462": {
+   "labels": {
+    "en": "Shetpe",
+    "kk": "Шетпе",
+    "ru": "Шетпе"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "place in Mangystau Region, Kazakhstan"
+   },
+   "p625": [
+    52.15,
+    44.1333333
+   ]
+  },
+  "Q6680093": {
+   "labels": {
+    "en": "Ustyurt Nature Reserve",
+    "kk": "Үстірт қорығы",
+    "ru": "Устюртский заповедник"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "nature reserve in Mangystau Province, Kazakhstan",
+    "ru": "заповедник в Мангистауской области, Казахстан"
+   },
+   "p625": [
+    54.304047,
+    42.786331
+   ]
+  },
+  "Q7246178": {
+   "labels": {
+    "en": "Kyzan",
+    "kk": "Қызан",
+    "ru": "Кызан"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области, Казахстан"
+   },
+   "p625": [
+    52.6813889,
+    44.8944444
+   ]
+  },
+  "Q7274205": {
+   "labels": {
+    "en": "Zharmysh",
+    "kk": "Жармыш",
+    "ru": "Жармыш"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.4555556,
+    44.1475
+   ]
+  },
+  "Q7498260": {
+   "labels": {
+    "en": "Akjygit",
+    "kk": "Ақжігіт станциясы",
+    "ru": "Акжигит"
+   },
+   "aliases": {
+    "en": [
+     "Akjigit"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.7536111,
+    45.0394444
+   ]
+  },
+  "Q7499993": {
+   "labels": {
+    "en": "Akshimrau",
+    "kk": "Ақшымырау",
+    "ru": "Акшымырау"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.8330556,
+    44.8238889
+   ]
+  },
+  "Q11737511": {
+   "labels": {
+    "en": "Vpadina Kaundy",
+    "kk": "Қауынды"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    52.8333333,
+    42.9166667
+   ]
+  },
+  "Q12531270": {
+   "labels": {
+    "en": "Aschysor",
+    "kk": "Ащысор (Ойыс)",
+    "ru": "Ащысор"
+   },
+   "aliases": {
+    "en": [
+     "Vpadina Ashchisor",
+     "Bekturli-Ishan Ozero",
+     "Bekturli-Ishan",
+     "Ashisor",
+     "Ashchisor Depression",
+     "Ashchisor"
+    ],
+    "ru": [
+     "Ащисор",
+     "сор Аще",
+     "Бентурли-Ишан",
+     "залив Канкрина",
+     "залив Осетер",
+     "Инжу-Маржан",
+     "Ашисор"
+    ]
+   },
+   "descriptions": {
+    "en": "depression in western Kazakhstan, next to the Caspian Sea",
+    "ru": "впадина на западе Казахстана, рядом с Каспийским морем"
+   },
+   "p625": [
+    51.498437,
+    43.256049
+   ]
+  },
+  "Q12536037": {
+   "labels": {
+    "en": "Borankul",
+    "kk": "Боранқұл",
+    "ru": "Боранкул"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    54.4711111,
+    46.2077778
+   ]
+  },
+  "Q12555151": {
+   "labels": {
+    "en": "Munayshi",
+    "kk": "Мұнайшы",
+    "ru": "Мунайшы"
+   },
+   "aliases": {
+    "ru": [
+     "Мунайши"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области"
+   },
+   "p625": [
+    52.0930556,
+    43.4991667
+   ]
+  },
+  "Q12561235": {
+   "labels": {
+    "en": "Sarga",
+    "kk": "Сарға",
+    "ru": "Сарга"
+   },
+   "aliases": {
+    "kk": [
+     "Жангелді"
+    ],
+    "ru": [
+     "Сарга (Мангистауская область)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.0686111,
+    45.4663889
+   ]
+  },
+  "Q12563915": {
+   "labels": {
+    "en": "Sultan-Epe",
+    "kk": "Сұлтан епе жер асты мешіті",
+    "ru": "Султан-эпе"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    51.0102222,
+    44.4716667
+   ]
+  },
+  "Q12565691": {
+   "labels": {
+    "en": "Tigen",
+    "kk": "Тиген",
+    "ru": "Тиген"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.0880556,
+    44.4805556
+   ]
+  },
+  "Q12567075": {
+   "labels": {
+    "kk": "Тұзбайыр"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "lake"
+   },
+   "p625": [
+    53.2175,
+    44.0133333
+   ]
+  },
+  "Q12567348": {
+   "labels": {
+    "en": "Tushchybek",
+    "kk": "Тұщыбек",
+    "ru": "Тущыбек"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.9438889,
+    44.1486111
+   ]
+  },
+  "Q12569658": {
+   "labels": {
+    "en": "Shayyr",
+    "kk": "Шайыр ауылы",
+    "ru": "Шайыр"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.8186111,
+    44.2419444
+   ]
+  },
+  "Q12570052": {
+   "labels": {
+    "en": "Shakpak-ata mosque",
+    "kk": "Шақпақ ата мешіті",
+    "ru": "мечеть Шакпак-ата"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    51.1388,
+    44.4334
+   ]
+  },
+  "Q12570105": {
+   "labels": {
+    "en": "Shebir",
+    "kk": "Шебір",
+    "ru": "Шебер"
+   },
+   "aliases": {
+    "kk": [
+     "ШЕБІР"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.0925,
+    44.8141667
+   ]
+  },
+  "Q12574605": {
+   "labels": {
+    "kk": "Қараман ата жер асты мешіті"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    51.8749444,
+    43.8997222
+   ]
+  },
+  "Q12574879": {
+   "labels": {
+    "en": "Karakiya-Karakol Sanctuary",
+    "kk": "Қарақия-Қаракөл қорықшасы",
+    "ru": "Каракия-Каракольский заказник"
+   },
+   "aliases": {
+    "en": [
+     "State Nature Sanctuary Karakiya-Karakol (zoological)"
+    ],
+    "kk": [
+     "Қарақия – Қаракөл қорықшасы",
+     "Қарақия-Қаракөл қаумалы"
+    ],
+    "ru": [
+     "Каракия-Каракольский государственный природный заказник (зоологический)",
+     "Каракия-Каракольский государственный зоологический природный заказник"
+    ]
+   },
+   "descriptions": {
+    "ru": "заказник в Каракиянском районе Мангистауской области, Казахстан"
+   },
+   "p625": [
+    51.77,
+    43.42
+   ]
+  },
+  "Q12576434": {
+   "labels": {
+    "en": "Kyzylsai",
+    "kk": "Қызылсай",
+    "ru": "Кызылсай"
+   },
+   "aliases": {
+    "kk": [
+     "Қызылсай (Маңғыстау облысы)"
+    ],
+    "ru": [
+     "Кызылсай (Мангистаунский район)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    53.0383333,
+    43.4491667
+   ]
+  },
+  "Q13554404": {
+   "labels": {
+    "en": "Saiotes",
+    "kk": "Сайөтес",
+    "ru": "Сайотес"
+   },
+   "aliases": {
+    "en": [
+     "Say-Otes",
+     "Sai-Otes",
+     "Otes"
+    ],
+    "kk": [
+     "Өтес"
+    ],
+    "ru": [
+     "Сай-Отес",
+     "Отес"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области, Казахстан"
+   },
+   "p625": [
+    53.5325,
+    44.3277778
+   ]
+  },
+  "Q13643096": {
+   "labels": {
+    "en": "Zhyngyldy",
+    "kk": "Жыңғылды",
+    "ru": "Жынгылды"
+   },
+   "aliases": {
+    "en": [
+     "Zhyngyldy, Mangystau Region"
+    ],
+    "kk": [
+     "Жыңғылды (ауыл)"
+    ],
+    "ru": [
+     "Жынгылды (Мангистауская область)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области"
+   },
+   "p625": [
+    51.7011111,
+    44.1972222
+   ]
+  },
+  "Q13646039": {
+   "labels": {
+    "en": "Noghaity",
+    "kk": "Ноғайты",
+    "ru": "Ногайты"
+   },
+   "aliases": {
+    "ru": [
+     "Ногайты (Мангистауская область)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.9175,
+    45.335
+   ]
+  },
+  "Q13646041": {
+   "labels": {
+    "en": "Syngyrlau",
+    "kk": "Сыңғырлау",
+    "ru": "Сынгырлау"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.3975,
+    45.2066667
+   ]
+  },
+  "Q13646046": {
+   "labels": {
+    "en": "Sam",
+    "kk": "Сам ауылы",
+    "kk-latn": "Qızıläsker",
+    "ru": "Сам"
+   },
+   "aliases": {
+    "ru": [
+     "Сам (Мангистауская область)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.8658333,
+    45.2402778
+   ]
+  },
+  "Q13646460": {
+   "labels": {
+    "en": "Tazhen",
+    "kk": "Тәжен",
+    "ru": "Тажен"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "аул в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    55.9819444,
+    44.8922222
+   ]
+  },
+  "Q13646470": {
+   "labels": {
+    "en": "Turysh",
+    "kk": "Тұрыш",
+    "ru": "Турыш"
+   },
+   "aliases": {
+    "ru": [
+     "Турыш (село)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Бейнеуском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    56.1058333,
+    45.4483333
+   ]
+  },
+  "Q14102921": {
+   "labels": {
+    "en": "Beki",
+    "kk": "Бекі ауылы",
+    "ru": "Беки"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    52.0811111,
+    43.8855556
+   ]
+  },
+  "Q15063050": {
+   "labels": {
+    "en": "Tauchik",
+    "kk": "Таушық",
+    "ru": "Таушык"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "vilalge in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области"
+   },
+   "p625": [
+    51.3494444,
+    44.3466667
+   ]
+  },
+  "Q16273400": {
+   "labels": {
+    "en": "Atameken",
+    "kk": "Атамекен",
+    "ru": "Атамекен"
+   },
+   "aliases": {
+    "ru": [
+     "Атамекен (Мангистауская область)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мунайлинском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    51.2177778,
+    43.6658333
+   ]
+  },
+  "Q16273894": {
+   "labels": {
+    "en": "Baskudyk",
+    "kk": "Басқұдық",
+    "ru": "Баскудук"
+   },
+   "aliases": {
+    "en": [
+     "Baskuduk"
+    ],
+    "ru": [
+     "Баскудык"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Munaily District, Mangystau Region, Kazakhstan",
+    "ru": "село в Мунайлинском районе, Мангистауская область, Казахстан"
+   },
+   "p625": [
+    51.2047222,
+    43.6927778
+   ]
+  },
+  "Q16274403": {
+   "labels": {
+    "en": "Birlik",
+    "kk": "Бірлік",
+    "ru": "Бирлик"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мунайлинском районе Мангистауской области Казахстана"
+   },
+   "p625": [
+    51.3508333,
+    43.6975
+   ]
+  },
+  "Q16431861": {
+   "labels": {
+    "en": "Shopan-ata mosque",
+    "kk": "Шопан ата мешіті",
+    "ru": "мечеть Шопан-ата"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    53.3877778,
+    43.5480556
+   ]
+  },
+  "Q16433738": {
+   "labels": {
+    "en": "Aktau-Buzachi Sanctuary",
+    "kk": "Ақтау-Бозашы қорықшасы",
+    "ru": "Актау-Бузачинский заказник"
+   },
+   "aliases": {
+    "en": [
+     "Aktau-Buzachi State Nature Sanctuary (zoological)",
+     "Aktau-Buzachi State Zoological Nature Sanctuary"
+    ],
+    "ru": [
+     "Актау-Бузачинский государственный природный заказник (зоологический)",
+     "Актау-Бузачинский государственный зоологический природный заказник"
+    ]
+   },
+   "descriptions": {
+    "ru": "заказник в Тупкараганском районе, Мангистауская область, Казахстан"
+   },
+   "p625": [
+    51.450348,
+    44.624686
+   ]
+  },
+  "Q16641876": {
+   "labels": {
+    "en": "Däulet",
+    "kk": "Дәулет",
+    "kk-latn": "Däulet",
+    "ru": "Даулет"
+   },
+   "aliases": {
+    "en": [
+     "Daulet",
+     "Däwlet"
+    ],
+    "kk": [
+     "Дәулет (Маңғыстау облысы)"
+    ],
+    "kk-latn": [
+     "Däulet (Mañğıstau oblısı)",
+     "Däwlet (Mañğıstaw oblısı)"
+    ]
+   },
+   "descriptions": {
+    "en": "village in Munaily District, Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.3133333,
+    43.7025
+   ]
+  },
+  "Q16669506": {
+   "labels": {
+    "en": "Kyzyltobe",
+    "kk": "Қызылтөбе",
+    "ru": "Кызылтобе"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    51.3408333,
+    43.6833333
+   ]
+  },
+  "Q23958182": {
+   "labels": {
+    "en": "Bolashak",
+    "kk": "Болашақ",
+    "ru": "Болашак"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    53.6791667,
+    42.33
+   ]
+  },
+  "Q23958184": {
+   "labels": {
+    "en": "Bopai",
+    "kk": "Бопай",
+    "ru": "Бопай"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "Село в Мангистауской области"
+   },
+   "p625": [
+    53.2097222,
+    42.8305556
+   ]
+  },
+  "Q23958186": {
+   "labels": {
+    "en": "Rakhat",
+    "kk": "Рахат",
+    "ru": "Рахат"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "village in Mangystau Region, Kazakhstan",
+    "kk": "Маңғыстау облысындағы ауыл",
+    "ru": "село в Мангистауской области Казахстана"
+   },
+   "p625": [
+    52.9027778,
+    43.3236111
+   ]
+  },
+  "Q25490231": {
+   "labels": {
+    "en": "Beket-Ata mosque",
+    "kk": "Маңғыстау жер асты мешіті",
+    "ru": "Мечеть Бекет-ата"
+   },
+   "aliases": {
+    "kk": [
+     "Бекет ата мешіті"
+    ]
+   },
+   "descriptions": {},
+   "p625": [
+    54.07,
+    43.597
+   ]
+  },
+  "Q27348082": {
+   "labels": {
+    "en": "Kendirli Bay",
+    "kk": "Кендірлі"
+   },
+   "aliases": {
+    "kk": [
+     "Кендірлі шығанағы"
+    ]
+   },
+   "descriptions": {
+    "en": "bay of the Caspian Sea"
+   },
+   "p625": [
+    52.6936111,
+    42.6841667
+   ]
+  },
+  "Q27348088": {
+   "labels": {
+    "en": "Zaliv Kochak",
+    "kk": "Қошақ"
+   },
+   "aliases": {
+    "en": [
+     "Kockak Bay"
+    ]
+   },
+   "descriptions": {
+    "en": "bay in Kazakhstan"
+   },
+   "p625": [
+    51.5,
+    44.55
+   ]
+  },
+  "Q27355145": {
+   "labels": {
+    "en": "Aleksandrbay Bay",
+    "ru": "Александрбай"
+   },
+   "aliases": {
+    "en": [
+     "Zaliv Aleksandra Bekovicha-Cherkasskoga",
+     "Zaliv Aleksandrbay",
+     "Aleksandrbay"
+    ],
+    "ru": [
+     "Александра Бековича-Черкасского залив",
+     "Александр-бай",
+     "Александр Бай",
+     "Александровский залив",
+     "Александробайский залив"
+    ]
+   },
+   "descriptions": {
+    "en": "bay in Caspian Sea",
+    "ru": "залив в Каспийском море"
+   },
+   "p625": [
+    51.58333,
+    43.16667
+   ]
+  },
+  "Q28231667": {
+   "labels": {
+    "en": "Lake Koshkar-Ata"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "lake in Mangystau Region, southwest Kazakhstan"
+   },
+   "p625": [
+    51.2333333,
+    43.7833333
+   ]
+  },
+  "Q30887703": {
+   "labels": {
+    "en": "Monument to Taras Shevchenko",
+    "ru": "Памятник Тарасу Шевченко"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "monument in Aktau, Kazakhstan"
+   },
+   "p625": [
+    51.15828,
+    43.6358
+   ]
+  },
+  "Q48816047": {
+   "labels": {
+    "en": "Torysh",
+    "ru": "Торыш"
+   },
+   "aliases": {
+    "en": [
+     "Valley of Balls"
+    ],
+    "ru": [
+     "Долина шаров"
+    ]
+   },
+   "descriptions": {
+    "en": "valley near Shetpe, Kazakhstan with ball-shaped rocks"
+   },
+   "p625": [
+    51.5611,
+    44.3614
+   ]
+  },
+  "Q55655344": {
+   "labels": {
+    "ru": "Памятник Тарасу Шевченко (Форт-Шевченко)"
+   },
+   "aliases": {},
+   "descriptions": {
+    "ru": "монумент"
+   },
+   "p625": [
+    50.264572,
+    44.502668
+   ]
+  },
+  "Q108783664": {
+   "labels": {
+    "en": "Kenderly-Kayasan State Reserved Zone",
+    "kk": "Кендірлі-Қаясан мемлекеттік қорық аймағы",
+    "ru": "Кендерли-Каясанская государственная заповедная зона"
+   },
+   "aliases": {},
+   "descriptions": {},
+   "p625": [
+    53.55,
+    42.86
+   ]
+  },
+  "Q111987761": {
+   "labels": {
+    "kk": "Кендірлі (ауыл)",
+    "ru": "Кендерли"
+   },
+   "aliases": {},
+   "descriptions": {
+    "en": "settlement in Kazakhstan",
+    "ru": "село в Мангистауской области Казахстана"
+   },
+   "p625": [
+    52.925,
+    43.3233333
+   ]
+  },
+  "Q124221981": {
+   "labels": {
+    "kk": "Бозжыра шатқалы"
+   },
+   "aliases": {},
+   "descriptions": {
+    "kk": "Ақтау қаласынан 300 км жерде орналасқан табиғи нысан"
+   },
+   "p625": [
+    54.1038889,
+    43.4083333
+   ]
+  },
+  "Q130519895": {
+   "labels": {
+    "kk": "Сарытас шығанағы",
+    "ru": "Сарыташ"
+   },
+   "aliases": {
+    "ru": [
+     "Сарытас"
+    ]
+   },
+   "descriptions": {
+    "ru": "залив в северо-восточной части Каспийского моря"
+   },
+   "p625": [
+    51.1454,
+    44.482
+   ]
+  }
+ }
+}

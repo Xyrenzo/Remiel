@@ -1,0 +1,73 @@
+{
+ "name": "kb",
+ "output": {
+  "path": "data/kb/places.jsonl",
+  "sha256": "8b0307c4848267389cfbb6deeecebda17e6dc6882d899ad44b44197825ed139e",
+  "records": 349,
+  "by_type": {
+   "accommodation": 77,
+   "attraction": 2,
+   "emergency_service": 3,
+   "fuel_station": 89,
+   "heritage_site": 1,
+   "medical_facility": 25,
+   "museum": 2,
+   "natural_landmark": 18,
+   "organization": 3,
+   "police": 10,
+   "protected_area": 4,
+   "sacred_site": 10,
+   "settlement": 66,
+   "viewpoint": 3,
+   "water_source": 35,
+   "zone": 1
+  }
+ },
+ "inputs": {
+  "osm_pbf": {
+   "file": "kazakhstan-261127.osm.pbf",
+   "url": "https://download.geofabrik.de/asia/kazakhstan/kazakhstan-261127.osm.pbf",
+   "sha256": "c44d962812f684e0d23af6fe64ce9e7b448741aa42bb9f91e12b68c57eb50d2f",
+   "osm_data_through": "2026-11-27T21:21:21Z",
+   "downloaded_at": "2026-11-28",
+   "license": "ODbL 1.0, (c) OpenStreetMap contributors",
+   "region": "relation/215686"
+  },
+  "osm_extract_sha256": "dc0ac5162af3f772be773733056ef25f8ef7d12f53e82fc841576e5e9f955c04",
+  "wikidata_sha256": "efcaae14f9ba52e0775f004f78bf078065ab17e42c4dbcab0d71dc7c578845e0",
+  "roads_graph_sha256": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509"
+ },
+ "build": "python -X utf8 tools/data/kb/build_kb.py --roads <geo/roads.geojson>",
+ "license": "ODbL 1.0 (OSM-derived database); per-source licences in each record",
+ "unesco_evidence": {
+  "note": "Pages/documents saved from whc.unesco.org on 2026-11-29 (UTC+5) into .cache/build/S5b-DATA-KB/web/ (not committed). whc.unesco.org returned HTTP 403 to automated fetches later on 2026-11-29 and on 2026-11-30.",
+  "files": [
+   {
+    "url": "https://whc.unesco.org/en/decisions/9174/",
+    "file": "decisions_9174_.html",
+    "sha256": "190a44f68f7fdc550cef45daec8c8311b39275a9efb7a960e2be067c70b29e11"
+   },
+   {
+    "url": "https://whc.unesco.org/en/list/1760/",
+    "file": "list_1760_.html",
+    "sha256": "014b36c98148140f95b6439eead8c6b69915fc04746bb68f505aeadd1fd687ce"
+   },
+   {
+    "url": "https://whc.unesco.org/en/tentativelists/6571/",
+    "file": "tl6571.html",
+    "sha256": "43cd113c873cba19703776bb186a1968991e922b588a853f4298f400b0063a47"
+   },
+   {
+    "url": "https://whc.unesco.org/en/statesparties/kz/",
+    "file": "en_statesparties_kz_.html",
+    "sha256": "df9c9c7957f2f42237e0dfc1f99b5ae6e24db95c775988ed6a777ec7103ebbeb"
+   },
+   {
+    "url": "https://whc.unesco.org/document/227358",
+    "file": "doc227358.bin",
+    "sha256": "5f56e022cd3a3f2c16d867b016d38fc65452211444b70801b2dffdec2ffba15f",
+    "what": "ICOMOS advisory evaluation (not the decision)"
+   }
+  ]
+ }
+}

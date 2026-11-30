@@ -1,0 +1,476 @@
+{
+ "source": "https://copernicus-dem-30m.s3.amazonaws.com",
+ "dataset": "Copernicus DEM GLO-30",
+ "radius_m": 500,
+ "tiles": {
+  "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif": "8ab4bfd35141ba453693419a0f846915e428875cbf959062693a8947a23b9689",
+  "Copernicus_DSM_COG_10_N43_00_E052_00_DEM.tif": "403dec5a7767fc2791dd64d7d2c6f694a74d1ebdb43809f9897ce8cc1eb8e74a",
+  "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif": "8beba5ff66c9493ae843ece7a1a38093ffce0b0f33591a5e84f54fbe24c8e778",
+  "Copernicus_DSM_COG_10_N43_00_E054_00_DEM.tif": "898c01140814903d5d350e534403fe8f6d0e63c54418d21ec390c310acb03153",
+  "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif": "811c04b3337888bba7ad5e7f34a36f6815feae89a8a48482d3bf00e4fd933996",
+  "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif": "762c7c9d2f0e6757dacea5f09d5ddf54955a73e884c891a7bb32efb40825d2c5",
+  "Copernicus_DSM_COG_10_N44_00_E052_00_DEM.tif": "134767dcf2c4f9f2c5fabcf0611981006f2d0fdde678a6d1acc4d1f3c37e5226",
+  "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif": "a1655b93690f4f95174d86f8eb2f888b13f002575fef48a5fe46775fadc95e55",
+  "Copernicus_DSM_COG_10_N45_00_E055_00_DEM.tif": "38809bb92f99d730990d2d3798f2de738aabb2dd842dbc19ac1fdc80c0d9ec5f"
+ },
+ "places": {
+  "adai-ata": {
+   "coordinates": [
+    51.8879453,
+    44.191161
+   ],
+   "point_m": 528,
+   "min_m": 400,
+   "max_m": 532,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "airakty": {
+   "coordinates": [
+    52.0880667,
+    44.2355556
+   ],
+   "point_m": 295,
+   "min_m": 186,
+   "max_m": 314,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E052_00_DEM.tif"
+   ]
+  },
+  "akpan-salt-flat": {
+   "coordinates": [
+    53.8201462,
+    43.626198
+   ],
+   "point_m": -12,
+   "min_m": -12,
+   "max_m": -12,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif"
+   ]
+  },
+  "aktau-history-museum": {
+   "coordinates": [
+    51.1543071,
+    43.6492895
+   ],
+   "point_m": 9,
+   "min_m": -9,
+   "max_m": 29,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif"
+   ]
+  },
+  "beket-ata": {
+   "coordinates": [
+    54.0701597,
+    43.5971341
+   ],
+   "point_m": 130,
+   "min_m": 60,
+   "max_m": 206,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E054_00_DEM.tif"
+   ]
+  },
+  "blue-bay": {
+   "coordinates": [
+    50.851872,
+    44.171277
+   ],
+   "point_m": -28,
+   "min_m": -28,
+   "max_m": 11,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "bokty-mountain": {
+   "coordinates": [
+    53.7990908,
+    43.422832
+   ],
+   "point_m": 157,
+   "min_m": 20,
+   "max_m": 160,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif"
+   ]
+  },
+  "bozzhyra": {
+   "coordinates": [
+    54.1425867,
+    43.4173442
+   ],
+   "point_m": 288,
+   "min_m": 274,
+   "max_m": 289,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E054_00_DEM.tif"
+   ]
+  },
+  "bozzhyra-viewpoint": {
+   "coordinates": [
+    54.0875737,
+    43.4520305
+   ],
+   "point_m": 268,
+   "min_m": 119,
+   "max_m": 285,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E054_00_DEM.tif"
+   ]
+  },
+  "kapamsay-viewpoint": {
+   "coordinates": [
+    51.0814534,
+    44.4002968
+   ],
+   "point_m": 167,
+   "min_m": 79,
+   "max_m": 170,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "karaman-ata": {
+   "coordinates": [
+    51.8727165,
+    43.8998324
+   ],
+   "point_m": 220,
+   "min_m": 217,
+   "max_m": 224,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif"
+   ]
+  },
+  "kenty-baba": {
+   "coordinates": [
+    50.9950052,
+    44.4632132
+   ],
+   "point_m": 176,
+   "min_m": 167,
+   "max_m": 177,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "kokala": {
+   "coordinates": [
+    51.8866611,
+    44.2457074
+   ],
+   "point_m": 151,
+   "min_m": 124,
+   "max_m": 214,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "kyzylkup": {
+   "coordinates": [
+    53.8025974,
+    43.4766429
+   ],
+   "point_m": 65,
+   "min_m": 40,
+   "max_m": 80,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif"
+   ]
+  },
+  "makhtum-baba": {
+   "coordinates": [
+    50.5923023,
+    44.4568373
+   ],
+   "point_m": 86,
+   "min_m": 77,
+   "max_m": 141,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "manata-holy-place": {
+   "coordinates": [
+    53.179506,
+    44.0983098
+   ],
+   "point_m": 81,
+   "min_m": 71,
+   "max_m": 190,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif"
+   ]
+  },
+  "masat-ata": {
+   "coordinates": [
+    52.8822491,
+    43.6933891
+   ],
+   "point_m": 243,
+   "min_m": 217,
+   "max_m": 244,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E052_00_DEM.tif"
+   ]
+  },
+  "novoaleksandrovsky-fort": {
+   "coordinates": [
+    53.8098953,
+    44.9055255
+   ],
+   "point_m": 162,
+   "min_m": 47,
+   "max_m": 166,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif"
+   ]
+  },
+  "np-aktau": {
+   "coordinates": [
+    51.168222,
+    43.6353364
+   ],
+   "point_m": -9,
+   "min_m": -24,
+   "max_m": 4,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif"
+   ]
+  },
+  "np-beyneu": {
+   "coordinates": [
+    55.186226,
+    45.321377
+   ],
+   "point_m": 5,
+   "min_m": 3,
+   "max_m": 13,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N45_00_E055_00_DEM.tif"
+   ]
+  },
+  "np-fort-shevchenko": {
+   "coordinates": [
+    50.261929,
+    44.508556
+   ],
+   "point_m": -21,
+   "min_m": -25,
+   "max_m": 21,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "np-kuryk": {
+   "coordinates": [
+    51.6796799,
+    43.176664
+   ],
+   "point_m": -11,
+   "min_m": -21,
+   "max_m": -3,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif"
+   ]
+  },
+  "np-shetpe": {
+   "coordinates": [
+    52.1556413,
+    44.1413139
+   ],
+   "point_m": 188,
+   "min_m": 183,
+   "max_m": 194,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E052_00_DEM.tif"
+   ]
+  },
+  "np-zhanaozen": {
+   "coordinates": [
+    52.8556219,
+    43.3381034
+   ],
+   "point_m": 201,
+   "min_m": 197,
+   "max_m": 211,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E052_00_DEM.tif"
+   ]
+  },
+  "otpan-tau": {
+   "coordinates": [
+    51.8883547,
+    44.1916006
+   ],
+   "point_m": 531,
+   "min_m": 403,
+   "max_m": 532,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "saura-canyon": {
+   "coordinates": [
+    50.8070118,
+    44.230104
+   ],
+   "point_m": -14,
+   "min_m": -23,
+   "max_m": 33,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "shakpak-ata": {
+   "coordinates": [
+    51.1389113,
+    44.4334126
+   ],
+   "point_m": 20,
+   "min_m": -1,
+   "max_m": 57,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "sherkala": {
+   "coordinates": [
+    52.0062548,
+    44.2548095
+   ],
+   "point_m": 248,
+   "min_m": 124,
+   "max_m": 266,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E052_00_DEM.tif"
+   ]
+  },
+  "shevchenko-museum-fort-shevchenko": {
+   "coordinates": [
+    50.2645357,
+    44.5023642
+   ],
+   "point_m": -15,
+   "min_m": -23,
+   "max_m": -13,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "shopan-ata": {
+   "coordinates": [
+    53.3878591,
+    43.548204
+   ],
+   "point_m": 137,
+   "min_m": 119,
+   "max_m": 199,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif"
+   ]
+  },
+  "sultan-epe": {
+   "coordinates": [
+    51.0122503,
+    44.471376
+   ],
+   "point_m": 157,
+   "min_m": 64,
+   "max_m": 168,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "tamshaly-gorge": {
+   "coordinates": [
+    50.58961,
+    44.5854267
+   ],
+   "point_m": 41,
+   "min_m": 28,
+   "max_m": 95,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "torysh": {
+   "coordinates": [
+    51.570814,
+    44.3674916
+   ],
+   "point_m": 153,
+   "min_m": 118,
+   "max_m": 220,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif"
+   ]
+  },
+  "tuzbair": {
+   "coordinates": [
+    53.2833108,
+    44.0011422
+   ],
+   "point_m": 9,
+   "min_m": 8,
+   "max_m": 10,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif"
+   ]
+  },
+  "tuzbair-viewpoint": {
+   "coordinates": [
+    53.1585929,
+    44.0389112
+   ],
+   "point_m": 120,
+   "min_m": 8,
+   "max_m": 163,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif"
+   ]
+  },
+  "tyub-karagan-cape": {
+   "coordinates": [
+    50.2294761,
+    44.596734
+   ],
+   "point_m": -26,
+   "min_m": -28,
+   "max_m": -25,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  },
+  "ybykty-say": {
+   "coordinates": [
+    51.7257586,
+    43.9335818
+   ],
+   "point_m": 58,
+   "min_m": 26,
+   "max_m": 80,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif"
+   ]
+  },
+  "zhygylgan": {
+   "coordinates": [
+    50.818604,
+    44.6132754
+   ],
+   "point_m": 41,
+   "min_m": 27,
+   "max_m": 74,
+   "tiles": [
+    "Copernicus_DSM_COG_10_N44_00_E050_00_DEM.tif"
+   ]
+  }
+ }
+}

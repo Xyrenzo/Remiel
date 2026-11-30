@@ -1,0 +1,258 @@
+{
+ "ru-beket": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BA%D0%B5%D1%82-%D0%B0%D1%82%D0%B0",
+  "title": "Бекет-ата",
+  "revision": 154922838,
+  "revision_at": "2026-09-09T13:33:35Z",
+  "sha256": "58193e06dc90063caca4ff4ac5e70d34d0a1e5205fcceeeb917c449a32cf1281",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-beket-mosque": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%91%D0%B5%D0%BA%D0%B5%D1%82-%D0%B0%D1%82%D0%B0_(%D0%9E%D0%B3%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B)",
+  "title": "Мечеть Бекет-ата (Огланды)",
+  "revision": 155466068,
+  "revision_at": "2026-10-06T17:12:23Z",
+  "sha256": "b1dbb6dee1d6d4aa773b46837382583a88a94bb4f1dea12a927c7027f17fd0cb",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-beket-mosque": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%91%D0%B5%D0%BA%D0%B5%D1%82_%D0%B0%D1%82%D0%B0_%D0%BC%D0%B5%D1%88%D1%96%D1%82%D1%82%D0%B5%D1%80%D1%96",
+  "title": "Бекет ата мешіттері",
+  "revision": 3425389,
+  "revision_at": "2025-01-24T12:13:27Z",
+  "sha256": "87e440887793a0c9f18754e90e49fc9317e7dcd074f47884afb885aecffb55f8",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-shopan": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BF%D0%B0%D0%BD-%D0%B0%D1%82%D0%B0",
+  "title": "Шопан-ата",
+  "revision": 155466077,
+  "revision_at": "2026-10-06T17:12:52Z",
+  "sha256": "bc5d87cc2d2a7b5745a85472cf889a187ddcf3d6dd1dac877e7e3b09a3b3baa3",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-shopan": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BF%D0%B0%D0%BD_%D0%B0%D1%82%D0%B0_%D0%BC%D0%B5%D1%88%D1%96%D1%82%D1%96",
+  "title": "Шопан ата мешіті",
+  "revision": 3523760,
+  "revision_at": "2025-12-04T09:39:04Z",
+  "sha256": "85a9f1309d9cac8bb600e8e22200cddbc1bf2f34f603db5d71fd18f7c37b68d7",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-sherkala": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%B0",
+  "title": "Шеркала",
+  "revision": 152496419,
+  "revision_at": "2026-03-30T14:15:37Z",
+  "sha256": "eae51382e280c257448055ffe2c81d198d1cf5a8424be7ef975d8eef252cc4a6",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-torysh": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D1%8B%D1%88",
+  "title": "Торыш",
+  "revision": 152496525,
+  "revision_at": "2026-03-30T14:22:39Z",
+  "sha256": "6047565dc3e56f52947d0d73934521fd823e27315a061325b144973b869ed40d",
+  "retrieved_at": "2026-11-30"
+ },
+ "en-torysh": {
+  "url": "https://en.wikipedia.org/wiki/Torysh",
+  "title": "Torysh",
+  "revision": 1359011488,
+  "revision_at": "2026-06-12T13:32:22Z",
+  "sha256": "d9236ab0ccf5c4e759fca923009a96424063fd1d0928acc34fb6419de6523e04",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-karaman": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D0%BC%D0%B0%D0%BD-%D0%90%D1%82%D0%B0",
+  "title": "Караман-Ата",
+  "revision": 155974540,
+  "revision_at": "2026-11-02T12:39:33Z",
+  "sha256": "c2bf52b2038b2a0f4e3e6dbddefaee532911c1b1552615ac12c327ad4b3f5335",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-sultan": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD-%D1%8D%D0%BF%D0%B5",
+  "title": "Султан-эпе",
+  "revision": 156165145,
+  "revision_at": "2026-11-12T16:11:17Z",
+  "sha256": "77372151954b78a67a9bfad5f18446b8fc91035044cb7953432cd92073e7c33f",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-masat": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%B0%D1%82-%D0%B0%D1%82%D0%B0",
+  "title": "Масат-ата",
+  "revision": 151267036,
+  "revision_at": "2026-01-20T13:44:48Z",
+  "sha256": "5207c07dd253089015c9bbe69b900364d530e4c86f5875b689ccbd2f593b87ab",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-masat": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%B0%D1%82_%D0%B0%D1%82%D0%B0_%D0%B6%D0%B5%D1%80%D0%B0%D1%81%D1%82%D1%8B_%D0%BC%D0%B5%D1%88%D1%96%D1%82%D1%96",
+  "title": "Масат ата жерасты мешіті",
+  "revision": 3423103,
+  "revision_at": "2025-01-17T08:55:00Z",
+  "sha256": "2da936a5aee34e7b9e23c3cdd4eabfea714dcfe54999fb4b8612c67b30df11dd",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-shakpak": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%A8%D0%B0%D2%9B%D0%BF%D0%B0%D2%9B_%D0%B0%D1%82%D0%B0_%D0%BC%D0%B5%D1%88%D1%96%D1%82%D1%96",
+  "title": "Шақпақ ата мешіті",
+  "revision": 3423106,
+  "revision_at": "2025-01-17T09:00:24Z",
+  "sha256": "4634733c58c041bee9e060216a57bfe0dd050f07063b8702afc96d41ffe047df",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-bozzhyra": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B7%D0%B6%D1%8B%D1%80%D0%B0_%D1%88%D0%B0%D1%82%D2%9B%D0%B0%D0%BB%D1%8B",
+  "title": "Бозжыра шатқалы",
+  "revision": 3503047,
+  "revision_at": "2025-09-10T17:28:41Z",
+  "sha256": "48c7f7939387ef112cc4d8226ea1819c6d58311e49b6dcd9c8f2da01fd6e9100",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-tuzbair": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%A2%D2%B1%D0%B7%D0%B1%D0%B0%D0%B9%D1%8B%D1%80",
+  "title": "Тұзбайыр",
+  "revision": 3092768,
+  "revision_at": "2022-11-02T14:41:00Z",
+  "sha256": "49c5e670ff827db32f81738b734c9a1cde2aadb2ce9282343ea8ddaa108bd54f",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-karagiye": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B8%D0%B5",
+  "title": "Карагие",
+  "revision": 152494998,
+  "revision_at": "2026-03-30T13:53:22Z",
+  "sha256": "059f44aa02fb3a277dee3244774370da4aaa128a8b769629399317254e32a9f9",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-ustyurt-reserve": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%8E%D1%80%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA",
+  "title": "Устюртский заповедник",
+  "revision": 152362395,
+  "revision_at": "2026-03-23T10:33:43Z",
+  "sha256": "18d970f85fa17a9de96671d25fc4689f899052c7bd0697a8e278cef0a5d1f40e",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-ustyurt": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%8E%D1%80%D1%82",
+  "title": "Устюрт",
+  "revision": 149266962,
+  "revision_at": "2025-10-20T03:18:10Z",
+  "sha256": "9eccb874d3f6b9f8c5f9b0ad8fa9e245c1627b3ae93ec6a2902c6427e31293d2",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-region": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D1%83%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C",
+  "title": "Мангистауская область",
+  "revision": 155786941,
+  "revision_at": "2026-10-24T14:52:42Z",
+  "sha256": "215ce63e09cbb07cf184ddbfee5447d942d05d0df6506183fb360fe1176b9b32",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-aktau": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D1%82%D0%B0%D1%83",
+  "title": "Актау",
+  "revision": 156195938,
+  "revision_at": "2026-11-14T11:15:53Z",
+  "sha256": "e323016348bdd132491376538c0c2fcc4d7d6ccacab21f5eb83e926c1c3e53c9",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-aktau-voyage": {
+  "url": "https://ru.wikivoyage.org/wiki/%D0%90%D0%BA%D1%82%D0%B0%D1%83",
+  "title": "Актау",
+  "revision": 713997,
+  "revision_at": "2025-05-15T05:14:38Z",
+  "sha256": "ca3999f76df13c666a8d771ff7610ab00089a890928bfac7656531cee7d7a7d2",
+  "retrieved_at": "2026-11-30"
+ },
+ "en-aktau-voyage": {
+  "url": "https://en.wikivoyage.org/wiki/Aktau",
+  "title": "Aktau",
+  "revision": 5423789,
+  "revision_at": "2026-11-07T16:26:06Z",
+  "sha256": "2063d4da06c8d7bfb7b1b3acfbfc4f0349bc3c9e284beccdff4a19bb594cf609",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-zhanaozen": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B0%D0%BD%D0%B0%D0%BE%D0%B7%D0%B5%D0%BD",
+  "title": "Жанаозен",
+  "revision": 156190282,
+  "revision_at": "2026-11-13T22:54:41Z",
+  "sha256": "e22ee7e25b06d030523d6316a65f7365a2d008847c34cc0d29355d8d745a396c",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-zhanaozen": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%96%D0%B0%D2%A3%D0%B0%D3%A9%D0%B7%D0%B5%D0%BD",
+  "title": "Жаңаөзен",
+  "revision": 3661359,
+  "revision_at": "2026-09-26T07:53:13Z",
+  "sha256": "47559397314f7aa1ac84821eeda1ad36729bfda8599370d51abe294967e2123d",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-shetpe": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%82%D0%BF%D0%B5",
+  "title": "Шетпе",
+  "revision": 151285148,
+  "revision_at": "2026-01-21T13:51:35Z",
+  "sha256": "afd47da19f3f4ffb65a2091182ff82aafa7b0700d4508187a9c3082873e31b3d",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-shetpe": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%A8%D0%B5%D1%82%D0%BF%D0%B5",
+  "title": "Шетпе",
+  "revision": 3546182,
+  "revision_at": "2026-01-31T13:40:54Z",
+  "sha256": "d7e9455dca956c5774babb2bfabccca770098be8a487c78aed8356c51997d7d2",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-beyneu": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D0%BD%D0%B5%D1%83",
+  "title": "Бейнеу",
+  "revision": 154440352,
+  "revision_at": "2026-08-14T20:34:24Z",
+  "sha256": "6405d883abf10d9af5937f39b87151911326f5d521f9cb56bcdbe4534093da5e",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-fort-shevchenko": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82-%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE",
+  "title": "Форт-Шевченко",
+  "revision": 156225054,
+  "revision_at": "2026-11-16T09:46:48Z",
+  "sha256": "63bf4e118fa55104d5781cfe6d341cde9cff4a42c06530b36394b7f33445f3bb",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-museum-shevchenko": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_(%D0%A4%D0%BE%D1%80%D1%82-%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE)",
+  "title": "Музей Шевченко (Форт-Шевченко)",
+  "revision": 156225027,
+  "revision_at": "2026-11-16T09:44:20Z",
+  "sha256": "5ff7d4edb42da9b82c9eabcccd6dd04930cf8769a0c59c408a3b51e9e6dc4ac2",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-tyub-karagan": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%8E%D0%B1-%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD",
+  "title": "Тюб-Караган",
+  "revision": 152495077,
+  "revision_at": "2026-03-30T13:57:37Z",
+  "sha256": "68bc538faa7020bf2086d1ef6cd72a55c8d4735e2177e01ce68591bf50c73129",
+  "retrieved_at": "2026-11-30"
+ },
+ "ru-karynzharyk": {
+  "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%8B%D0%BD%D0%B6%D0%B0%D1%80%D1%8B%D0%BA",
+  "title": "Карынжарык",
+  "revision": 152495047,
+  "revision_at": "2026-03-30T13:56:15Z",
+  "sha256": "d545e02e87cca09f2ec2ff6c34a90a9f8fb82700fd7590f8dc134b9ed1274b8d",
+  "retrieved_at": "2026-11-30"
+ },
+ "kk-otpan": {
+  "url": "https://kk.wikipedia.org/wiki/%D0%9E%D1%82%D0%BF%D0%B0%D0%BD%D1%82%D0%B0%D1%83",
+  "title": "Отпантау",
+  "revision": 3561431,
+  "revision_at": "2026-03-08T17:34:26Z",
+  "sha256": "00c029c35d72afc71459ac555929fa83947b6f777e67af2e6fd3c6a89dd79d00",
+  "retrieved_at": "2026-11-30"
+ }
+}
