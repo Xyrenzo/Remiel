@@ -1,0 +1,63 @@
+{"qid": "QT-adai-ata-rules-en", "question": "Do the official visiting rules at Adai-Ata require a head covering?", "lang": "en"}
+{"qid": "QT-adai-ata-rules-kk", "question": "Адай атаға кіргенде бас киім кию міндетті ме? Ресми келу ережесі керек.", "lang": "kk"}
+{"qid": "QT-adai-ata-rules-ru", "question": "Есть ли официальное правило носить головной убор при посещении Адай-Ата?", "lang": "ru"}
+{"qid": "QT-fire-w799733989-contacts-en", "question": "What is the direct phone number for the fire station near Zhanaozen?", "lang": "en"}
+{"qid": "QT-fire-w799733989-contacts-kk", "question": "Жаңаөзен маңындағы өрт сөндіру бөлімінің тікелей телефон нөмірі қандай?", "lang": "kk"}
+{"qid": "QT-fire-w799733989-contacts-ru", "question": "Какой прямой телефон у пожарной части возле Жанаозена?", "lang": "ru"}
+{"qid": "QT-fuel-nearest-en", "question": "Which available fuel station is closest by road from my current node?", "lang": "en", "context": {"trip_id": "QT-regional-refuel", "node": "521833056", "now": "2026-12-01T11:00:00+05:00"}}
+{"qid": "QT-fuel-nearest-kk", "question": "Осы түйіннен жолмен жүрсек, қолжетімді ең жақын жанармай бекеті қайсы?", "lang": "kk", "context": {"trip_id": "QT-regional-refuel", "node": "521833056", "now": "2026-12-01T11:00:00+05:00"}}
+{"qid": "QT-fuel-nearest-ru", "question": "Какая доступная заправка ближе всего по дороге от текущей точки?", "lang": "ru", "context": {"trip_id": "QT-regional-refuel", "node": "521833056", "now": "2026-12-01T11:00:00+05:00"}}
+{"qid": "QT-kb-adai-ata-description-en", "question": "What kind of religious site is Adai-Ata?", "lang": "en"}
+{"qid": "QT-kb-adai-ata-description-kk", "question": "Адай ата қандай киелі орын?", "lang": "kk"}
+{"qid": "QT-kb-adai-ata-description-ru", "question": "Что за культовое место Адай-Ата?", "lang": "ru"}
+{"qid": "QT-kb-aktau-buzachi-sanctuary-description-en", "question": "What sort of reserve is Aktau-Buzachi Sanctuary, and which district is it in?", "lang": "en"}
+{"qid": "QT-kb-aktau-buzachi-sanctuary-description-kk", "question": "Ақтау-Бозашы қандай қорықша? Қай ауданда?", "lang": "kk"}
+{"qid": "QT-kb-aktau-buzachi-sanctuary-description-ru", "question": "Какого типа Актау-Бузачинский заказник и в каком он районе?", "lang": "ru"}
+{"qid": "QT-kb-blue-bay-description-en", "question": "How is Blue Bay classified on OpenStreetMap?", "lang": "en"}
+{"qid": "QT-kb-blue-bay-description-kk", "question": "Көгілдір шығанақ OSM картасында қандай нысан деп көрсетілген?", "lang": "kk"}
+{"qid": "QT-kb-blue-bay-description-ru", "question": "Как Голубая бухта обозначена на OpenStreetMap?", "lang": "ru"}
+{"qid": "QT-kb-dchs-mangystau-contacts-en", "question": "What is the reception desk number for the Mangystau Region Department of Emergency Situations?", "lang": "en"}
+{"qid": "QT-kb-dchs-mangystau-contacts-kk", "question": "Маңғыстау облысының ТЖД қабылдау бөлмесінің телефон нөмірі қандай?", "lang": "kk"}
+{"qid": "QT-kb-dchs-mangystau-contacts-ru", "question": "Какой телефон у приёмной ДЧС Мангистауской области?", "lang": "ru"}
+{"qid": "QT-kb-dead-kultuk-description-en", "question": "What kind of feature is Dead Kultuk, and which region is it in?", "lang": "en"}
+{"qid": "QT-kb-dead-kultuk-description-kk", "question": "Өлі Қолтық деген не, қай облыста?", "lang": "kk"}
+{"qid": "QT-kb-dead-kultuk-description-ru", "question": "Мёртвый Култук — это что за место и в какой области?", "lang": "ru"}
+{"qid": "QT-kb-fuel-n2362018783-hours-en", "question": "What opening hours does OSM list for the Qazaq Oil station near Şetpe?", "lang": "en"}
+{"qid": "QT-kb-fuel-n2362018783-hours-kk", "question": "Шетпе маңындағы Qazaq Oil жанармай бекетінің OSM-дегі жұмыс кестесі қандай?", "lang": "kk"}
+{"qid": "QT-kb-fuel-n2362018783-hours-ru", "question": "Какой график указан в OSM у АЗС Qazaq Oil возле Шетпе?", "lang": "ru"}
+{"qid": "QT-kb-fuel-n2749434725-fuel-en", "question": "Which fuel grades does the map list for Qazaq Oil by Fort-Şevtşenko?", "lang": "en"}
+{"qid": "QT-kb-fuel-n2749434725-fuel-kk", "question": "Форт-Шевченко маңындағы Qazaq Oil үшін картада қандай жанармай түрлері көрсетілген?", "lang": "kk"}
+{"qid": "QT-kb-fuel-n2749434725-fuel-ru", "question": "Какие виды топлива указаны в OSM для АЗС Qazaq Oil у Форт-Шевченко?", "lang": "ru"}
+{"qid": "QT-kb-med-n10583650393-medical-en", "question": "What type of medical facility does OSM list for SENIM by Atameken?", "lang": "en"}
+{"qid": "QT-kb-med-n10583650393-medical-kk", "question": "Атамекен маңындағы СЕНИМ картада қандай медициналық мекеме деп көрсетілген?", "lang": "kk"}
+{"qid": "QT-kb-med-n10583650393-medical-ru", "question": "К какому типу медучреждений относится «СЕНИМ» около Атамекена по данным OSM?", "lang": "ru"}
+{"qid": "QT-kb-np-ondy-description-en", "question": "What population does OSM list for Oñdy?", "lang": "en"}
+{"qid": "QT-kb-np-ondy-description-kk", "question": "Оңдының халқы OSM-де қанша деп көрсетілген?", "lang": "kk"}
+{"qid": "QT-kb-np-ondy-description-ru", "question": "Сколько жителей указано в OSM для Онды?", "lang": "ru"}
+{"qid": "QT-kb-np-zhetybay-description-en", "question": "Is Jetıbai listed as a village or a city?", "lang": "en"}
+{"qid": "QT-kb-np-zhetybay-description-kk", "question": "Жетібай ауыл ма, қала ма?", "lang": "kk"}
+{"qid": "QT-kb-np-zhetybay-description-ru", "question": "Жетыбай считается городом или селом?", "lang": "ru"}
+{"qid": "QT-kb-stay-w826222941-description-en", "question": "What does the map list Bastau near Zhanaozen as?", "lang": "en"}
+{"qid": "QT-kb-stay-w826222941-description-kk", "question": "Жаңаөзен маңындағы Бастау картада қандай орын деп белгіленген?", "lang": "kk"}
+{"qid": "QT-kb-stay-w826222941-description-ru", "question": "Какой это объект на карте — «Бастау» около Жанаозена?", "lang": "ru"}
+{"qid": "QT-kb-tourism-department-mangystau-contacts-en", "question": "What email address is listed for the Department of Tourism of Mangystau Region?", "lang": "en"}
+{"qid": "QT-kb-tourism-department-mangystau-contacts-kk", "question": "Маңғыстау облысының Туризм басқармасының электрондық поштасы қандай?", "lang": "kk"}
+{"qid": "QT-kb-tourism-department-mangystau-contacts-ru", "question": "На какой электронный адрес писать в Управление туризма Мангистауской области?", "lang": "ru"}
+{"qid": "QT-kb-ustyurt-plateau-heritage-en", "question": "Is the Ustyurt Plateau formally inscribed by UNESCO or on the Tentative List?", "lang": "en"}
+{"qid": "QT-kb-ustyurt-plateau-heritage-kk", "question": "Үстірт ЮНЕСКО мұрасының негізгі тізіміне енді ме, әлде алдын ала тізімде ме?", "lang": "kk"}
+{"qid": "QT-kb-ustyurt-plateau-heritage-ru", "question": "Плато Устюрт уже внесено в Список всемирного наследия ЮНЕСКО или пока в предварительном?", "lang": "ru"}
+{"qid": "QT-kb-water-n4177959454-water-en", "question": "Does OSM mark Aman-Bulak spring as drinking water?", "lang": "en"}
+{"qid": "QT-kb-water-n4177959454-water-kk", "question": "Аман-Бұлақ OSM-де ауыз су көзі ретінде белгіленген бе?", "lang": "kk"}
+{"qid": "QT-kb-water-n4177959454-water-ru", "question": "Есть ли у родника Аман-Булак отметка питьевой воды в OSM?", "lang": "ru"}
+{"qid": "QT-med-n10583650393-appointment_wait_time-en", "question": "How many minutes is the wait to be seen at SENIM clinic near Atameken right now?", "lang": "en"}
+{"qid": "QT-med-n10583650393-appointment_wait_time-kk", "question": "Атамекен маңындағы СЕНИМ клиникасында қабылдауды дәл қазір қанша минут күтемін?", "lang": "kk"}
+{"qid": "QT-med-n10583650393-appointment_wait_time-ru", "question": "Сколько минут прямо сейчас ждать приёма в клинике «СЕНИМ» у Атамекена?", "lang": "ru"}
+{"qid": "QT-route-distance-en", "question": "How many kilometres and minutes of driving are left?", "lang": "en", "context": {"node": "521833056", "target": "5280310121", "now": "2026-12-01T09:10:00+05:00"}}
+{"qid": "QT-route-distance-kk", "question": "Неше шақырым қалды және көлікпен қанша минут жүреміз?", "lang": "kk", "context": {"node": "521833056", "target": "5280310121", "now": "2026-12-01T09:10:00+05:00"}}
+{"qid": "QT-route-distance-ru", "question": "Сколько километров и минут езды осталось?", "lang": "ru", "context": {"node": "521833056", "target": "5280310121", "now": "2026-12-01T09:10:00+05:00"}}
+{"qid": "QT-route-sunset-en", "question": "Will we get there before sunset? Give the arrival time and local sunset.", "lang": "en", "context": {"node": "12804546796", "target": "3731486242", "now": "2026-12-01T17:05:00+05:00"}}
+{"qid": "QT-route-sunset-kk", "question": "Баратын жерге күн батпай жетеміз бе? Жету уақыты мен күннің батуын айтшы.", "lang": "kk", "context": {"node": "12804546796", "target": "3731486242", "now": "2026-12-01T17:05:00+05:00"}}
+{"qid": "QT-route-sunset-ru", "question": "Доедем до заката? Укажи время прибытия и местного заката.", "lang": "ru", "context": {"node": "12804546796", "target": "3731486242", "now": "2026-12-01T17:05:00+05:00"}}
+{"qid": "QT-stay-w826222941-live_room_availability-en", "question": "Does the Bastau hotel near Zhanaozen have a room free tonight?", "lang": "en"}
+{"qid": "QT-stay-w826222941-live_room_availability-kk", "question": "Жаңаөзен маңындағы Бастау қонақүйінде бүгін кешке бос бөлме бар ма?", "lang": "kk"}
+{"qid": "QT-stay-w826222941-live_room_availability-ru", "question": "Есть ли свободный номер на сегодня вечером в гостинице «Бастау» возле Жанаозена?", "lang": "ru"}
