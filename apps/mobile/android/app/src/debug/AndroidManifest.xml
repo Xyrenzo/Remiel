@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The debug HTTP sender separately restricts targets to local simulator addresses. -->
+    <application android:usesCleartextTraffic="true">
+        <!-- Second launcher icon for device checks; not part of release builds. -->
+        <activity android:name=".DiagnosticsActivity"
+            android:label="Remiel тест"
+            android:taskAffinity="kz.remiel.diagnostics"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

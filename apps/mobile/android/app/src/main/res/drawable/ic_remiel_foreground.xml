@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Remiel mark for the adaptive launcher icon. The 160-unit artwork is scaled by 0.42 and centred in the
+     108 dp layer, so every point stays inside the 66 dp safe circle of round masks. Also used as the
+     monochrome (themed) layer on Android 13 and later. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.42"
+        android:scaleY="0.42"
+        android:translateX="20.4"
+        android:translateY="20.4">
+        <path android:fillColor="#E7E4DB" android:pathData="M24,35 L72,58 L72,83 L36,64 Z" />
+        <path android:fillColor="#E7E4DB" android:pathData="M136,35 L88,58 L88,83 L124,64 Z" />
+        <path android:fillColor="#E7E4DB" android:pathData="M39,77 L72,94 L72,115 L50,100 Z" />
+        <path android:fillColor="#E7E4DB" android:pathData="M121,77 L88,94 L88,115 L110,100 Z" />
+        <path android:fillColor="#E7E4DB" android:pathData="M80,36 L90,51 L80,66 L70,51 Z" />
+        <path android:fillColor="#E7E4DB" android:pathData="M80,84 L87,121 L80,133 L73,121 Z" />
+    </group>
+</vector>

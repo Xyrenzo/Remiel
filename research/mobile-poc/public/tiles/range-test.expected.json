@@ -1,0 +1,46 @@
+{
+  "total_bytes": 87685,
+  "data_offset": 645,
+  "probe": [
+    {
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "tile_id": 0,
+      "byte_offset": 645,
+      "length": 1024,
+      "sum": 130871,
+      "prefix": "TILE 0/0/0|"
+    },
+    {
+      "z": 2,
+      "x": 1,
+      "y": 2,
+      "tile_id": 12,
+      "byte_offset": 12933,
+      "length": 1024,
+      "sum": 129600,
+      "prefix": "TILE 2/1/2|"
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 7,
+      "tile_id": 63,
+      "byte_offset": 65157,
+      "length": 1024,
+      "sum": 129117,
+      "prefix": "TILE 3/7/7|"
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 2,
+      "tile_id": 76,
+      "byte_offset": 78469,
+      "length": 1024,
+      "sum": 130309,
+      "prefix": "TILE 3/5/2|"
+    }
+  ]
+}

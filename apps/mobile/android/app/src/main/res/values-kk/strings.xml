@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- machine_translated: no human review yet. The default values/ strings are Russian. -->
+<resources>
+    <string name="trip_channel">Сапарды бақылау</string>
+    <string name="trip_active">Remiel · сапарды бақылау</string>
+    <string name="trip_alert_channel">Сапар туралы еске салулар</string>
+    <string name="trip_checkin">Remiel қолданбасын ашып, сапар күйін тексеріңіз</string>
+    <string name="trip_interrupted">Телефон қайта қосылғандықтан сапарды бақылау үзілді</string>
+    <string name="trip_webview">Бақылау қолданбаның ашық тұруына тәуелді</string>
+    <string name="trip_quickjs">Бақылау фондық қызметте орындалып жатыр</string>
+    <string name="trip_registration_pending">Сапар бақылау симуляторында тіркелуді күтіп тұр. Серверлік бақылау әлі белсенді емес.</string>
+    <string name="trip_registration_failed">Симуляторда тіркеу орындалмады. Серверлік бақылау белсенді емес.</string>
+    <string name="trip_control_failed">Симулятор пәрменді растамады.</string>
+    <string name="trip_recovery_pending">Remiel қолданбасын ашып, қауіпсіз екеніңізді растаңыз.</string>
+    <string name="trip_sync_failed">Симулятормен синхрондау тоқтады. Remiel қолданбасын ашыңыз.</string>
+    <string name="trip_sos_offline">Қолданбада SOS SMS дайындаңыз. Оны тек өзіңіз жібересіз.</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "appId": "kz.remiel",
+  "appName": "Remiel",
+  "webDir": "dist",
+  "android": {
+    "useLegacyBridge": true
+  }
+}

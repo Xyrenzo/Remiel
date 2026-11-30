@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Remiel PoC</string>
+    <string name="title_activity_main">Remiel PoC</string>
+    <string name="package_name">kz.remiel.mobilepoc</string>
+    <string name="custom_url_scheme">kz.remiel.mobilepoc</string>
+</resources>

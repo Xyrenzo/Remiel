@@ -1,0 +1,14 @@
+{
+  "appId": "kz.remiel.mobilepoc",
+  "appName": "Remiel PoC",
+  "webDir": "dist",
+  "android": {
+    "useLegacyBridge": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#d9480f"
+    }
+  }
+}

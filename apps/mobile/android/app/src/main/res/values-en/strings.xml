@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- machine_translated: no human review yet. The default values/ strings are Russian. -->
+<resources>
+    <string name="trip_channel">Trip monitoring</string>
+    <string name="trip_active">Remiel · trip monitoring</string>
+    <string name="trip_alert_channel">Trip reminders</string>
+    <string name="trip_checkin">Open Remiel and check the trip status</string>
+    <string name="trip_interrupted">Trip monitoring was interrupted by a phone restart</string>
+    <string name="trip_webview">Monitoring depends on the app staying open</string>
+    <string name="trip_quickjs">Monitoring runs in a background service</string>
+    <string name="trip_registration_pending">The trip is waiting for registration on the trip monitoring simulator. Server monitoring is not active yet.</string>
+    <string name="trip_registration_failed">Registration on the simulator failed. Server monitoring is not active.</string>
+    <string name="trip_control_failed">The simulator did not confirm the command.</string>
+    <string name="trip_recovery_pending">Open Remiel and confirm that you are safe.</string>
+    <string name="trip_sync_failed">Synchronisation with the simulator has stopped. Open Remiel.</string>
+    <string name="trip_sos_offline">Prepare an SOS SMS in the app. Only you send it.</string>
+</resources>

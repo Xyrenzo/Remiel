@@ -1,0 +1,94 @@
+/* Offline AI chat, scoped to .llm. Every value comes from the app's tokens in styles.css.
+   Same rule as the rest of the app: a solid card is sourced (knowledge base), a dashed card is unverified (model text). */
+.llm { display: grid; gap: var(--s4); }
+.llm h1, .llm h2, .llm p, .llm ul, .llm ol, .llm dl { margin: 0; }
+.llm h1 { font-size: var(--text-lg); }
+.llm h2 { font-size: var(--text-md); }
+.llm ul, .llm-messages { list-style: none; padding: 0; }
+.llm header { display: grid; gap: var(--s2); }
+.llm header > p:not([class]) { color: var(--ink-2); font-size: var(--text-sm); }
+
+/* Notes: tinted surfaces, no side stripes. */
+.llm-emergency, .llm-unverified { border-radius: var(--r-md); font-size: var(--text-sm); }
+.llm-emergency { background: var(--danger-soft); color: var(--ink); padding: var(--s3); }
+.llm-unverified { justify-self: start; color: var(--warn); border: 1px dashed currentColor; border-radius: var(--r-sm); padding: 1px 6px; font-size: var(--text-xs); font-weight: 500; }
+.llm-note { color: var(--ink-2); font-size: var(--text-sm); }
+.llm-error { color: var(--danger); font-size: var(--text-sm); }
+.llm [role="alert"].llm-error:not(p) { background: var(--danger-soft); color: var(--ink); border-radius: var(--r-md); padding: var(--s3); display: grid; gap: var(--s2); }
+
+/* Models */
+.llm-models { background: var(--surface); border-radius: var(--r-lg); padding: 0 var(--s5); box-shadow: var(--shadow-card); }
+.llm-models[open] { padding-bottom: var(--s4); }
+.llm-models > summary { cursor: pointer; min-height: var(--touch); display: flex; align-items: center; font-weight: 600; }
+.llm-models > .llm-note { margin-bottom: var(--s3); font-variant-numeric: tabular-nums; }
+.llm-models ul { display: grid; gap: var(--s2); margin-bottom: var(--s3); }
+.llm-model-card, .llm-message article {
+  background: var(--surface); border: 1.5px solid transparent; border-radius: var(--r-md);
+  padding: var(--s3) var(--s4); display: grid; gap: var(--s2); min-width: 0; box-shadow: var(--shadow-card);
+}
+.llm-models .llm-model-card { background: var(--surface-2); box-shadow: none; }
+.llm-model-card h2 small { font-weight: 400; font-size: var(--text-sm); color: var(--ink-3); margin-left: var(--s1); }
+.llm-model-card dl { display: grid; }
+.llm-model-card dl div { display: flex; justify-content: space-between; gap: var(--s3); padding: var(--s1) 0; font-size: var(--text-sm); border-bottom: 1px solid var(--line); }
+.llm-model-card dl div:last-child { border-bottom: 0; }
+.llm-model-card dt { color: var(--ink-2); }
+.llm-model-card dd { margin: 0; text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+.llm-model-card small, .llm-message small { color: var(--ink-3); font-size: var(--text-xs); }
+.llm progress { width: 100%; height: 4px; appearance: none; border: 0; border-radius: 4px; background: var(--surface-2); overflow: hidden; accent-color: var(--primary); }
+.llm progress::-webkit-progress-bar { background: var(--surface-2); }
+.llm progress::-webkit-progress-value { background: var(--primary); border-radius: 4px; }
+.llm progress::-moz-progress-bar { background: var(--primary); }
+.llm [role="status"] p { font-variant-numeric: tabular-nums; }
+
+.llm-recommended { justify-self: start; color: var(--ok); background: var(--ok-soft); border-radius: var(--r-sm); padding: 1px 6px; font-size: var(--text-xs); font-weight: 600; }
+
+/* Messages */
+.llm-messages { display: grid; gap: var(--s3); margin: 0; }
+.llm-messages p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.llm-messages code { overflow-wrap: anywhere; font-family: var(--font-mono); font-size: var(--text-xs); color: var(--ink-2); }
+.llm-message h2 { font-size: var(--text-xs); font-weight: 500; color: var(--ink-3); }
+.llm-user { justify-self: end; max-width: 88%; }
+.llm-user article { background: var(--primary-soft); box-shadow: none; border-radius: var(--r-lg) var(--r-lg) 4px var(--r-lg); padding: var(--s2) var(--s3); gap: 2px; }
+.llm-knowledge article { border-radius: var(--r-lg) var(--r-lg) var(--r-lg) 4px; }
+.llm-knowledge ul { display: grid; gap: var(--s1); }
+.llm-model article { border-style: dashed; border-color: var(--line-strong); background: transparent; box-shadow: none; border-radius: var(--r-lg) var(--r-lg) var(--r-lg) 4px; }
+.llm-model details summary { cursor: pointer; color: var(--ink-2); font-size: var(--text-sm); min-height: 40px; display: flex; align-items: center; }
+.llm-model ol { padding-left: 20px; display: grid; gap: var(--s2); font-size: var(--text-sm); }
+.llm-model a { color: var(--primary); }
+.llm-empty { color: var(--ink-2); font-size: var(--text-sm); text-align: center; padding: var(--s6) var(--s5); border: 1.5px dashed var(--line-strong); border-radius: var(--r-lg); }
+
+/* Composer */
+.llm-composer { display: grid; gap: var(--s4); background: var(--surface); border-radius: var(--r-lg); padding: var(--s5); box-shadow: var(--shadow-card); }
+.llm-composer label:not(.llm-check), .llm-model-card label:not(.llm-check) { display: grid; gap: var(--s1); }
+.llm-composer label:not(.llm-check) > span, .llm-model-card label:not(.llm-check) > span { font-size: var(--text-sm); font-weight: 500; color: var(--ink-2); }
+.llm-check { display: flex; gap: var(--s3); align-items: flex-start; font-size: var(--text-sm); }
+.llm-check input { width: 24px; height: 24px; flex: none; margin: 0; accent-color: var(--primary); }
+.llm-check small { display: block; color: var(--ink-3); font-size: var(--text-xs); margin-top: 2px; }
+.llm textarea, .llm select {
+  width: 100%; min-height: var(--touch); font: inherit; color: var(--ink); background: var(--surface-2);
+  border: 1.5px solid transparent; border-radius: var(--r-md); padding: var(--s3) 14px;
+  transition: border-color var(--fast) var(--ease), box-shadow var(--fast) var(--ease);
+}
+.llm textarea { resize: vertical; line-height: 1.45; }
+.llm select { appearance: none; padding-right: 40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%237a8480' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+.llm textarea:focus, .llm select:focus { border-color: var(--primary); background-color: var(--surface); outline: none; box-shadow: 0 0 0 4px var(--primary-soft); }
+
+/* Buttons follow the app: tonal teal by default, sand only for Send / Stop. */
+.llm button {
+  min-height: var(--touch); padding: 0 var(--s5); font: inherit; font-weight: 600; cursor: pointer;
+  color: var(--primary); background: var(--primary-soft); border: 0; border-radius: var(--r-md);
+  transition: background-color var(--fast) var(--ease), transform var(--fast) var(--ease);
+}
+.llm button:active:not(:disabled) { transform: scale(0.98); background: var(--primary-soft-hover); }
+.llm button:disabled { cursor: default; opacity: 0.5; }
+.llm-model-card > button, .llm-model-card [role="status"] > button { justify-self: start; }
+.llm [role="status"] > button { margin-left: var(--s2); }
+.llm-actions { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.llm-actions button:first-child { flex: 1; background: var(--accent); color: var(--accent-ink); }
+.llm-actions button:first-child:active:not(:disabled) { background: var(--accent-hover); }
+.llm button.llm-quiet { background: transparent; border-color: transparent; color: var(--ink-2); }
+@media (hover: hover) {
+  .llm button:hover:not(:disabled) { background: var(--primary-soft-hover); }
+  .llm-actions button:first-child:hover:not(:disabled) { background: var(--accent-hover); }
+  .llm button.llm-quiet:hover:not(:disabled) { background: transparent; color: var(--ink); }
+}

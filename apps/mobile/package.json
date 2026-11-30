@@ -1,0 +1,45 @@
+{
+  "name": "@remiel/mobile",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p src/tsconfig.json",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "test:e2e": "npm run build && node --test src/tests/offline.e2e.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@fontsource-variable/golos-text": "^5.3.0",
+    "@mapbox/maki": "8.2.0",
+    "@protomaps/basemaps": "^5.7.2",
+    "@rapideditor/temaki": "5.13.0",
+    "@remiel/ai": "0.1.0",
+    "@remiel/ai-runtime": "0.1.0",
+    "@remiel/cli": "0.1.0",
+    "@remiel/contracts": "0.1.0",
+    "@remiel/core": "0.1.0",
+    "@remiel/coverage": "0.1.0",
+    "@remiel/predict": "0.1.0",
+    "@remiel/vehicle": "0.1.0",
+    "@remiel/weather": "0.1.0",
+    "lucide-react": "1.70.0",
+    "maplibre-gl": "^6.20.0",
+    "pmtiles": "^4.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "0.28.2",
+    "playwright-core": "^1.65.1",
+    "quickjs-emscripten": "0.32.0",
+    "vite": "^8.4.0"
+  }
+}

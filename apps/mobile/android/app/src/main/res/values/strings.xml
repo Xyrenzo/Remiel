@@ -1,0 +1,17 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name" translatable="false">Remiel</string>
+    <string name="trip_channel">Контроль поездки</string>
+    <string name="trip_active">Remiel · контроль поездки</string>
+    <string name="trip_alert_channel">Напоминания о поездке</string>
+    <string name="trip_checkin">Откройте Remiel и проверьте статус поездки</string>
+    <string name="trip_interrupted">Контроль поездки прерван после перезагрузки</string>
+    <string name="trip_webview">Контроль зависит от открытого приложения</string>
+    <string name="trip_quickjs">Контроль выполняется в фоновом сервисе</string>
+    <string name="trip_registration_pending">Поездка ждёт регистрации на симуляторе контроля поездки. Серверный контроль ещё не активен.</string>
+    <string name="trip_registration_failed">Регистрация на симуляторе не удалась. Серверный контроль не активен.</string>
+    <string name="trip_control_failed">Симулятор не подтвердил команду.</string>
+    <string name="trip_recovery_pending">Откройте Remiel и подтвердите, что вы в безопасности.</string>
+    <string name="trip_sync_failed">Синхронизация с симулятором остановлена. Откройте Remiel.</string>
+    <string name="trip_sos_offline">Подготовьте SOS-SMS в приложении. Отправляете только вы.</string>
+</resources>

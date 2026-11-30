@@ -1,0 +1,417 @@
+{
+  "version": 8,
+  "name": "Mangystau topographic",
+  "center": [53.2762, 43.8833],
+  "zoom": 7,
+  "metadata": {
+    "remiel:copernicus-distribution-notice": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30"
+  },
+  "sources": {
+    "base": {
+      "type": "vector",
+      "url": "pmtiles://mangystau.pmtiles",
+      "attribution": "<a href=\"https://www.openstreetmap.org/copyright\">© OpenStreetMap contributors</a> · Protomaps basemap"
+    },
+    "hillshade": {
+      "type": "raster",
+      "url": "pmtiles://mangystau-hillshade.pmtiles",
+      "tileSize": 256,
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    },
+    "contours": {
+      "type": "vector",
+      "url": "pmtiles://mangystau-contours.pmtiles",
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"
+    },
+    "satellite": {
+      "type": "raster",
+      "url": "pmtiles://mangystau-satellite-2016.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://cloudless.eox.at\">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 &amp; 2017). Clipped and encoded by Remiel · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
+    },
+    "orientation": {
+      "type": "geojson",
+      "attribution": "<a href=\"https://www.openstreetmap.org/copyright\">© OpenStreetMap contributors</a>",
+      "data": {"type": "FeatureCollection", "features": [
+        {"type":"Feature","id":"node/10021644517","geometry":{"type":"Point","coordinates":[52.82448,44.1661293]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/10792604478","geometry":{"type":"Point","coordinates":[55.1735117,45.3471649]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/10867506111","geometry":{"type":"Point","coordinates":[53.9927501,43.4677572]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/10942494905","geometry":{"type":"Point","coordinates":[53.1968184,44.0396218]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/11259474201","geometry":{"type":"Point","coordinates":[51.2476909,43.6983946]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"node/11259474211","geometry":{"type":"Point","coordinates":[55.1787685,45.3424937]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"node/11259474233","geometry":{"type":"Point","coordinates":[51.2477606,43.6985032]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"node/11292691631","geometry":{"type":"Point","coordinates":[53.3790625,43.3720292]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/11546067555","geometry":{"type":"Point","coordinates":[55.1881349,45.3239524]},"properties":{"name":"Water Automat","kind":"drinking_water"}},
+        {"type":"Feature","id":"node/11546068218","geometry":{"type":"Point","coordinates":[52.1688032,44.1388667]},"properties":{"name":"Water Automat","kind":"drinking_water"}},
+        {"type":"Feature","id":"node/11546092228","geometry":{"type":"Point","coordinates":[55.1903516,45.3222589]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/11764007969","geometry":{"type":"Point","coordinates":[53.3351727,44.1530931]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/11772083289","geometry":{"type":"Point","coordinates":[51.0122503,44.471376]},"properties":{"name":"Сұлтан епе мешіті","kind":"sacred"}},
+        {"type":"Feature","id":"node/11775373969","geometry":{"type":"Point","coordinates":[53.3907662,43.5491574]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/11775514169","geometry":{"type":"Point","coordinates":[54.0728612,43.5970815]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/11775547571","geometry":{"type":"Point","coordinates":[53.3878591,43.548204]},"properties":{"name":"Шопан ата мешіті","kind":"sacred"}},
+        {"type":"Feature","id":"node/11779998569","geometry":{"type":"Point","coordinates":[51.8884271,43.5137788]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/11782156869","geometry":{"type":"Point","coordinates":[51.4301851,43.6644555]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/11782631569","geometry":{"type":"Point","coordinates":[51.8727165,43.8998324]},"properties":{"name":"Қараман ата мешіті","kind":"sacred"}},
+        {"type":"Feature","id":"node/11787099369","geometry":{"type":"Point","coordinates":[53.1575737,44.0377379]},"properties":{"name":"Вид на Тузбаир","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/11890689571","geometry":{"type":"Point","coordinates":[51.7973496,43.5692177]},"properties":{"name":"Қарақия","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/11909608088","geometry":{"type":"Point","coordinates":[55.1827079,45.2791178]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/11968501769","geometry":{"type":"Point","coordinates":[51.3129335,44.3407786]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/11968507369","geometry":{"type":"Point","coordinates":[50.5923023,44.4568373]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/11968509469","geometry":{"type":"Point","coordinates":[52.8822491,43.6933891]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/12201173701","geometry":{"type":"Point","coordinates":[54.1509923,42.6050069]},"properties":{"name":"Солёный родник Онере","kind":"spring"}},
+        {"type":"Feature","id":"node/12688098002","geometry":{"type":"Point","coordinates":[54.8101317,45.7574495]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/12730311451","geometry":{"type":"Point","coordinates":[53.0159931,43.435011]},"properties":{"name":"Кызыл-Сай","kind":"fuel"}},
+        {"type":"Feature","id":"node/1285712731","geometry":{"type":"Point","coordinates":[55.1800694,45.3401752]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/1285712804","geometry":{"type":"Point","coordinates":[55.1857665,45.3338567]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/1285712813","geometry":{"type":"Point","coordinates":[55.1809917,45.3390947]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/12964362472","geometry":{"type":"Point","coordinates":[51.2517276,43.6693636]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/13710602662","geometry":{"type":"Point","coordinates":[52.0253678,44.254738]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/13710674161","geometry":{"type":"Point","coordinates":[52.5915375,44.1199631]},"properties":{"name":"миниатюрная мечеть в скале","kind":"sacred"}},
+        {"type":"Feature","id":"node/13713068972","geometry":{"type":"Point","coordinates":[53.3947252,43.5472436]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/13713108759","geometry":{"type":"Point","coordinates":[54.130715,43.8090759]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/13810411066","geometry":{"type":"Point","coordinates":[52.0484197,43.8403721]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/14209826669","geometry":{"type":"Point","coordinates":[53.5597953,43.4937012]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/14349882158","geometry":{"type":"Point","coordinates":[55.1576149,45.362414]},"properties":{"name":"PromGaz","kind":"fuel"}},
+        {"type":"Feature","id":"node/1480778270","geometry":{"type":"Point","coordinates":[53.179506,44.0983098]},"properties":{"name":"Святое место Манаты-ата","kind":"sacred"}},
+        {"type":"Feature","id":"node/2331983780","geometry":{"type":"Point","coordinates":[51.6762244,43.1858542]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/2362018783","geometry":{"type":"Point","coordinates":[52.167228,44.1237246]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/2596264100","geometry":{"type":"Point","coordinates":[55.8279541,43.0408083]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/2678737450","geometry":{"type":"Point","coordinates":[55.1558574,45.3064965]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/2697894181","geometry":{"type":"Point","coordinates":[51.8879453,44.191161]},"properties":{"name":"Адай ата","kind":"sacred"}},
+        {"type":"Feature","id":"node/2697894472","geometry":{"type":"Point","coordinates":[51.8889655,44.1883774]},"properties":{"name":"Адай Ата","kind":"sacred"}},
+        {"type":"Feature","id":"node/2698040947","geometry":{"type":"Point","coordinates":[51.4192952,44.2982586]},"properties":{"name":"КазМунайГаз АГЗС Таучик","kind":"fuel"}},
+        {"type":"Feature","id":"node/2698219705","geometry":{"type":"Point","coordinates":[50.2731614,44.5091099]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/2749434725","geometry":{"type":"Point","coordinates":[50.2629213,44.5244469]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/2749443505","geometry":{"type":"Point","coordinates":[50.2637163,44.519936]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/2929076347","geometry":{"type":"Point","coordinates":[51.1680508,43.6470482]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/3357267976","geometry":{"type":"Point","coordinates":[52.8435432,43.3422423]},"properties":{"name":"КазМунайГаз АГЗС Оркен","kind":"fuel"}},
+        {"type":"Feature","id":"node/3357271883","geometry":{"type":"Point","coordinates":[52.8431144,43.3426995]},"properties":{"name":"АГЗС","kind":"fuel"}},
+        {"type":"Feature","id":"node/3725708860","geometry":{"type":"Point","coordinates":[52.1628395,44.1263501]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/3725708864","geometry":{"type":"Point","coordinates":[52.1618467,44.1271449]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/3730534893","geometry":{"type":"Point","coordinates":[55.1087926,45.1845535]},"properties":{"name":"Старый Бейнеу","kind":"sacred"}},
+        {"type":"Feature","id":"node/3814838091","geometry":{"type":"Point","coordinates":[55.7374937,45.0361062]},"properties":{"name":"Bek Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/3814838092","geometry":{"type":"Point","coordinates":[55.0584334,45.4676669]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/3814838093","geometry":{"type":"Point","coordinates":[55.1779311,45.3400906]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052423761","geometry":{"type":"Point","coordinates":[52.1858847,44.1426265]},"properties":{"name":"СУВГ газовая заправка","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052432422","geometry":{"type":"Point","coordinates":[52.0808628,43.5184507]},"properties":{"name":"КазМунайГаз АГЗС Жетыбай","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052441668","geometry":{"type":"Point","coordinates":[52.8119566,43.3517535]},"properties":{"name":"КазМунайГаз АГЗС Западная","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052441669","geometry":{"type":"Point","coordinates":[52.8731947,43.3576764]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052497290","geometry":{"type":"Point","coordinates":[51.2190677,43.6379678]},"properties":{"name":"КазМунайГаз АГЗС","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052497291","geometry":{"type":"Point","coordinates":[51.2631978,43.6388212]},"properties":{"name":"КазМунайГаз АГЗС промзона","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052497292","geometry":{"type":"Point","coordinates":[51.1635111,43.652905]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052497293","geometry":{"type":"Point","coordinates":[51.1822611,43.6605101]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"node/4052497296","geometry":{"type":"Point","coordinates":[51.2457249,43.6699059]},"properties":{"name":"КазМунайГаз АГЗС","kind":"fuel"}},
+        {"type":"Feature","id":"node/4065798218","geometry":{"type":"Point","coordinates":[51.2291139,43.6341572]},"properties":{"name":"LPG Trade","kind":"fuel"}},
+        {"type":"Feature","id":"node/4065798230","geometry":{"type":"Point","coordinates":[51.2383246,43.6885699]},"properties":{"name":"Нурас","kind":"fuel"}},
+        {"type":"Feature","id":"node/4177959454","geometry":{"type":"Point","coordinates":[51.9146404,44.1618234]},"properties":{"name":"Аман-Булак","kind":"spring"}},
+        {"type":"Feature","id":"node/4264551255","geometry":{"type":"Point","coordinates":[56.2754817,45.482792]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/4264573205","geometry":{"type":"Point","coordinates":[56.1823583,45.6032264]},"properties":{"name":"Сай қудуқ","kind":"water_well"}},
+        {"type":"Feature","id":"node/4282130413","geometry":{"type":"Point","coordinates":[54.1085459,43.4333915]},"properties":{"name":"Босжира","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/4282341131","geometry":{"type":"Point","coordinates":[53.4418667,43.3590694]},"properties":{"name":"артезианская скважина","kind":"water_well"}},
+        {"type":"Feature","id":"node/4350620092","geometry":{"type":"Point","coordinates":[51.3136903,43.6833981]},"properties":{"name":"Ат Булак","kind":"fuel"}},
+        {"type":"Feature","id":"node/4502967191","geometry":{"type":"Point","coordinates":[51.1569201,43.6707391]},"properties":{"name":"Агзс","kind":"fuel"}},
+        {"type":"Feature","id":"node/4503037989","geometry":{"type":"Point","coordinates":[51.1737419,43.6650454]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/4513310489","geometry":{"type":"Point","coordinates":[51.185425,43.6621895]},"properties":{"name":"АГЗС Аргынбай","kind":"fuel"}},
+        {"type":"Feature","id":"node/4533461774","geometry":{"type":"Point","coordinates":[51.1711678,43.6555537]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"node/4547917589","geometry":{"type":"Point","coordinates":[51.1547115,43.6666089]},"properties":{"name":"БарсОйл","kind":"fuel"}},
+        {"type":"Feature","id":"node/4565172097","geometry":{"type":"Point","coordinates":[51.420812,44.2984049]},"properties":{"name":"Қазмұнайгаз","kind":"fuel"}},
+        {"type":"Feature","id":"node/4693827695","geometry":{"type":"Point","coordinates":[51.1389113,44.4334126]},"properties":{"name":"Шақпақ ата мешіті","kind":"sacred"}},
+        {"type":"Feature","id":"node/4756092127","geometry":{"type":"Point","coordinates":[51.2376915,43.6888742]},"properties":{"name":"АГЗС КазМунайГаз","kind":"fuel"}},
+        {"type":"Feature","id":"node/4844071323","geometry":{"type":"Point","coordinates":[53.2172333,44.0503353]},"properties":{"name":"Глиняные холмы с кристаллами гипса","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/4844071623","geometry":{"type":"Point","coordinates":[53.1679864,44.0480839]},"properties":{"name":"Меловые горы, вид на озеро","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/4844071624","geometry":{"type":"Point","coordinates":[53.1797638,44.0980593]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/4844071625","geometry":{"type":"Point","coordinates":[53.1797522,44.0980733]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/5003241323","geometry":{"type":"Point","coordinates":[52.8362058,43.3466319]},"properties":{"name":"мечеть Абиш Кожа","kind":"sacred"}},
+        {"type":"Feature","id":"node/5139284527","geometry":{"type":"Point","coordinates":[51.9878786,44.247841]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/5590277323","geometry":{"type":"Point","coordinates":[54.0785456,43.4568267]},"properties":{"name":"Босжира","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/5592826763","geometry":{"type":"Point","coordinates":[54.0875737,43.4520305]},"properties":{"name":"Босжира","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/5592826839","geometry":{"type":"Point","coordinates":[54.1017913,43.4076762]},"properties":{"name":"Вид на Босжиру и Карашек","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/5655593868","geometry":{"type":"Point","coordinates":[55.2675712,44.2512723]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/5722363185","geometry":{"type":"Point","coordinates":[53.8073164,44.4569381]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/5858820985","geometry":{"type":"Point","coordinates":[54.4657582,46.1841244]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/5983762400","geometry":{"type":"Point","coordinates":[51.6747102,43.204231]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/6371839985","geometry":{"type":"Point","coordinates":[55.2671561,44.2512653]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/6445811905","geometry":{"type":"Point","coordinates":[54.1009078,43.4458918]},"properties":{"name":"Босжира","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6458589285","geometry":{"type":"Point","coordinates":[50.8109607,44.6012452]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6458589385","geometry":{"type":"Point","coordinates":[53.1585989,44.0472415]},"properties":{"name":"Вид на Тузбаир","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6472056519","geometry":{"type":"Point","coordinates":[50.5937878,44.5862664]},"properties":{"name":"Тамшалы","kind":"spring"}},
+        {"type":"Feature","id":"node/6533257889","geometry":{"type":"Point","coordinates":[52.8710914,43.3575017]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/6533257890","geometry":{"type":"Point","coordinates":[52.8679711,43.3575331]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/6533257892","geometry":{"type":"Point","coordinates":[52.8542453,43.3574611]},"properties":{"name":"Ер косаи","kind":"fuel"}},
+        {"type":"Feature","id":"node/6533263186","geometry":{"type":"Point","coordinates":[52.8741904,43.3576642]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"node/6560239764","geometry":{"type":"Point","coordinates":[52.8600192,43.3433827]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"node/6702631286","geometry":{"type":"Point","coordinates":[53.9136284,44.8530835]},"properties":{"name":null,"kind":"water_well"}},
+        {"type":"Feature","id":"node/6702672585","geometry":{"type":"Point","coordinates":[53.9425587,44.8164244]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6814935641","geometry":{"type":"Point","coordinates":[51.5732483,44.2775314]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6815045196","geometry":{"type":"Point","coordinates":[51.991159,44.2475861]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6842829798","geometry":{"type":"Point","coordinates":[51.5650287,44.2834058]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6861325086","geometry":{"type":"Point","coordinates":[54.2708437,44.9240118]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861325087","geometry":{"type":"Point","coordinates":[54.2589496,44.9286148]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861325089","geometry":{"type":"Point","coordinates":[53.699934,43.3689049]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861325090","geometry":{"type":"Point","coordinates":[53.9957276,43.4548295]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861326589","geometry":{"type":"Point","coordinates":[51.7986089,44.2448879]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6861326590","geometry":{"type":"Point","coordinates":[51.5960491,44.3237662]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861326591","geometry":{"type":"Point","coordinates":[50.8064019,44.2301622]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329685","geometry":{"type":"Point","coordinates":[54.3097424,44.917132]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329686","geometry":{"type":"Point","coordinates":[54.2562493,44.9210683]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329687","geometry":{"type":"Point","coordinates":[54.0716445,44.9098961]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329689","geometry":{"type":"Point","coordinates":[51.510927,44.4515752]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6861329690","geometry":{"type":"Point","coordinates":[51.4832632,44.4564696]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/6861329691","geometry":{"type":"Point","coordinates":[50.8107133,44.2284157]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329785","geometry":{"type":"Point","coordinates":[54.2473132,44.9163547]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329786","geometry":{"type":"Point","coordinates":[53.8125068,44.9043789]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329787","geometry":{"type":"Point","coordinates":[53.1585929,44.0389112]},"properties":{"name":"Вид на Тузбаир","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329789","geometry":{"type":"Point","coordinates":[51.0814534,44.4002968]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861329791","geometry":{"type":"Point","coordinates":[50.81089,44.6012434]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861330085","geometry":{"type":"Point","coordinates":[51.0749732,44.4077493]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861330086","geometry":{"type":"Point","coordinates":[53.9911446,43.4614764]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/6861330185","geometry":{"type":"Point","coordinates":[50.8086092,44.2250829]},"properties":{"name":null,"kind":"viewpoint"}},
+        {"type":"Feature","id":"node/7333171289","geometry":{"type":"Point","coordinates":[54.0701597,43.5971341]},"properties":{"name":"Бекет-Ата","kind":"sacred"}},
+        {"type":"Feature","id":"node/7721434323","geometry":{"type":"Point","coordinates":[53.4516757,43.5674983]},"properties":{"name":null,"kind":"drinking_water"}},
+        {"type":"Feature","id":"node/7944295885","geometry":{"type":"Point","coordinates":[54.2956521,42.5965093]},"properties":{"name":"Карынжарык","kind":"viewpoint"}},
+        {"type":"Feature","id":"node/8372996274","geometry":{"type":"Point","coordinates":[50.3548946,44.3723185]},"properties":{"name":null,"kind":"spring"}},
+        {"type":"Feature","id":"node/9171823171","geometry":{"type":"Point","coordinates":[51.0146123,44.4743003]},"properties":{"name":"Султан-Эпе","kind":"spring"}},
+        {"type":"Feature","id":"node/9171823173","geometry":{"type":"Point","coordinates":[51.010926,44.4717119]},"properties":{"name":"Султан-Эпе (верхний)","kind":"spring"}},
+        {"type":"Feature","id":"node/9588450617","geometry":{"type":"Point","coordinates":[52.8771038,42.9326018]},"properties":{"name":"Қауынды Қорғанбай","kind":"spring"}},
+        {"type":"Feature","id":"way/1018554005","geometry":{"type":"Point","coordinates":[55.82138878726027,45.0003816]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1018568887","geometry":{"type":"Point","coordinates":[55.15961615452659,45.360063749999995]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1068828447","geometry":{"type":"Point","coordinates":[53.5625474624711,44.31468685]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1118888710","geometry":{"type":"Point","coordinates":[56.10969195,45.4473928]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1118888711","geometry":{"type":"Point","coordinates":[56.109697601341175,45.44738035]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1119299777","geometry":{"type":"Point","coordinates":[55.3976124,45.2063806]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1120570411","geometry":{"type":"Point","coordinates":[55.753707852800325,45.03804015]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1214131628","geometry":{"type":"Point","coordinates":[55.17783910810127,45.3398647]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1218753570","geometry":{"type":"Point","coordinates":[53.37597710697344,43.37291365]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1239568079","geometry":{"type":"Point","coordinates":[51.35877258225922,43.67561055]},"properties":{"name":"Мечеть Мустафа","kind":"sacred"}},
+        {"type":"Feature","id":"way/1240160911","geometry":{"type":"Point","coordinates":[51.679268056602616,43.17243165]},"properties":{"name":"Мечеть села Курык","kind":"sacred"}},
+        {"type":"Feature","id":"way/1245979610","geometry":{"type":"Point","coordinates":[54.453102872799064,46.1949424]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1245980787","geometry":{"type":"Point","coordinates":[54.46808165,46.208467]},"properties":{"name":"Мечеть","kind":"sacred"}},
+        {"type":"Feature","id":"way/1246223798","geometry":{"type":"Point","coordinates":[54.547700500000005,44.8318133]},"properties":{"name":"Мечеть","kind":"sacred"}},
+        {"type":"Feature","id":"way/1246747792","geometry":{"type":"Point","coordinates":[52.45989249747167,44.1483505]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1246758447","geometry":{"type":"Point","coordinates":[52.83928154760473,44.82092265]},"properties":{"name":"Мечеть села Акшымрау","kind":"sacred"}},
+        {"type":"Feature","id":"way/1246763398","geometry":{"type":"Point","coordinates":[51.96217350452646,44.7379373]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1246769461","geometry":{"type":"Point","coordinates":[52.430251710604956,44.0696912]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1246774078","geometry":{"type":"Point","coordinates":[51.821715850000004,44.2443394]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1249809723","geometry":{"type":"Point","coordinates":[51.22681795,43.6817259]},"properties":{"name":"мечеть Толей Ишан","kind":"sacred"}},
+        {"type":"Feature","id":"way/1255170302","geometry":{"type":"Point","coordinates":[51.029571000000004,43.83870095]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1372979785","geometry":{"type":"Point","coordinates":[51.87193704436078,43.90073645]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1372979789","geometry":{"type":"Point","coordinates":[51.872319071305654,43.8999197]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1372979792","geometry":{"type":"Point","coordinates":[51.873290247429,43.89998335]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1448694984","geometry":{"type":"Point","coordinates":[52.90106832936617,43.3589046]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/1448694990","geometry":{"type":"Point","coordinates":[52.91105029806356,43.3233283]},"properties":{"name":"Оразмаганбет ахун Турмаганбетулы","kind":"sacred"}},
+        {"type":"Feature","id":"way/1464203634","geometry":{"type":"Point","coordinates":[51.15482605381614,43.6896791]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/1464245900","geometry":{"type":"Point","coordinates":[51.145418580050496,43.66805775]},"properties":{"name":"Шолпан Ата","kind":"sacred"}},
+        {"type":"Feature","id":"way/1574982775","geometry":{"type":"Point","coordinates":[51.177721484015755,43.702177899999995]},"properties":{"name":"Prins Gaz","kind":"fuel"}},
+        {"type":"Feature","id":"way/1574982776","geometry":{"type":"Point","coordinates":[51.177886437279156,43.702314599999994]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/223083312","geometry":{"type":"Point","coordinates":[51.06463576704081,43.860427]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/295249190","geometry":{"type":"Point","coordinates":[51.183280892911434,43.68721415]},"properties":{"name":"KICOM","kind":"fuel"}},
+        {"type":"Feature","id":"way/295249191","geometry":{"type":"Point","coordinates":[51.18676951607914,43.69044995]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/327534093","geometry":{"type":"Point","coordinates":[51.15957371608349,43.6601756]},"properties":{"name":"Бекет-Ата Орталық Мешіт","kind":"sacred"}},
+        {"type":"Feature","id":"way/328907045","geometry":{"type":"Point","coordinates":[52.84287072259484,43.34248635]},"properties":{"name":"Газ заправка","kind":"fuel"}},
+        {"type":"Feature","id":"way/328915129","geometry":{"type":"Point","coordinates":[51.15497692526256,43.66347975]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"way/359633158","geometry":{"type":"Point","coordinates":[52.83414080679792,43.35320465]},"properties":{"name":"Заправка в Жаноазене","kind":"fuel"}},
+        {"type":"Feature","id":"way/359633634","geometry":{"type":"Point","coordinates":[52.8152409553318,43.3520831]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"way/359634000","geometry":{"type":"Point","coordinates":[52.10249516156715,43.51290505]},"properties":{"name":"Helios","kind":"fuel"}},
+        {"type":"Feature","id":"way/366291052","geometry":{"type":"Point","coordinates":[55.19328357895034,45.324032849999995]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/366291053","geometry":{"type":"Point","coordinates":[55.200436584354776,45.31535085]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/369337503","geometry":{"type":"Point","coordinates":[51.13592845,44.437746149999995]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/392326311","geometry":{"type":"Point","coordinates":[54.08118035206847,43.5947735]},"properties":{"name":"Бекет-Ата","kind":"sacred"}},
+        {"type":"Feature","id":"way/399616945","geometry":{"type":"Point","coordinates":[51.227348944447314,43.63491815]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"way/399621113","geometry":{"type":"Point","coordinates":[51.24139995,43.6700048]},"properties":{"name":"Gas Station Aktau","kind":"fuel"}},
+        {"type":"Feature","id":"way/400230743","geometry":{"type":"Point","coordinates":[51.17118020393798,43.65557955]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"way/400230747","geometry":{"type":"Point","coordinates":[51.173428458073225,43.6664294]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"way/400230754","geometry":{"type":"Point","coordinates":[51.18729300723892,43.695231449999994]},"properties":{"name":"Синойл","kind":"fuel"}},
+        {"type":"Feature","id":"way/413171068","geometry":{"type":"Point","coordinates":[51.1850759252013,43.69748215]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"way/413171115","geometry":{"type":"Point","coordinates":[51.17297377931796,43.66105385]},"properties":{"name":"Сункар","kind":"fuel"}},
+        {"type":"Feature","id":"way/414848780","geometry":{"type":"Point","coordinates":[51.182266843989225,43.6604928]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"way/415300154","geometry":{"type":"Point","coordinates":[51.31740766278011,43.677786350000005]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/418959242","geometry":{"type":"Point","coordinates":[51.171004082682266,43.66692315]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"way/419217677","geometry":{"type":"Point","coordinates":[51.18840019999999,43.66247315]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"way/419472018","geometry":{"type":"Point","coordinates":[51.218811900000006,43.61805715]},"properties":{"name":"Qazaq Oil","kind":"fuel"}},
+        {"type":"Feature","id":"way/421988161","geometry":{"type":"Point","coordinates":[51.19041535,43.6653175]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/439841842","geometry":{"type":"Point","coordinates":[51.21387192534902,43.65572125]},"properties":{"name":"Мечеть Ар-Рахман","kind":"sacred"}},
+        {"type":"Feature","id":"way/492257789","geometry":{"type":"Point","coordinates":[52.13868600376382,44.1387345]},"properties":{"name":"газ","kind":"fuel"}},
+        {"type":"Feature","id":"way/547209411","geometry":{"type":"Point","coordinates":[51.2439774,43.669916150000006]},"properties":{"name":"Sinooil","kind":"fuel"}},
+        {"type":"Feature","id":"way/592574498","geometry":{"type":"Point","coordinates":[55.25776705,44.25241805]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/738370483","geometry":{"type":"Point","coordinates":[52.833827164036364,43.3492326]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/773682044","geometry":{"type":"Point","coordinates":[51.19690817916168,43.68571785]},"properties":{"name":"Гелиос","kind":"fuel"}},
+        {"type":"Feature","id":"way/775340339","geometry":{"type":"Point","coordinates":[50.26502806595069,44.5071072]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/779358861","geometry":{"type":"Point","coordinates":[55.18173331290373,45.3180706]},"properties":{"name":"Мечеть Ыбырайым Ахуна","kind":"sacred"}},
+        {"type":"Feature","id":"way/782913534","geometry":{"type":"Point","coordinates":[55.1843358,45.31100205]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/782999629","geometry":{"type":"Point","coordinates":[55.1863129512731,45.305562550000005]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/785756842","geometry":{"type":"Point","coordinates":[51.063325250000005,43.789065449999995]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/792003892","geometry":{"type":"Point","coordinates":[52.10491471229024,43.5906049]},"properties":{"name":"Мечеть Сүйінғара","kind":"sacred"}},
+        {"type":"Feature","id":"way/793205400","geometry":{"type":"Point","coordinates":[52.096261734258064,43.490139]},"properties":{"name":"мечеть Ар-Рахим","kind":"sacred"}},
+        {"type":"Feature","id":"way/794242639","geometry":{"type":"Point","coordinates":[52.717707182943215,43.83048875]},"properties":{"name":"Мечеть села Уштаган","kind":"sacred"}},
+        {"type":"Feature","id":"way/795096045","geometry":{"type":"Point","coordinates":[52.15484455133935,44.14221315]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/799730991","geometry":{"type":"Point","coordinates":[52.836242746086036,43.34671865]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/799776516","geometry":{"type":"Point","coordinates":[52.86002822030021,43.3433935]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/808749911","geometry":{"type":"Point","coordinates":[51.31271190947468,43.76267205]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/826244909","geometry":{"type":"Point","coordinates":[52.84351937877793,43.342284500000005]},"properties":{"name":null,"kind":"fuel"}},
+        {"type":"Feature","id":"way/827057183","geometry":{"type":"Point","coordinates":[53.39287529999999,43.54732145]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/827061352","geometry":{"type":"Point","coordinates":[53.39914941146968,43.363327049999995]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/827061384","geometry":{"type":"Point","coordinates":[53.37846587993587,43.3689006]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/827087131","geometry":{"type":"Point","coordinates":[51.145853438439886,43.66784815]},"properties":{"name":"Бекет-Ата","kind":"sacred"}},
+        {"type":"Feature","id":"way/827682340","geometry":{"type":"Point","coordinates":[51.14462550981405,43.6678304]},"properties":{"name":null,"kind":"sacred"}},
+        {"type":"Feature","id":"way/828435582","geometry":{"type":"Point","coordinates":[51.67477984947335,43.197919299999995]},"properties":{"name":null,"kind":"fuel"}}
+      ]}
+    }
+  },
+  "layers": [
+    {
+      "id": "background", "type": "background",
+      "paint": { "background-color": "#f2e8d1" }
+    },
+    {
+      "id": "landcover", "type": "fill", "source": "base", "source-layer": "landcover",
+      "paint": {
+        "fill-color": ["match", ["get", "kind"], ["forest", "wood"], "#bdc6a4", ["grassland", "grass", "scrub"], "#d4d4ac", "sand", "#ead3a3", "#e9ddc4"],
+        "fill-opacity": 0.55
+      }
+    },
+    {
+      "id": "landuse", "type": "fill", "source": "base", "source-layer": "landuse", "minzoom": 10,
+      "filter": ["match", ["get", "kind"], ["residential", "industrial", "farmland", "park"], true, false],
+      "paint": {
+        "fill-color": ["match", ["get", "kind"], "park", "#b9c9a1", "farmland", "#d8d3a7", "#d7c6b1"],
+        "fill-opacity": 0.55
+      }
+    },
+    {
+      "id": "terrain-shade", "type": "raster", "source": "hillshade",
+      "paint": { "raster-opacity": 0.88, "raster-fade-duration": 0 }
+    },
+    {
+      "id": "contour-lines", "type": "line", "source": "contours", "source-layer": "contours",
+      "paint": {
+        "line-color": ["case", ["boolean", ["get", "index"], false], "#835d45", "#a37d5e"],
+        "line-opacity": ["interpolate", ["linear"], ["zoom"], 6, 0.2, 9, 0.48, 13, 0.65],
+        "line-width": ["case", ["boolean", ["get", "index"], false], 1.05, 0.6]
+      }
+    },
+    {
+      "id": "water-fill", "type": "fill", "source": "base", "source-layer": "water",
+      "filter": ["==", ["geometry-type"], "Polygon"],
+      "paint": { "fill-color": "#a8cdd5" }
+    },
+    {
+      "id": "watercourses", "type": "line", "source": "base", "source-layer": "water",
+      "filter": ["==", ["geometry-type"], "LineString"],
+      "paint": { "line-color": "#73a6b3", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.55, 15, 2] }
+    },
+    {
+      "id": "satellite-imagery", "type": "raster", "source": "satellite",
+      "layout": { "visibility": "none" },
+      "paint": { "raster-fade-duration": 0 }
+    },
+    {
+      "id": "region-boundary", "type": "line", "source": "base", "source-layer": "boundaries",
+      "filter": ["match", ["get", "kind"], ["country", "region"], true, false],
+      "paint": { "line-color": "#8d756c", "line-width": 1.25, "line-dasharray": [3, 2], "line-opacity": 0.8 }
+    },
+    {
+      "id": "footpaths-casing", "type": "line", "source": "base", "source-layer": "roads", "minzoom": 11,
+      "filter": ["all", ["==", ["get", "kind"], "path"], ["!=", ["get", "kind_detail"], "track"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": "#fff3da",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 11, 1.8, 14, 3.4, 17, 5.2]
+      }
+    },
+    {
+      "id": "footpaths", "type": "line", "source": "base", "source-layer": "roads", "minzoom": 11,
+      "filter": ["all", ["==", ["get", "kind"], "path"], ["!=", ["get", "kind_detail"], "track"]],
+      "paint": {
+        "line-color": "#5f523d",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 11, 0.95, 14, 1.6, 17, 3.2],
+        "line-dasharray": [1.3, 1.8]
+      }
+    },
+    {
+      "id": "tracks-casing", "type": "line", "source": "base", "source-layer": "roads", "minzoom": 10,
+      "filter": ["==", ["get", "kind_detail"], "track"],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": "#fff4dd",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 10, 2.1, 14, 4.2, 17, 6.4]
+      }
+    },
+    {
+      "id": "tracks", "type": "line", "source": "base", "source-layer": "roads", "minzoom": 10,
+      "filter": ["==", ["get", "kind_detail"], "track"],
+      "paint": {
+        "line-color": "#935125",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 10, 1.1, 14, 2.2, 17, 4.0],
+        "line-dasharray": [3, 1.5]
+      }
+    },
+    {
+      "id": "roads-casing", "type": "line", "source": "base", "source-layer": "roads",
+      "filter": ["all", ["match", ["get", "kind"], ["highway", "major_road", "medium_road", "minor_road", "other"], true, false], ["!=", ["get", "kind_detail"], "track"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": "#74654f",
+        "line-opacity": 0.88,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 6, ["match", ["get", "kind"], ["highway", "major_road"], 1.4, 0.6], 11, ["match", ["get", "kind"], ["highway", "major_road"], 3.8, 2], 16, ["match", ["get", "kind"], ["highway", "major_road"], 9, 5.8]]
+      }
+    },
+    {
+      "id": "roads", "type": "line", "source": "base", "source-layer": "roads",
+      "filter": ["all", ["match", ["get", "kind"], ["highway", "major_road", "medium_road", "minor_road", "other"], true, false], ["!=", ["get", "kind_detail"], "track"]],
+      "layout": { "line-cap": "round", "line-join": "round" },
+      "paint": {
+        "line-color": ["match", ["get", "kind"], ["highway", "major_road"], "#ffd89a", "#fff8e9"],
+        "line-width": ["interpolate", ["linear"], ["zoom"], 6, ["match", ["get", "kind"], ["highway", "major_road"], 0.8, 0.25], 11, ["match", ["get", "kind"], ["highway", "major_road"], 2.6, 1.25], 16, ["match", ["get", "kind"], ["highway", "major_road"], 7.4, 4.3]]
+      }
+    },
+    {
+      "id": "contour-labels", "type": "symbol", "source": "contours", "source-layer": "contours", "minzoom": 9,
+      "filter": ["==", ["get", "index"], true],
+      "layout": {
+        "symbol-placement": "line", "symbol-spacing": 320,
+        "text-field": ["concat", ["to-string", ["get", "ele"]], " m"],
+        "text-font": ["sans-serif"], "text-size": 10, "text-max-angle": 28
+      },
+      "paint": { "text-color": "#664d37", "text-halo-color": "#fcf1da", "text-halo-width": 1.1 }
+    },
+    {
+      "id": "road-labels", "type": "symbol", "source": "base", "source-layer": "roads", "minzoom": 11,
+      "filter": ["all", ["match", ["get", "kind"], ["highway", "major_road", "medium_road", "minor_road"], true, false], ["any", ["has", "name"], ["has", "ref"]]],
+      "layout": {
+        "symbol-placement": "line", "symbol-spacing": 380,
+        "text-field": ["coalesce", ["get", "name"], ["get", "ref"], ""],
+        "text-font": ["sans-serif"], "text-size": 11
+      },
+      "paint": { "text-color": "#4d4233", "text-halo-color": "#fff6e4", "text-halo-width": 1.25 }
+    },
+    {
+      "id": "place-labels", "type": "symbol", "source": "base", "source-layer": "places",
+      "filter": ["all", ["has", "name"], ["match", ["get", "kind"], ["locality", "city", "town", "village", "hamlet", "isolated_dwelling"], true, false]],
+      "layout": {
+        "text-field": ["get", "name"],
+        "text-font": ["sans-serif"],
+        "text-size": ["interpolate", ["linear"], ["zoom"], 6, 11, 12, 14, 16, 17],
+        "text-padding": 4
+      },
+      "paint": { "text-color": "#352e24", "text-halo-color": "#fff5df", "text-halo-width": 1.5 }
+    },
+    {
+      "id": "orientation-pois", "type": "circle", "source": "orientation", "minzoom": 11,
+      "paint": {
+        "circle-radius": 3.8,
+        "circle-color": ["match", ["get", "kind"], "fuel", "#70602c", ["drinking_water", "water_well", "spring"], "#19788a", "viewpoint", "#98492d", "#704c73"],
+        "circle-stroke-color": "#fff7e7", "circle-stroke-width": 1.3
+      }
+    },
+    {
+      "id": "orientation-poi-labels", "type": "symbol", "source": "orientation", "minzoom": 11,
+      "layout": {
+        "text-field": ["coalesce", ["get", "name"], ["match", ["get", "kind"], "fuel", "Fuel", "drinking_water", "Drinking water", "water_well", "Well", "spring", "Spring", "viewpoint", "Viewpoint", "Sacred site"]],
+        "text-font": ["sans-serif"], "text-size": 11.5,
+        "text-variable-anchor": ["top", "bottom", "right", "left"],
+        "text-radial-offset": 0.7, "text-justify": "auto", "text-max-width": 12
+      },
+      "paint": { "text-color": "#3d3529", "text-halo-color": "#fff5df", "text-halo-width": 1.35 }
+    }
+  ]
+}

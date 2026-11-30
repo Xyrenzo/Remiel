@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remiel — превью экранов</title>
+  <style>
+    :root { --bg: #f3f1ec; --panel: #ffffff; --text: #1d2321; --muted: #5d6763; --accent: #1f6f5c; --border: #d9d5cc; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121614; --panel: #1b201e; --text: #e7ece9; --muted: #9aa6a1; --accent: #5ec4ad; --border: #2c3431; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center;
+      padding: 12px 16px; background: var(--panel); border-bottom: 1px solid var(--border); }
+    h1 { font-size: 16px; margin: 0 8px 0 0; }
+    .group { display: flex; gap: 6px; align-items: center; }
+    .group span { color: var(--muted); }
+    button { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); cursor: pointer; }
+    button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    main { display: flex; flex-wrap: wrap; gap: 24px; padding: 20px 16px 40px; }
+    figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+    figcaption { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); }
+    figcaption a { color: var(--accent); }
+    .phone { width: var(--w); height: var(--h); border: 10px solid #0d0f0e; border-radius: 34px; overflow: hidden; background: #000;
+      box-shadow: 0 8px 24px rgb(0 0 0 / .18); }
+    iframe { width: 100%; height: 100%; border: 0; display: block; background: #fff; }
+    .hint { flex-basis: 100%; color: var(--muted); margin: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Remiel · все экраны</h1>
+    <div class="group" id="lang"><span>Язык</span>
+      <button data-v="ru">RU</button><button data-v="kk">KK</button><button data-v="en">EN</button></div>
+    <div class="group" id="theme"><span>Тема</span>
+      <button data-v="system">Система</button><button data-v="light">Светлая</button><button data-v="dark">Тёмная</button><button data-v="sun">Солнце</button></div>
+    <div class="group" id="size"><span>Экран</span>
+      <button data-v="360x780">360×780</button><button data-v="390x844">390×844</button><button data-v="412x915">412×915</button></div>
+    <div class="group"><button id="reload">Обновить все</button></div>
+    <p class="hint">Правки в <code>apps/mobile/src</code> (экраны в <code>src/screens/*.tsx</code>, стили в <code>src/styles.css</code>, тексты в <code>src/i18n/*.json</code>) видны сразу без перезагрузки. Каждый экран — отдельный экземпляр приложения: маршрут, построенный на «Маршруте», в других окнах не появится; нажмите «открыть», чтобы пройти сценарий целиком.</p>
+  </header>
+  <main id="grid"></main>
+  <script>
+    const screens = [
+      ["plan", "Маршрут"], ["risk", "Риск и подготовка"], ["map", "Карта"], ["trip", "Поездка (PSP)"], ["sos", "Офлайн SOS"],
+      ["assistant", "Помощник"], ["chat", "Офлайн-чат (LLM)"], ["vehicle", "Автомобиль"], ["settings", "Настройки"], ["developer", "Для разработчика"],
+    ];
+    const store = {
+      get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+      set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+    };
+    const grid = document.getElementById("grid");
+    function render() {
+      const [w, h] = (store.get("remiel.preview.size") || "390x844").split("x");
+      grid.style.setProperty("--w", `${Number(w) + 20}px`);
+      grid.style.setProperty("--h", `${Number(h) + 20}px`);
+      grid.innerHTML = "";
+      for (const [page, label] of screens) {
+        const fig = document.createElement("figure");
+        fig.innerHTML = `<figcaption><strong>${label}</strong><a href="./index.html#/${page}" target="_blank" rel="noopener">открыть</a></figcaption>
+          <div class="phone"><iframe loading="lazy" title="${label}" src="./index.html#/${page}"></iframe></div>`;
+        grid.append(fig);
+      }
+    }
+    function bind(id, key, fallback) {
+      const box = document.getElementById(id);
+      const mark = () => box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === (store.get(key) || fallback))));
+      box.addEventListener("click", e => {
+        const v = e.target.closest("button")?.dataset.v;
+        if (!v) return;
+        store.set(key, v); mark(); render();
+      });
+      mark();
+    }
+    if (!store.get("remiel.language")) store.set("remiel.language", "ru");
+    bind("lang", "remiel.language", "ru");
+    bind("theme", "remiel.theme", "system");
+    bind("size", "remiel.preview.size", "390x844");
+    document.getElementById("reload").addEventListener("click", render);
+    render();
+  </script>
+</body>
+</html>

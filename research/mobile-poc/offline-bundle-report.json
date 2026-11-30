@@ -1,0 +1,21 @@
+{
+  "root": "dist",
+  "files": 22,
+  "total_bytes": 162994975,
+  "url_strings": 12,
+  "not_allowlisted": [],
+  "allowlisted": [
+    "https://rolldown.rs/in-depth/bundling-cjs#require-external-modules",
+    "https://web.dev/cross-origin-isolation-guide/",
+    "https://huggingface.co/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Cache",
+    "https://cdn.jsdelivr.net/npm/onnxruntime-web@${Gl.versions.web}/dist/",
+    "https://huggingface.co/docs/transformers/main/en/chat_templating",
+    "https://github.com/huggingface/transformers.js/issues/new/choose",
+    "https://huggingface.co/docs/transformers.js/guides/node-audio-processing.",
+    "https://gist.github.com/hollance/42e32852f24243b748ae6bc1f985b13a",
+    "https://github.com/protomaps/PMTiles/tree/main/js",
+    "https://example.invalid/remiel-offline-probe",
+    "https://localhost"
+  ]
+}

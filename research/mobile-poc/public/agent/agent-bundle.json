@@ -1,0 +1,10 @@
+{
+ "bundle": "public/agent/core.iife.js",
+ "bundler": "rolldown (vite 8)",
+ "bundle_bytes": 4645,
+ "bundle_sha16": "add8d69d93a304b9",
+ "parity_sha16_node": "d4c7862e495fc61c",
+ "expected": "d4c7862e495fc61c",
+ "identical": true,
+ "output_bytes": 6952
+}
