@@ -5,7 +5,7 @@
   "description": "REMIEL hackathon demo video (Remotion). Not part of the product workspaces.",
   "scripts": {
     "studio": "remotion studio",
-    "animatic": "remotion render Remiel out/animatic.mp4 --scale 0.6667 --props \"{\\\"draft\\\":true}\" --concurrency 4 --gl angle",
+    "animatic": "remotion render Remiel out/animatic.mp4 --scale 0.6666666666666666 --props \"{\\\"draft\\\":true}\" --concurrency 4 --gl angle",
     "render": "remotion render Remiel out/remiel_raw.mp4 --codec h264 --crf 16 --concurrency 4 --gl angle"
   },
   "dependencies": {
