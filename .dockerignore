@@ -1,0 +1,35 @@
+# Build context = repository root. The shared .cache never enters it: staged models arrive
+# through the named context `assets` (see Dockerfile).
+.git
+.cache
+.claude
+.idea
+dist
+build
+models
+data/geo/roads.geojson
+data/geo/roads.geojson.partial
+**/node_modules
+**/coverage
+!packages/coverage
+research
+references
+docs
+progress
+assets
+# mobile app: only its package.json is needed (lockfile consistency for `npm ci`)
+apps/mobile/**
+!apps/mobile/package.json
+**/*.test.ts
+**/*.apk
+**/*.aab
+**/*.gguf
+**/*.onnx
+**/*.pbf
+**/*.pmtiles
+**/*.sqlite*
+**/.env
+**/.env.*
+**/*.key
+**/*.keystore
+**/*.jks

@@ -1,0 +1,50 @@
+{
+  "name": "remiel-offline",
+  "version": "0.1.0",
+  "product": "Remiel",
+  "track": "SafeTrip Mangystau",
+  "sizeLimitBytes": 4000000000,
+  "partSizeBytes": 1900000000,
+  "dataDate": {
+    "file": "data/manifests/geo.json",
+    "keys": ["data_date", "snapshot_at"]
+  },
+  "components": [
+    { "id": "data", "from": "repo", "path": "data", "dest": "data", "counted": true, "required": true },
+    { "id": "config", "from": "repo", "path": "config", "dest": "config", "counted": true, "required": true },
+    { "id": "schemas", "from": "repo", "path": "packages/contracts/schemas", "dest": "schemas", "counted": true, "required": false },
+    { "id": "assets", "from": "assets", "path": "", "dest": "", "counted": true, "required": true },
+    { "id": "apk", "from": "repo", "path": "apps/mobile/android/app/build/outputs/apk/release/app-release.apk", "dest": "app/remiel.apk", "counted": true, "required": false },
+    { "id": "model-notices", "from": "repo", "path": "tools/package/notices", "dest": "licenses", "counted": true, "required": true },
+    { "id": "third-party", "from": "repo", "path": "THIRD_PARTY.md", "dest": "THIRD_PARTY.md", "counted": true, "required": true },
+    { "id": "readme", "from": "repo", "path": "README.md", "dest": "README.md", "counted": true, "required": true }
+  ],
+  "requiredFiles": [
+    "data/kb/places.jsonl",
+    "data/geo/roads.geojson",
+    "data/geo/sor.geojson",
+    "data/geo/coverage.geojson",
+    "data/geo/cliffs.geojson",
+    "data/geo/restricted.geojson",
+    "data/mitigations.csv",
+    "tiles/mangystau.pmtiles",
+    "tiles/mangystau-hillshade.pmtiles",
+    "tiles/mangystau-contours.pmtiles",
+    "tiles/mangystau-satellite-2016.pmtiles"
+  ],
+  "finalDocuments": ["README.md", "THIRD_PARTY.md"],
+  "licenseRules": [
+    { "prefix": "data/geo/coverage", "license": "see data/manifests (OSM ODbL-1.0 settlement proxy; CC-BY-SA-4.0 if built from OpenCelliD)", "attribution": "© OpenStreetMap contributors; OpenCelliD (if used)" },
+    { "prefix": "data/geo/", "license": "ODbL-1.0", "attribution": "© OpenStreetMap contributors" },
+    { "prefix": "data/kb/", "license": "per record: see the source field of each record (OSM ODbL-1.0, Wikidata CC0-1.0, cited official pages)", "attribution": "© OpenStreetMap contributors; per-record sources" },
+    { "prefix": "data/manifests/", "license": "team-authored metadata", "attribution": "Remiel team" },
+    { "prefix": "data/", "license": "team-authored (synthetic data is marked synthetic)", "attribution": "Remiel team" },
+    { "prefix": "config/", "license": "team-authored", "attribution": "Remiel team" },
+    { "prefix": "schemas/", "license": "team-authored", "attribution": "Remiel team" },
+    { "prefix": "app/", "license": "team-authored code with third-party components: see THIRD_PARTY.md", "attribution": "Remiel team and THIRD_PARTY.md" },
+    { "prefix": "licenses/BGE-M3-MIT.txt", "license": "MIT", "attribution": "FlagEmbedding: https://github.com/FlagOpen/FlagEmbedding/blob/master/LICENSE" },
+    { "prefix": "licenses/multilingual-e5-small-MIT.txt", "license": "MIT", "attribution": "Microsoft UniLM: https://github.com/microsoft/unilm/blob/master/LICENSE" },
+    { "prefix": "THIRD_PARTY.md", "license": "team-authored", "attribution": "Remiel team" },
+    { "prefix": "README.md", "license": "team-authored", "attribution": "Remiel team" }
+  ]
+}
