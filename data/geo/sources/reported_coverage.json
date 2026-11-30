@@ -1,0 +1,661 @@
+{
+ "schema_version": 1,
+ "retrieved": "2026-11-30",
+ "scope": "Dated published statements that a named place had mobile service. They are claims, not measurements. Each one is modelled as a 500 m vicinity of the named OSM object. No road corridor is inferred.",
+ "reports": [
+  {
+   "id": "beeline2022i-beket",
+   "url": "https://www.lada.kz/aktau_news/society/106282-evgeniy-nastradin-ceo-beeline-kazahstan-nasha-missiya-obespechit-kachestvennoy-svyazyu-kazhdogo-zhitelya-strany.html",
+   "date": "2022-11-18",
+   "publisher": "Lada.kz (partner interview with the Beeline Kazakhstan CEO)",
+   "place": "Beket-Ata underground mosque",
+   "operator": "Beeline",
+   "technology": "4G",
+   "quote": "Совсем недавно мы запустили 4G в местности Бекет-Ата, и мобильный интернет там есть только у Beeline.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 7333171289,
+    "name": "Бекет-Ата"
+   }
+  },
+  {
+   "id": "beeline2024-beket",
+   "url": "https://www.lada.kz/aktau_news/society/120174-radiofobiya-v-aktau-zamedlyaet-razvitie-mobilnoy-svyazi-v-14-mikrorayonah.html",
+   "date": "2024-03-06",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Beket-Ata underground mosque",
+   "operator": "Beeline",
+   "technology": "mobile network (generation not stated in the quoted sentence)",
+   "quote": "Сетью покрыты даже достопримечательности региона – в 2022 году «подключили» самую высокую точку в регионе - историко-культурный комплекс Отпан тау, а в прошлом году – мечеть Бекет ата.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 7333171289,
+    "name": "Бекет-Ата"
+   }
+  },
+  {
+   "id": "akimat2025-manata",
+   "url": "https://www.gov.kz/org/mangystau/press/news/details/968186?lang=ru",
+   "date": "2025-04-02",
+   "publisher": "Akimat of Mangystau Region",
+   "place": "Man-Ata (Manata) pass",
+   "operator": "Kcell",
+   "technology": "4G base station",
+   "quote": "В настоящее время на территории восстановлена вся необходимая инфраструктура, установлена базовая станция 4G АО «Кселл».",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 3725696049,
+    "name": "перевал Маната"
+   },
+   "context_quote": "По поручению акима области Нурдаулета Килыбая на перевале Ман-Ата, расположенном вдоль республиканской трассы «Атырау-Актау», обеспечено покрытие мобильной связью."
+  },
+  {
+   "id": "beeline2022a-otpan",
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "date": "2022-10-11",
+   "publisher": "Lada.kz (Beeline material)",
+   "place": "Otpan-tau",
+   "operator": "Beeline",
+   "technology": "LTE",
+   "quote": "Помимо этого, к сети LTE от Beeline были подключены: с. Болашак и ж/д таможенный терминал на границе Казахстан-Туркменистан; с. Кызылозен (Тупкараганский район); с. Сынгырлау (Бейнеуский район); с. Емир и частично 15 бекет (Мунайлинский район); с. Кияхты, Коскелемщек, местность Емдыкорган и зимовка “Усак”(Мангистауский район); а также самая высокая точка Мангистау — достопримечательность Отпан тау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 5139284595,
+    "name": "Отпан"
+   }
+  },
+  {
+   "id": "beeline2022i-bolashak",
+   "url": "https://www.lada.kz/aktau_news/society/106282-evgeniy-nastradin-ceo-beeline-kazahstan-nasha-missiya-obespechit-kachestvennoy-svyazyu-kazhdogo-zhitelya-strany.html",
+   "date": "2022-11-18",
+   "publisher": "Lada.kz (partner interview with the Beeline Kazakhstan CEO)",
+   "place": "Bolashak village",
+   "operator": "Beeline",
+   "technology": "mobile network (generation not stated in the quoted sentence)",
+   "quote": "Например, в Мангистауской области одними из последних были подключены село Болашак и железнодорожный таможенный терминал на границе Казахстана и Туркменистана.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 4124150099,
+    "name": "Болашақ"
+   }
+  },
+  {
+   "id": "beeline2022i-synk",
+   "url": "https://www.lada.kz/aktau_news/society/106282-evgeniy-nastradin-ceo-beeline-kazahstan-nasha-missiya-obespechit-kachestvennoy-svyazyu-kazhdogo-zhitelya-strany.html",
+   "date": "2022-11-18",
+   "publisher": "Lada.kz (partner interview with the Beeline Kazakhstan CEO)",
+   "place": "Syngyrlau village",
+   "operator": "Beeline",
+   "technology": "4G",
+   "quote": "Также мы запустили в эфир 4G в селе Сынгырлау в Бейнеуском районе и в селе Кызылозен Тупкараганского района.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2820274287,
+    "name": "Сыңғырлау"
+   }
+  },
+  {
+   "id": "beeline2022i-kyzylozen",
+   "url": "https://www.lada.kz/aktau_news/society/106282-evgeniy-nastradin-ceo-beeline-kazahstan-nasha-missiya-obespechit-kachestvennoy-svyazyu-kazhdogo-zhitelya-strany.html",
+   "date": "2022-11-18",
+   "publisher": "Lada.kz (partner interview with the Beeline Kazakhstan CEO)",
+   "place": "Kyzylozen village",
+   "operator": "Beeline",
+   "technology": "4G",
+   "quote": "Также мы запустили в эфир 4G в селе Сынгырлау в Бейнеуском районе и в селе Кызылозен Тупкараганского района.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2698104482,
+    "name": "Қызылөзен"
+   }
+  },
+  {
+   "id": "beeline2022a-razezd15",
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "date": "2022-10-11",
+   "publisher": "Lada.kz (Beeline material)",
+   "place": "15 Beket siding settlement (reported as partly covered)",
+   "operator": "Beeline",
+   "technology": "LTE",
+   "quote": "Помимо этого, к сети LTE от Beeline были подключены: с. Болашак и ж/д таможенный терминал на границе Казахстан-Туркменистан; с. Кызылозен (Тупкараганский район); с. Сынгырлау (Бейнеуский район); с. Емир и частично 15 бекет (Мунайлинский район); с. Кияхты, Коскелемщек, местность Емдыкорган и зимовка “Усак”(Мангистауский район); а также самая высокая точка Мангистау — достопримечательность Отпан тау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 5912323460,
+    "name": "15 бекет"
+   }
+  },
+  {
+   "id": "beeline2022a-kiyakty",
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "date": "2022-10-11",
+   "publisher": "Lada.kz (Beeline material)",
+   "place": "Kiyakty village, Mangystau District",
+   "operator": "Beeline",
+   "technology": "LTE",
+   "quote": "Помимо этого, к сети LTE от Beeline были подключены: с. Болашак и ж/д таможенный терминал на границе Казахстан-Туркменистан; с. Кызылозен (Тупкараганский район); с. Сынгырлау (Бейнеуский район); с. Емир и частично 15 бекет (Мунайлинский район); с. Кияхты, Коскелемщек, местность Емдыкорган и зимовка “Усак”(Мангистауский район); а также самая высокая точка Мангистау — достопримечательность Отпан тау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11657911625,
+    "name": "Қияқты"
+   }
+  },
+  {
+   "id": "beeline2022a-emdy",
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "date": "2022-10-11",
+   "publisher": "Lada.kz (Beeline material)",
+   "place": "Yemdykorgan locality",
+   "operator": "Beeline",
+   "technology": "LTE",
+   "quote": "Помимо этого, к сети LTE от Beeline были подключены: с. Болашак и ж/д таможенный терминал на границе Казахстан-Туркменистан; с. Кызылозен (Тупкараганский район); с. Сынгырлау (Бейнеуский район); с. Емир и частично 15 бекет (Мунайлинский район); с. Кияхты, Коскелемщек, местность Емдыкорган и зимовка “Усак”(Мангистауский район); а также самая высокая точка Мангистау — достопримечательность Отпан тау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 5139051823,
+    "name": "Емдыкорган"
+   }
+  },
+  {
+   "id": "beeline2022a-usak",
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "date": "2022-10-11",
+   "publisher": "Lada.kz (Beeline material)",
+   "place": "Usak wintering place",
+   "operator": "Beeline",
+   "technology": "LTE",
+   "quote": "Помимо этого, к сети LTE от Beeline были подключены: с. Болашак и ж/д таможенный терминал на границе Казахстан-Туркменистан; с. Кызылозен (Тупкараганский район); с. Сынгырлау (Бейнеуский район); с. Емир и частично 15 бекет (Мунайлинский район); с. Кияхты, Коскелемщек, местность Емдыкорган и зимовка “Усак”(Мангистауский район); а также самая высокая точка Мангистау — достопримечательность Отпан тау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11658288032,
+    "name": "Ұсақ"
+   }
+  },
+  {
+   "id": "beeline2022n-ushtagan",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Ushtagan",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2575440287,
+    "name": "Үштаған"
+   }
+  },
+  {
+   "id": "beeline2022n-akshymyrau",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Akshymyrau",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1480778254,
+    "name": "Ақшымырау"
+   }
+  },
+  {
+   "id": "beeline2022n-shebir",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Shebir",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1480778285,
+    "name": "Шебір"
+   }
+  },
+  {
+   "id": "beeline2022n-tushchykuduk",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Tushchykuduk",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1480778282,
+    "name": "Тұщықұдық"
+   }
+  },
+  {
+   "id": "beeline2022n-shaiyr",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Shaiyr",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 3725901572,
+    "name": "Шайыр"
+   }
+  },
+  {
+   "id": "beeline2022n-taushyk",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Taushyk",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2364065288,
+    "name": "Таушық"
+   }
+  },
+  {
+   "id": "beeline2022n-kyzan",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Kyzan",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1480778266,
+    "name": "Қызан"
+   }
+  },
+  {
+   "id": "beeline2022n-borankul",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Borankul",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1915016813,
+    "name": "Боранқұл"
+   }
+  },
+  {
+   "id": "beeline2022n-sarga",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Sarga",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1917032891,
+    "name": "Сарға"
+   }
+  },
+  {
+   "id": "beeline2022n-tazhen",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Tazhen",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 10253448418,
+    "name": "Тәжен"
+   }
+  },
+  {
+   "id": "beeline2022n-akzhigit",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Akzhigit",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 476310282,
+    "name": "Ақжігіт"
+   }
+  },
+  {
+   "id": "beeline2022n-kulandy",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Kulandy",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11657318716,
+    "name": "Құланды"
+   }
+  },
+  {
+   "id": "beeline2022n-bostan",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Bostan",
+   "operator": "Beeline",
+   "technology": "LTE 800 additional layer",
+   "quote": "Технические специалисты оператора расширили ёмкости базовых станций и запустили дополнительные слои LTE 800 в следующих населённых пунктах Мангистауской области: п. Уштаган, п. Акшымырау, п. Щебир, п. Тущикудук, п. Щайыр, п. Таушык, п. Кызан, (Мангистауский район); п. Боранкол, п. Сарга, п. Тажен, п. Кызыласкер, п. Акжигит (Бейнеуский район); п. Куланды, п. Бостан (Каракиянский район).",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11187734846,
+    "name": "Бостан"
+   }
+  },
+  {
+   "id": "beeline2022n-kuryk",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Kuryk",
+   "operator": "Beeline",
+   "technology": "3G/4G",
+   "quote": "Расширена зона покрытия и передачи данных 3G/4G в п. Курык и Мунайлы Каракиянского района, п. Сайотес Мангистауского района, на территории меторождения АО «Озенмунайгаз», в п. Акшукур и п. Саина Шапагатова Тупкараганского района, а также во 2, 20 и 32А микрораонах г.Актау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 253075983,
+    "name": "Құрық"
+   }
+  },
+  {
+   "id": "beeline2022n-saiotes",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Say-Utes",
+   "operator": "Beeline",
+   "technology": "3G/4G",
+   "quote": "Расширена зона покрытия и передачи данных 3G/4G в п. Курык и Мунайлы Каракиянского района, п. Сайотес Мангистауского района, на территории меторождения АО «Озенмунайгаз», в п. Акшукур и п. Саина Шапагатова Тупкараганского района, а также во 2, 20 и 32А микрораонах г.Актау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 476293790,
+    "name": "Сайөтес"
+   }
+  },
+  {
+   "id": "beeline2022n-akshukur",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Akshukur",
+   "operator": "Beeline",
+   "technology": "3G/4G",
+   "quote": "Расширена зона покрытия и передачи данных 3G/4G в п. Курык и Мунайлы Каракиянского района, п. Сайотес Мангистауского района, на территории меторождения АО «Озенмунайгаз», в п. Акшукур и п. Саина Шапагатова Тупкараганского района, а также во 2, 20 и 32А микрораонах г.Актау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 4164640489,
+    "name": "Ақшұқыр"
+   }
+  },
+  {
+   "id": "beeline2022n-shapagatov",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Sain Shapagatov",
+   "operator": "Beeline",
+   "technology": "3G/4G",
+   "quote": "Расширена зона покрытия и передачи данных 3G/4G в п. Курык и Мунайлы Каракиянского района, п. Сайотес Мангистауского района, на территории меторождения АО «Озенмунайгаз», в п. Акшукур и п. Саина Шапагатова Тупкараганского района, а также во 2, 20 и 32А микрораонах г.Актау.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 5912323461,
+    "name": "Сайын Шапағатов"
+   }
+  },
+  {
+   "id": "beeline2022n-eset",
+   "url": "https://www.lada.kz/partnerskiy-proekt/100956-abonenty-beeline-v-mangistauskoy-oblasti-stali-potreblyat-bolshe-trafika.html",
+   "date": "2022-04-27",
+   "publisher": "Lada.kz (Beeline partner project)",
+   "place": "Eset",
+   "operator": "Beeline",
+   "technology": "3G base station",
+   "quote": "В наступившем 2022 году компания Beeline запустила базовую станцию 3G в п. Есет Бейнеуского района.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11365539171,
+    "name": "Есет"
+   }
+  },
+  {
+   "id": "district2020-beki",
+   "url": "https://www.inaktau.kz/news/2930701/selo-beki-podklucili-k-internetu-i-mobilnoj-svazi",
+   "date": "2020-11-05",
+   "publisher": "inAktau, citing the Mangystau District akimat",
+   "place": "Beki",
+   "operator": "Kcell",
+   "technology": "mobile network (generation not stated)",
+   "quote": "Доступ ко всемирной паутине дала компания \"Спецавтоматика\", а мобильной связью обеспечил оператор Kcell.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 1914735517,
+    "name": "Бекі"
+   }
+  },
+  {
+   "id": "district2020-zharmysh",
+   "url": "https://www.inaktau.kz/news/2930701/selo-beki-podklucili-k-internetu-i-mobilnoj-svazi",
+   "date": "2020-11-05",
+   "publisher": "inAktau, citing the Mangystau District akimat",
+   "place": "Zharmysh",
+   "operator": "Beeline",
+   "technology": "4G",
+   "quote": "В селах Жармыш и Шайыр есть доступ к 4G от \"Beeline\", в селе Уштаган – 4G от \"Activ\".",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2521404533,
+    "name": "Жармыш"
+   }
+  },
+  {
+   "id": "district2020-ushtagan-activ",
+   "url": "https://www.inaktau.kz/news/2930701/selo-beki-podklucili-k-internetu-i-mobilnoj-svazi",
+   "date": "2020-11-05",
+   "publisher": "inAktau, citing the Mangystau District akimat",
+   "place": "Ushtagan",
+   "operator": "Activ (Kcell)",
+   "technology": "4G",
+   "quote": "В селах Жармыш и Шайыр есть доступ к 4G от \"Beeline\", в селе Уштаган – 4G от \"Activ\".",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2575440287,
+    "name": "Үштаған"
+   }
+  },
+  {
+   "id": "region2021-turysh",
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "date": "2021-12-09",
+   "publisher": "Lada.kz, citing the regional digital technology department",
+   "place": "Turysh",
+   "operator": "not stated",
+   "technology": "mobile internet (generation not stated)",
+   "quote": "Еще девять сел с численностью населения свыше 250 человек: Толеп, Турыш, Аккудук, Болашак, Сенек, Беки, Боздак, Уштаган, Жармыш обеспечены мобильным интернетом.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 2329142822,
+    "name": "Тұрыш"
+   }
+  },
+  {
+   "id": "region2021-akkuduk",
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "date": "2021-12-09",
+   "publisher": "Lada.kz, citing the regional digital technology department",
+   "place": "Akkuduk",
+   "operator": "not stated",
+   "technology": "mobile internet (generation not stated)",
+   "quote": "Еще девять сел с численностью населения свыше 250 человек: Толеп, Турыш, Аккудук, Болашак, Сенек, Беки, Боздак, Уштаган, Жармыш обеспечены мобильным интернетом.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 11616057378,
+    "name": "Аққұдық"
+   }
+  },
+  {
+   "id": "region2021-senek",
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "date": "2021-12-09",
+   "publisher": "Lada.kz, citing the regional digital technology department",
+   "place": "Senek",
+   "operator": "not stated",
+   "technology": "mobile internet (generation not stated)",
+   "quote": "Еще девять сел с численностью населения свыше 250 человек: Толеп, Турыш, Аккудук, Болашак, Сенек, Беки, Боздак, Уштаган, Жармыш обеспечены мобильным интернетом.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 3541322553,
+    "name": "Сенек"
+   }
+  },
+  {
+   "id": "region2021-bozdak",
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "date": "2021-12-09",
+   "publisher": "Lada.kz, citing the regional digital technology department",
+   "place": "Bozdak",
+   "operator": "not stated",
+   "technology": "mobile internet (generation not stated)",
+   "quote": "Еще девять сел с численностью населения свыше 250 человек: Толеп, Турыш, Аккудук, Болашак, Сенек, Беки, Боздак, Уштаган, Жармыш обеспечены мобильным интернетом.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": {
+    "type": "node",
+    "id": 3725661957,
+    "name": "Боздақ"
+   }
+  },
+  {
+   "id": "region2021-tolep",
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "date": "2021-12-09",
+   "publisher": "Lada.kz, citing the regional digital technology department",
+   "place": "Tolep",
+   "operator": "not stated",
+   "technology": "mobile internet (generation not stated)",
+   "quote": "Еще девять сел с численностью населения свыше 250 человек: Толеп, Турыш, Аккудук, Болашак, Сенек, Беки, Боздак, Уштаган, Жармыш обеспечены мобильным интернетом.",
+   "status": "reported",
+   "confidence": "medium",
+   "osm": null,
+   "location_note": "Two OSM places named Төлеп lie far apart in the region and the report does not say which is meant."
+  }
+ ],
+ "excluded": [
+  {
+   "url": "https://www.gov.kz/org/mangystau/press/news/details/968186?lang=ru",
+   "item": "Beeline station at Man-Ata pass",
+   "reason": "announced as future work"
+  },
+  {
+   "url": "https://www.lada.kz/aktau_news/society/105280-novaya-iniciativa-kompanii-beeline-lte-everywhere.html",
+   "item": "4G at Kenderli, the Temirbaba customs terminal, Tushchybek and Beket-Ata as listed on 2022-10-11",
+   "reason": "listed as plans in this article; Beket-Ata enters only through two later reports of working service; no completion report was found for the others"
+  },
+  {
+   "url": "https://www.inaktau.kz/news/2930701/selo-beki-podklucili-k-internetu-i-mobilnoj-svazi",
+   "item": "Tele2 mobile internet at Beki; connection talks for Tushchybek",
+   "reason": "expected or under negotiation"
+  },
+  {
+   "url": "https://www.lada.kz/aktau_news/society/97279-v-mangistauskoy-oblasti-devyat-sel-obespechili-internetom.html",
+   "item": "antenna masts at Bolashak and Beki",
+   "reason": "planned"
+  },
+  {
+   "url": "https://bizmedia.kz/2026-09-12-pokrytie-dorog-mobilnoj-svyazyu-v-kazahstane-rasshiryat-do-2027-goda/",
+   "item": "national highway coverage programme (republican roads by the end of 2026, regional roads by the end of 2027)",
+   "reason": "planned works; no road corridor is added to the estimate"
+  }
+ ]
+}

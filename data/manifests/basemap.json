@@ -1,0 +1,849 @@
+{
+  "assets": [
+    {
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "bytes": 46708646,
+      "cachePath": "build/geo/mangystau-contours.pmtiles",
+      "format": "mvt",
+      "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "path": "tiles/mangystau-contours.pmtiles",
+      "sha256": "d00e632927b959dee65baf516e8d832334586c14f029ad6651dd72d95d40c30e",
+      "source": "Copernicus GLO-30 Public (2021 AWS release). produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "targets": [
+        "tiles"
+      ],
+      "zooms": {
+        "bbox": [
+          6,
+          13
+        ],
+        "key_sites": [
+          14,
+          14
+        ],
+        "tile_counts": {
+          "10": 441,
+          "11": 1680,
+          "12": 6720,
+          "13": 26553,
+          "14": 620,
+          "6": 6,
+          "7": 12,
+          "8": 36,
+          "9": 121
+        }
+      }
+    },
+    {
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "bytes": 326333049,
+      "cachePath": "build/geo/mangystau-hillshade.pmtiles",
+      "format": "webp",
+      "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "path": "tiles/mangystau-hillshade.pmtiles",
+      "sha256": "9b2ff831d96b2647dfa9f4c4a6f568213eaf9cc15cc921fc322c3ad4da70da3a",
+      "source": "Copernicus GLO-30 Public (2021 AWS release). produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "targets": [
+        "tiles"
+      ],
+      "zooms": {
+        "bbox": [
+          6,
+          13
+        ],
+        "key_sites": [
+          14,
+          14
+        ],
+        "tile_counts": {
+          "10": 441,
+          "11": 1680,
+          "12": 6720,
+          "13": 26553,
+          "14": 620,
+          "6": 6,
+          "7": 12,
+          "8": 36,
+          "9": 121
+        }
+      }
+    },
+    {
+      "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017). Remiel clipped and encoded the regional extract as WebP.",
+      "bytes": 73516221,
+      "cachePath": "build/geo/mangystau-satellite-2016.pmtiles",
+      "format": "webp",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "path": "tiles/mangystau-satellite-2016.pmtiles",
+      "sha256": "9cea1bce9e00ede331eb35db0fbdb93b1a08d8db5f33e19c423d7d8bdd08c78f",
+      "source": "EOxCloudless 2016, rendered WMS layer s2cloudless_3857. EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017). Remiel clipped and encoded the regional extract as WebP.",
+      "targets": [
+        "tiles"
+      ],
+      "zooms": {
+        "bbox": [
+          6,
+          12
+        ],
+        "key_sites": [
+          13,
+          14
+        ],
+        "tile_counts": {
+          "10": 441,
+          "11": 1680,
+          "12": 6720,
+          "13": 201,
+          "14": 620,
+          "6": 6,
+          "7": 12,
+          "8": 36,
+          "9": 121
+        }
+      }
+    }
+  ],
+  "bbox": [
+    49.8082944,
+    41.246392,
+    56.7441058,
+    46.5201311
+  ],
+  "budget_bytes": 1600000000,
+  "build": {
+    "dependencies": "tools/data/geo/requirements-terrain.lock",
+    "python": "3.14",
+    "script": "tools/data/geo/build_terrain.py"
+  },
+  "contour_interval_m": {
+    "6": 100,
+    "7": 100,
+    "8": 100,
+    "9": 50,
+    "10": 50,
+    "11": 50,
+    "12": 10,
+    "13": 10,
+    "14": 10
+  },
+  "copernicus_license": {
+    "distribution_notice": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30",
+    "url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf"
+  },
+  "detail": {
+    "sites": {
+      "airakty": {
+        "coordinates": [
+          52.08893,
+          44.24225
+        ],
+        "source": "https://kazakhstan.travel/en/attractions/303"
+      },
+      "beket-ata": {
+        "coordinates": [
+          54.0701597,
+          43.5971341
+        ],
+        "source": "https://www.openstreetmap.org/node/7333171289"
+      },
+      "bozzhyra": {
+        "coordinates": [
+          54.1425867,
+          43.4173442
+        ],
+        "source": "https://www.openstreetmap.org/node/4282130412"
+      },
+      "bozzhyra-viewpoint": {
+        "coordinates": [
+          54.0875737,
+          43.4520305
+        ],
+        "source": "https://www.openstreetmap.org/node/5592826763"
+      },
+      "kapamsay-viewpoint": {
+        "coordinates": [
+          51.0814534,
+          44.4002968
+        ],
+        "source": "https://www.openstreetmap.org/node/6861329789"
+      },
+      "karagiye": {
+        "coordinates": [
+          51.7973496,
+          43.5692177
+        ],
+        "source": "https://www.openstreetmap.org/node/11890689571"
+      },
+      "sherkala": {
+        "coordinates": [
+          52.0062548,
+          44.2548095
+        ],
+        "source": "https://www.openstreetmap.org/node/3725910223"
+      },
+      "shopan-ata": {
+        "coordinates": [
+          53.3878591,
+          43.548204
+        ],
+        "source": "https://www.openstreetmap.org/node/11775547571"
+      },
+      "torysh": {
+        "coordinates": [
+          51.570814,
+          44.3674916
+        ],
+        "source": "https://www.openstreetmap.org/node/12804546879"
+      },
+      "tuzbair": {
+        "coordinates": [
+          53.2833108,
+          44.0011422
+        ],
+        "source": "https://www.openstreetmap.org/relation/5965693"
+      },
+      "tuzbair-viewpoint": {
+        "coordinates": [
+          53.1585929,
+          44.0389112
+        ],
+        "source": "https://www.openstreetmap.org/node/6861329787"
+      }
+    },
+    "window_half_width_km": 6
+  },
+  "inputs": {
+    "dem": {
+      "absent_from_public_catalog": [
+        "Copernicus_DSM_COG_10_N41_00_E049_00_DEM"
+      ],
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "endpoint": "https://copernicus-dem-30m.s3.amazonaws.com",
+      "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "source": "Copernicus GLO-30 Public (2021 AWS release)",
+      "tiles": {
+        "Copernicus_DSM_COG_10_N41_00_E050_00_DEM": {
+          "bytes": 253055,
+          "sha256": "024fa6c2680c5ef97e42cff5e5893dbfccfa1a2faa834fc4bf17a3ea3e38073c"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E051_00_DEM": {
+          "bytes": 253055,
+          "sha256": "e078234f3bbd0769b9015603d368f7fc28adb0b80beb970f64eb947b2d0f3f14"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E052_00_DEM": {
+          "bytes": 8904352,
+          "sha256": "f314e0f8738ce1aa1b68a130acfe32fe5ab6265250a176efb07a17aefa2279ec"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E053_00_DEM": {
+          "bytes": 857364,
+          "sha256": "5f7e5143c360fc035c295891b02a7a4502880404b491cf7691132ec44b2b213a"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E054_00_DEM": {
+          "bytes": 29832673,
+          "sha256": "a4f6235ca19064d47aa5899e8888ac80bb599107b1dab94d8860caeb3370d93a"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E055_00_DEM": {
+          "bytes": 40725113,
+          "sha256": "9658de60a6025dc3b301aa26491c84f9b091a233f3c9d0c15801e4be0850944e"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E056_00_DEM": {
+          "bytes": 41725803,
+          "sha256": "b876f1bb0116bd8baf2acdd48fc1741f31d6ae77582041d58667250b221a0550"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E049_00_DEM": {
+          "bytes": 253055,
+          "sha256": "b81857cefade05d4ec3642e564b1782ae6ece34683c1e6214df2b54927750ca8"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E050_00_DEM": {
+          "bytes": 253055,
+          "sha256": "44f4bbe698eb03520995cd3202eaa3396745998611cbf8f5a250e21ed6195649"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E051_00_DEM": {
+          "bytes": 1510799,
+          "sha256": "1d8822679e1cfc920226235ae51d2eb34d4003525dd67a507f9ebb5839fdb8c4"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E052_00_DEM": {
+          "bytes": 21456583,
+          "sha256": "df8e13ef23ce3d3159ba2609631b23ebec9e93eb91cc47cec73fa3612f9ed9a4"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E053_00_DEM": {
+          "bytes": 37368845,
+          "sha256": "4f843bc817d9b5ebd78e47099c1a533dc313fd4f3e49f4f2844ddb5c4284593b"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E054_00_DEM": {
+          "bytes": 41471339,
+          "sha256": "c02eaea70b2f537cc185bcfb62fd079f7ff94a12d0f0e05f2eee77f0b445af69"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E055_00_DEM": {
+          "bytes": 40313669,
+          "sha256": "3c5332b50ef02f03d81dd00ada3111ec726eedd0698d2af751770de2d5d8f6c7"
+        },
+        "Copernicus_DSM_COG_10_N42_00_E056_00_DEM": {
+          "bytes": 42252366,
+          "sha256": "daa3fa7dfe7a28996c531218531d97e80930739a11bd1b8225a5979ae17854f5"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E049_00_DEM": {
+          "bytes": 253055,
+          "sha256": "f77238bd43159f642cadee06e182e77a42cbe5e41f80da571aea1d9d24a59966"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E050_00_DEM": {
+          "bytes": 374917,
+          "sha256": "556b66178e5136df7a11523b94f4680c3deed96a4483e38b6f04c6306c97dbdb"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E051_00_DEM": {
+          "bytes": 33896764,
+          "sha256": "8ab4bfd35141ba453693419a0f846915e428875cbf959062693a8947a23b9689"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E052_00_DEM": {
+          "bytes": 41201692,
+          "sha256": "403dec5a7767fc2791dd64d7d2c6f694a74d1ebdb43809f9897ce8cc1eb8e74a"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E053_00_DEM": {
+          "bytes": 42778842,
+          "sha256": "8beba5ff66c9493ae843ece7a1a38093ffce0b0f33591a5e84f54fbe24c8e778"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E054_00_DEM": {
+          "bytes": 42162962,
+          "sha256": "898c01140814903d5d350e534403fe8f6d0e63c54418d21ec390c310acb03153"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E055_00_DEM": {
+          "bytes": 38597894,
+          "sha256": "05114b45fd5621468968235ea4ba6f903a5f56b1bda6a194620e9805df811968"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E056_00_DEM": {
+          "bytes": 39057845,
+          "sha256": "39e6fe3925fbb9a59023e02dd29762a9259fa98f4c48441acd057d5ffecefbee"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E049_00_DEM": {
+          "bytes": 253055,
+          "sha256": "9a6b89bd5cc51ec569d3a3f0eb818f7ea0f30d5ac2a0763bb0c3f8ce3fcc5790"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E050_00_DEM": {
+          "bytes": 13809268,
+          "sha256": "811c04b3337888bba7ad5e7f34a36f6815feae89a8a48482d3bf00e4fd933996"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E051_00_DEM": {
+          "bytes": 42026406,
+          "sha256": "762c7c9d2f0e6757dacea5f09d5ddf54955a73e884c891a7bb32efb40825d2c5"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E052_00_DEM": {
+          "bytes": 46869286,
+          "sha256": "134767dcf2c4f9f2c5fabcf0611981006f2d0fdde678a6d1acc4d1f3c37e5226"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E053_00_DEM": {
+          "bytes": 35134327,
+          "sha256": "a1655b93690f4f95174d86f8eb2f888b13f002575fef48a5fe46775fadc95e55"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E054_00_DEM": {
+          "bytes": 40151040,
+          "sha256": "184d320c3b9be53687508d2ea274c51cdfd12f0c8e4df04a8dc73f40fde19246"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E055_00_DEM": {
+          "bytes": 40436339,
+          "sha256": "93f0f047318a8d11339dfc907b1659782cc666f3341390e09dd38e9a2588dc43"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E056_00_DEM": {
+          "bytes": 38891132,
+          "sha256": "42fb7cc8ddbc89be43395bedf9764f16ffa5e6f083d62835d894d30d7c3a68f2"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E049_00_DEM": {
+          "bytes": 851763,
+          "sha256": "f521e496158bf68598114ff0c0015688b4ff4fb1552c92fb162d7bc9fa0ac5b3"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E050_00_DEM": {
+          "bytes": 585750,
+          "sha256": "707c46d87502d25511c5b742fba0b7d68d93f5e02233ba39ddd5d6a2e0b50c93"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E051_00_DEM": {
+          "bytes": 13152943,
+          "sha256": "1f909028c125faaeb56f04bc8de2069280a10aa39704e67178ecd9c84d30bd68"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E052_00_DEM": {
+          "bytes": 17686964,
+          "sha256": "48b8db736ecbd74712b42ace75573769ca7e54ca54b24a5ec3466293a6bd1d3a"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E053_00_DEM": {
+          "bytes": 33632008,
+          "sha256": "7fda0fd14cd6420626c34e6dd1160e15754b8676069c19e1fbd03c1654617756"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E054_00_DEM": {
+          "bytes": 31810952,
+          "sha256": "df962d7deb6726f6cefbb4a3434a8b73e6217b8d796416639b388e25789b309e"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E055_00_DEM": {
+          "bytes": 44693754,
+          "sha256": "38809bb92f99d730990d2d3798f2de738aabb2dd842dbc19ac1fdc80c0d9ec5f"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E056_00_DEM": {
+          "bytes": 43115804,
+          "sha256": "31b6982f0e519b5166667e521eea6ab3a2d38783aad3af571b9234b1267f6b63"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E049_00_DEM": {
+          "bytes": 35141756,
+          "sha256": "ee33d4c3c57e2d6192f55a5e833eebe15066fbc57364d39d8dcab4bfec6c26a0"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E050_00_DEM": {
+          "bytes": 7847670,
+          "sha256": "36c0987c1d00d792665b6cac8483198c608029eb839819d17b13a04c922ea469"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E051_00_DEM": {
+          "bytes": 4113391,
+          "sha256": "ec684c1999e63b820da683dc443db167af403b8e99d2671f679cdba06a5b889e"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E052_00_DEM": {
+          "bytes": 6536453,
+          "sha256": "d12b68e4ca60fae8ad2bd9a4462d99b2a32103c3d8e43438b6a9852b69e73ced"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E053_00_DEM": {
+          "bytes": 37571432,
+          "sha256": "258c9687a4bfb7f958e1bedd14784e1bc9a1ad3764bcd808523698e09bd5c4c9"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E054_00_DEM": {
+          "bytes": 48774879,
+          "sha256": "c75580ad4106bfbbef70b625e3d02392ea7b36e6909c462d8ca735b9d0962937"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E055_00_DEM": {
+          "bytes": 45263957,
+          "sha256": "043aedcab7bc2b1193d841d9e7a60c8b67b4cfe3b810fdfb63ee197707ff3797"
+        },
+        "Copernicus_DSM_COG_10_N46_00_E056_00_DEM": {
+          "bytes": 43182634,
+          "sha256": "12449839eafa2546fe9d3e47d16e2ebb5a2f2805601e8671c50840ee321db811"
+        }
+      },
+      "vertical_datum": "EGM2008"
+    },
+    "satellite": {
+      "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017). Remiel clipped and encoded the regional extract as WebP.",
+      "endpoint": "https://tiles.maps.eox.at/wms",
+      "endpoint_terms": "https://cloudless.eox.at/documentation/faq",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "licensor_notice": "https://eox.at/2017/08/sentinel-2-global-cloudless-mosaic/",
+      "source": "EOxCloudless 2016, rendered WMS layer s2cloudless_3857",
+      "wms_blocks": {
+        "10-653-362-656-368.jpg": {
+          "bytes": 55226,
+          "sha256": "7d886b6a61ae020bafdb083f70870a0dc37b1183f8be5c6fe03333adf271549f"
+        },
+        "10-653-368-656-383.jpg": {
+          "bytes": 98590,
+          "sha256": "0bbe2542ef93af98c3484b1077cf2a25a480c70cb9daea3fe0108415ec9fbe92"
+        },
+        "10-656-362-672-368.jpg": {
+          "bytes": 1238107,
+          "sha256": "8d2b31995066efcb6c67c3527b53035db9a650d991dc22856291c41ade1cd3d6"
+        },
+        "10-656-368-672-383.jpg": {
+          "bytes": 2910536,
+          "sha256": "0492090dfc3b8e4f1f5dc164c08f911a96da196dfb8ec82434fd3e0db7b9373e"
+        },
+        "10-672-362-674-368.jpg": {
+          "bytes": 199658,
+          "sha256": "d53b8472fd9843ad90545e263677f46697f1ec983359cf3cd80327d5290ddba9"
+        },
+        "10-672-368-674-383.jpg": {
+          "bytes": 286525,
+          "sha256": "afe65b6935548f4c9f6f3f1cdb007526f77c2edb58e0af4ad95dff781f1aabee"
+        },
+        "11-1307-724-1312-736.jpg": {
+          "bytes": 134668,
+          "sha256": "7d2b1a879a6d19da8edb7e17afca8382b857beccba4593d10bd0465737a7fac8"
+        },
+        "11-1307-736-1312-752.jpg": {
+          "bytes": 282763,
+          "sha256": "cc5f6e542b69fdf60da066666342d6e2b880bef6e9fc5ce3520ffe99adf51c83"
+        },
+        "11-1307-752-1312-766.jpg": {
+          "bytes": 27167,
+          "sha256": "090d68f912160a613b8f7e002f0c800f0b93f7b66166d6460048976621b8a09f"
+        },
+        "11-1312-724-1328-736.jpg": {
+          "bytes": 1248696,
+          "sha256": "29791afcd202f1a940fe828010dd4717a95c3e404f88f43c4c1a47d8293fdb2f"
+        },
+        "11-1312-736-1328-752.jpg": {
+          "bytes": 3595110,
+          "sha256": "3215aaa98c057e02aa2e9bef3e07d51ec339983cc7b304611dd9cc26cbe21cd5"
+        },
+        "11-1312-752-1328-766.jpg": {
+          "bytes": 1098166,
+          "sha256": "1eb2eccb84a204b925762a54ab09887d97fdc6c056014286da882bc7ed6e1d8b"
+        },
+        "11-1328-724-1344-736.jpg": {
+          "bytes": 3223862,
+          "sha256": "6f5a355a6c86fcfc159312927baec135e4e9c7f836279b5e3e1ee9f764354bf5"
+        },
+        "11-1328-736-1344-752.jpg": {
+          "bytes": 3940748,
+          "sha256": "5e95433a16b8101ee51c12c596cdf8fa84fa348bfa82650a4987b0fd9484b796"
+        },
+        "11-1328-752-1344-766.jpg": {
+          "bytes": 2395706,
+          "sha256": "d7ee70d67126d316e80ae5076ec01e24d44117368c726d28e30bf9dd2041b97e"
+        },
+        "11-1344-724-1347-736.jpg": {
+          "bytes": 585963,
+          "sha256": "dd574b8a7169434ab2e614b7b486dc2d86ae05d0bc43ce4dbbdbf5f4dc9f6fba"
+        },
+        "11-1344-736-1347-752.jpg": {
+          "bytes": 680822,
+          "sha256": "e04581e7b81392054dd72dd7a03e78c4b0635899a5ae74dfe67be973f86178a2"
+        },
+        "11-1344-752-1347-766.jpg": {
+          "bytes": 250014,
+          "sha256": "df97aecaf14eed84cef6e7bef47ff26a7371a9cf8cfa57af65e29cb22947f7f6"
+        },
+        "12-2614-1448-2624-1456.jpg": {
+          "bytes": 222051,
+          "sha256": "03aae4e800bbdbeae95899ecabe60c8eddb1e07a7bbff9dc5ec8d0a0b06df656"
+        },
+        "12-2614-1456-2624-1472.jpg": {
+          "bytes": 194551,
+          "sha256": "da1b75e3c18acf2ab53470d5c4295c2ea4d35d0386aff9baeb083381736b1f1c"
+        },
+        "12-2614-1472-2624-1488.jpg": {
+          "bytes": 797416,
+          "sha256": "13aaeba8119c8cead02a7e8c77b7155208d1f5e7ed7bf32a9bf6e5fcee5af764"
+        },
+        "12-2614-1488-2624-1504.jpg": {
+          "bytes": 107015,
+          "sha256": "8c27963b21d046a29ec96e205eb37ca44797c2b6746fe9a36e88aa651e929aec"
+        },
+        "12-2614-1504-2624-1520.jpg": {
+          "bytes": 61727,
+          "sha256": "8573ec64d9c7f3b54bbe35a38118435e358d34add19da23f41ac744368c90629"
+        },
+        "12-2614-1520-2624-1532.jpg": {
+          "bytes": 46367,
+          "sha256": "f2fbc6adbb9b62ffc166aaa4de3836682d28c6fd7c2e1d01369f7893acee4848"
+        },
+        "12-2624-1448-2640-1456.jpg": {
+          "bytes": 65430,
+          "sha256": "658b71ace04fb7a2ec6f0608ece9dc1ab5f43c72a41e5f5666db00244efb252c"
+        },
+        "12-2624-1456-2640-1472.jpg": {
+          "bytes": 1088460,
+          "sha256": "97bc3e078128053062362aea987cb354d052fdb02224b4c9afe93b0df0918288"
+        },
+        "12-2624-1472-2640-1488.jpg": {
+          "bytes": 3188746,
+          "sha256": "6955d3cf1d9c68aeb1f004a435cb2a16960e3054d48d234248c697f00e362b46"
+        },
+        "12-2624-1488-2640-1504.jpg": {
+          "bytes": 2394572,
+          "sha256": "5249a98ce8d7ba736d2a0ed7b3361b0681a11eb6786650f6eee9987a49cc677b"
+        },
+        "12-2624-1504-2640-1520.jpg": {
+          "bytes": 288521,
+          "sha256": "6874325fb79d6073fd1901ab97b09b3dcf243815ddadd275c562bd2e2e5992dd"
+        },
+        "12-2624-1520-2640-1532.jpg": {
+          "bytes": 74559,
+          "sha256": "2f2e281b6d55f3b501e0b727f16bc5a1015ced0491c02156a676ee39827f108b"
+        },
+        "12-2640-1448-2656-1456.jpg": {
+          "bytes": 663510,
+          "sha256": "084d41063afac8fca7de2371c56481a03d8c9f633b8ee24e85e8394bf1c47cea"
+        },
+        "12-2640-1456-2656-1472.jpg": {
+          "bytes": 2151228,
+          "sha256": "14ba6b2ae2c22b24af02ecdc2fcdb914a091f28938e10810753e71cff68e4d2f"
+        },
+        "12-2640-1472-2656-1488.jpg": {
+          "bytes": 3465302,
+          "sha256": "b3c87ec2f78419bccfc894e659f5b74e4fb53b22c37933ee2c5b72ef5146f438"
+        },
+        "12-2640-1488-2656-1504.jpg": {
+          "bytes": 3493612,
+          "sha256": "fd452dcf9c92fd78817b22e832ab8d35775a88f11be692c3e594dd7edcaed142"
+        },
+        "12-2640-1504-2656-1520.jpg": {
+          "bytes": 2585644,
+          "sha256": "15b1d7cba55cc261637a51bc613785759d799d278694c8d1f45c0aafa1dd0de4"
+        },
+        "12-2640-1520-2656-1532.jpg": {
+          "bytes": 816398,
+          "sha256": "a577120fc1625d28e831faf22253ce5cb8f503863f0131d1dae51bed9e7f296b"
+        },
+        "12-2656-1448-2672-1456.jpg": {
+          "bytes": 2040198,
+          "sha256": "052d4cabb5824f1f1834876c5c3df03f3ce5bcf0746d3797bf77003cad5dc274"
+        },
+        "12-2656-1456-2672-1472.jpg": {
+          "bytes": 3308940,
+          "sha256": "ef808ca6ef66ff09636815bb378c95657c7edb13d5957566b0f741ed58f92c9b"
+        },
+        "12-2656-1472-2672-1488.jpg": {
+          "bytes": 3287245,
+          "sha256": "cbf854a06e4eaefc40061b1e78516903f9e9d6db70b22fedc8c118603e8553d5"
+        },
+        "12-2656-1488-2672-1504.jpg": {
+          "bytes": 3603781,
+          "sha256": "1ca671c60b1ee2fe724cc27dede50a9b65f94d68f428e96a96297d483bb6a88e"
+        },
+        "12-2656-1504-2672-1520.jpg": {
+          "bytes": 3368481,
+          "sha256": "913b50f39b5f3f3201e68dad4af6be4e48503c0c321140891f4874c382b96581"
+        },
+        "12-2656-1520-2672-1532.jpg": {
+          "bytes": 1394655,
+          "sha256": "7993e169eacbb167962ec1753faa6e5edbf427dd5919774d19ede6adcba4bb8d"
+        },
+        "12-2672-1448-2688-1456.jpg": {
+          "bytes": 1992311,
+          "sha256": "7b260edce84c400006df9f35c220bcc5880c0ab74e6d12a1a46a841bb912ec2e"
+        },
+        "12-2672-1456-2688-1472.jpg": {
+          "bytes": 3883882,
+          "sha256": "8231220bfce79c178d90839167238d799677926ff035a49c123b3f93813c6c22"
+        },
+        "12-2672-1472-2688-1488.jpg": {
+          "bytes": 3837025,
+          "sha256": "df0617101a79cb6a84d8265855a967743a93d0ff3a3bd7bb611272bd593833e4"
+        },
+        "12-2672-1488-2688-1504.jpg": {
+          "bytes": 3421267,
+          "sha256": "6c6420c41da91b96109462973b7219d468894a414c2ee5067c16d4d2699aef78"
+        },
+        "12-2672-1504-2688-1520.jpg": {
+          "bytes": 2625772,
+          "sha256": "edb18bf3363536b53dc8a29c92f9f476da63989ea559b0e93cd3eda3182f8b68"
+        },
+        "12-2672-1520-2688-1532.jpg": {
+          "bytes": 1529777,
+          "sha256": "687088607fa648ec042508eea3812a64a314e432546f7bca4d7125e6d040ea17"
+        },
+        "12-2688-1448-2694-1456.jpg": {
+          "bytes": 621171,
+          "sha256": "6dcfb33a7159cca0bc79f66cb7c5242bc6be5482917fad354cef16a26889c38e"
+        },
+        "12-2688-1456-2694-1472.jpg": {
+          "bytes": 1528896,
+          "sha256": "505ebbf5b6023e7c9aa893c2fd79ac4e153cb076fe0fd0a8d3b369acb1f87201"
+        },
+        "12-2688-1472-2694-1488.jpg": {
+          "bytes": 1524651,
+          "sha256": "e5f864ff40cc83248fa1489fb010c30ad5df8912b7cc810d470047fd6ad3b623"
+        },
+        "12-2688-1488-2694-1504.jpg": {
+          "bytes": 1291696,
+          "sha256": "25fa37ea80b36460e8c3ba6f001ae1ab2f56746ecfbaa8c787828ce6a652e4aa"
+        },
+        "12-2688-1504-2694-1520.jpg": {
+          "bytes": 687833,
+          "sha256": "54d8b57e6be1fee24e6cf745406111da9f1f07c0b8b2b8b13cbc839fb2631041"
+        },
+        "12-2688-1520-2694-1532.jpg": {
+          "bytes": 283287,
+          "sha256": "93ba6ad303855564cc2fa42f567f18787d8bdbf618ef41f4979bd0ded786a2f4"
+        },
+        "13-5256-2964-5261-2968.jpg": {
+          "bytes": 289971,
+          "sha256": "62087512a2edf1d1a4a7eca0e8ac041f3ffd3dc3ae0e3016b8b8be6e959153ad"
+        },
+        "13-5267-2965-5280-2973.jpg": {
+          "bytes": 1446393,
+          "sha256": "bec75b15bbef6ff2992004db96ad7f76a0a4af56200efa0d77658574eb71e5b0"
+        },
+        "13-5272-2990-5277-2992.jpg": {
+          "bytes": 140589,
+          "sha256": "7924fe4ec67f170f254a173be34c3185e956cbdf99cfbf706f3fa28e81a6ec9f"
+        },
+        "13-5272-2992-5277-2995.jpg": {
+          "bytes": 163001,
+          "sha256": "5a73b56f7c0620fed4d3352224364d4ae3a6489488099b8089f81e440f0360b3"
+        },
+        "13-5280-2968-5284-2973.jpg": {
+          "bytes": 279289,
+          "sha256": "efb9b706e30d9e3f7f65125dbd022f43cbe258c571e7e68004387c19f29b1031"
+        },
+        "13-5303-2975-5308-2976.jpg": {
+          "bytes": 63460,
+          "sha256": "fb8d4e6d61a90ec75ee6ad11650c84d3c1219b617b4c5217d164aebdbfb45d0a"
+        },
+        "13-5303-2976-5312-2992.jpg": {
+          "bytes": 1728145,
+          "sha256": "da0daf8b5e8c1e75729dfd7ad3dd8b9e3841c3a61bde51c767c2cbd17b1ca7bd"
+        },
+        "13-5309-2992-5312-2995.jpg": {
+          "bytes": 109523,
+          "sha256": "fab93ce5a72f88cce2f9d2bee1e3f2c0451aae7ff4486cd5baed3b76077367de"
+        },
+        "13-5312-2989-5328-2992.jpg": {
+          "bytes": 630918,
+          "sha256": "ff0f39ec3d35e6fddb8fcff02706a537e6fdbb2ea6381753cb294d79339e1cdd"
+        },
+        "13-5312-2992-5328-2999.jpg": {
+          "bytes": 1460965,
+          "sha256": "19bece242babe3b083f26fd2189ae3ec4120907fa78e1e9a4e312cb6d549f785"
+        },
+        "13-5328-2989-5329-2992.jpg": {
+          "bytes": 42799,
+          "sha256": "cfbbeaa1b08c0444e80ffd89a68e4ffbd21fc3ababc137bd8c65df3f04b4eb5f"
+        },
+        "13-5328-2992-5330-2999.jpg": {
+          "bytes": 183072,
+          "sha256": "fea75a3bce757149494bccd6795614550ca2a2da5f049038d67f57648416ea92"
+        },
+        "14-10513-5928-10521-5936.jpg": {
+          "bytes": 10390067,
+          "sha256": "d587c14e4c8a4754f0ca5c5fbbe21789bf3c3a8c0de62e5cb48b0bdf93ce3a58"
+        },
+        "14-10535-5930-10543-5936.jpg": {
+          "bytes": 7760395,
+          "sha256": "9eec2bccceae522b5fff5be7fd2c24d1b869b1b27bcb232f9b0186d9047cda79"
+        },
+        "14-10535-5936-10543-5938.jpg": {
+          "bytes": 2560327,
+          "sha256": "2e66332cee4a45c8eeff1040db122f8116dcc2e16d33f962864d55d532b37d85"
+        },
+        "14-10545-5981-10553-5984.jpg": {
+          "bytes": 3582139,
+          "sha256": "11c2f6e9867978451d48cc727859f47611c95a52688f278ae8f3dbb44c048b81"
+        },
+        "14-10545-5984-10553-5989.jpg": {
+          "bytes": 236487,
+          "sha256": "b5d0e966a72385f4d78f209b844b26a81c31618dba87a08ad803629689f07e9a"
+        },
+        "14-10555-5937-10560-5946.jpg": {
+          "bytes": 6759817,
+          "sha256": "08b9380402ee3300253a6309992d60359185617c4bac19783c345df3872508a8"
+        },
+        "14-10560-5937-10567-5946.jpg": {
+          "bytes": 9874727,
+          "sha256": "f8e4d15e7ef58506e63778abf4396fc20945dc40c3c538aa9d1cc4967d9cb386"
+        },
+        "14-10607-5951-10608-5952.jpg": {
+          "bytes": 7479,
+          "sha256": "662ed580eddf907b3d4c2be42eeeeef6f8c64b7c95282d9ff5568929a2ade933"
+        },
+        "14-10607-5952-10608-5959.jpg": {
+          "bytes": 52788,
+          "sha256": "07a28c0a04d72094073942a12844a296173cb90e63c0328c92c17b4cee9ff59c"
+        },
+        "14-10608-5951-10615-5952.jpg": {
+          "bytes": 1023013,
+          "sha256": "939205e48ba6dc542800bf50932db8a0ad40e47f67774804cb67f362169c3c15"
+        },
+        "14-10608-5952-10621-5961.jpg": {
+          "bytes": 16952153,
+          "sha256": "e66f3da789544b1b153c37d9068005edb074094b23336f8cf45648434a601ae4"
+        },
+        "14-10618-5982-10624-5984.jpg": {
+          "bytes": 1762355,
+          "sha256": "406f7f1adf24290a36df1969ac9f6d7c705cd5b7d8f451d4f15af5b238018988"
+        },
+        "14-10618-5984-10624-5990.jpg": {
+          "bytes": 5371687,
+          "sha256": "15c147f1bf702f218ba82f70088d5ff013a2faea59bbc7e5e549952c067dfaef"
+        },
+        "14-10624-5982-10626-5984.jpg": {
+          "bytes": 598573,
+          "sha256": "f6e694751c48a8e4be6d7e0b4418687e02a7d6771c40e27aa9b66288f447fed2"
+        },
+        "14-10624-5984-10626-5990.jpg": {
+          "bytes": 1791929,
+          "sha256": "2b312826b8db6ebaf0b3ec77feabc6e793496c3734bc70b227d59c7616f60ad6"
+        },
+        "14-10649-5979-10656-5984.jpg": {
+          "bytes": 5486368,
+          "sha256": "9715b04aca8afd50bb15bb85adaa3ebc994e17868594578f9172cc04d20cd416"
+        },
+        "14-10649-5984-10656-5998.jpg": {
+          "bytes": 14887100,
+          "sha256": "d704b95aea3f9efd91d583e8ea15844033fce195f760d7bbe5dd814903b33501"
+        },
+        "14-10656-5979-10657-5984.jpg": {
+          "bytes": 762191,
+          "sha256": "b0493be17e248ceead199aee421c5b4bcff56c4894379963eb219c5ea2cb6491"
+        },
+        "14-10656-5984-10660-5998.jpg": {
+          "bytes": 8318662,
+          "sha256": "2dab7e543684613eb3f9c029dad37631991b9cb984ecb77f13866b90d2db59ff"
+        },
+        "6-40-22-43-24.jpg": {
+          "bytes": 100706,
+          "sha256": "4ded8c7dad49c2b12f9ed76e70fa3abd401e3e5ed0775cdb8538aa90d83e382d"
+        },
+        "7-81-45-85-48.jpg": {
+          "bytes": 162083,
+          "sha256": "4fae97d143c9d2b7661b38655996245e84b00e07fcada2562a1ddf7a920596af"
+        },
+        "8-163-90-169-96.jpg": {
+          "bytes": 444797,
+          "sha256": "87eb60f1f585a0f7de6ed91f63f41f9399445b34c71ba9043e9c14c467c975b7"
+        },
+        "9-326-181-336-192.jpg": {
+          "bytes": 1186908,
+          "sha256": "3157593ce8744a9f56682c63cf838a98ee6885f0c1f802b7ac8eba3801659166"
+        },
+        "9-336-181-337-192.jpg": {
+          "bytes": 124957,
+          "sha256": "49539eb339e4bf728c1668cf46df50f181a900f61666ab7a50ded5a0b6c747c3"
+        }
+      },
+      "wms_layer": "s2cloudless_3857"
+    }
+  },
+  "region": "KZ-47",
+  "schema_version": 1,
+  "style": {
+    "hidden_by_default": [
+      "satellite-imagery"
+    ],
+    "missing_tile_handling": "hillshade, contours and satellite have sparse detail zooms: the PMTiles protocol handler must reject an absent tile with status 404 so MapLibre draws the parent tile",
+    "path": "apps/mobile/public/map/style-topo.json",
+    "sources": {
+      "base": {
+        "archive": "mangystau.pmtiles",
+        "layers": [
+          "landcover",
+          "landuse",
+          "water-fill",
+          "watercourses",
+          "region-boundary",
+          "footpaths-casing",
+          "footpaths",
+          "tracks-casing",
+          "tracks",
+          "roads-casing",
+          "roads",
+          "road-labels",
+          "place-labels"
+        ],
+        "type": "vector"
+      },
+      "contours": {
+        "archive": "mangystau-contours.pmtiles",
+        "layers": [
+          "contour-lines",
+          "contour-labels"
+        ],
+        "type": "vector"
+      },
+      "hillshade": {
+        "archive": "mangystau-hillshade.pmtiles",
+        "layers": [
+          "terrain-shade"
+        ],
+        "type": "raster"
+      },
+      "orientation": {
+        "archive": null,
+        "layers": [
+          "orientation-pois",
+          "orientation-poi-labels"
+        ],
+        "type": "geojson"
+      },
+      "satellite": {
+        "archive": "mangystau-satellite-2016.pmtiles",
+        "layers": [
+          "satellite-imagery"
+        ],
+        "type": "raster"
+      }
+    }
+  },
+  "total_bytes": 446557916
+}

@@ -1,0 +1,3 @@
+# Byte-exact files: SHA-256 values in data/manifests/geo.json must match any checkout.
+* -text
+*.gz binary

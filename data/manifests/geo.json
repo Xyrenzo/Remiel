@@ -1,0 +1,179 @@
+{
+  "assets": [
+    {
+      "bytes": 10752684,
+      "cachePath": "build/geo/mangystau.pmtiles",
+      "license": "ODbL-1.0 (Produced Work); basemap schema by Protomaps",
+      "path": "tiles/mangystau.pmtiles",
+      "sha256": "26e115262285e2a0ca2e3b1a22d760faf4f0b6f5ec12f31a34b8170d21460fdc",
+      "source": "pmtiles extract of https://build.protomaps.com/20261128.pmtiles, z0-14, KZ-47 polygon. © OpenStreetMap contributors",
+      "targets": [
+        "tiles"
+      ]
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright) | Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved | Deployment reports cited in reported_coverage.json",
+  "coverage": {
+    "confidence": "low",
+    "graph_attribution": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright) | Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved | Deployment reports cited in reported_coverage.json",
+    "layers": {
+      "coverage.geojson": {
+        "attribution": "© OpenStreetMap contributors (https://www.openstreetmap.org/copyright) | Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved | Deployment reports cited in reported_coverage.json",
+        "license": "https://opendatacommons.org/licenses/odbl/1-0/"
+      }
+    },
+    "method": "majority of edge length in the union of inferred footprints"
+  },
+  "data_date": "2026-11-27",
+  "files": {
+    "data/geo/cliffs.geojson": {
+      "bytes": 656648,
+      "sha256": "88e5f69bfebd49e0760e814a4219cf625f806249039b3d165f59b19d10bda0f9"
+    },
+    "data/geo/connectivity.json": {
+      "bytes": 1321,
+      "sha256": "a5cad64854a8f7dadfe4787f1e1f113fd3771718e04ece6a06f29cd1a69c7a15"
+    },
+    "data/geo/coverage.geojson": {
+      "bytes": 518033,
+      "sha256": "7dfbae6b9e50ef39bb143fde9a6996725a23c3beb321d6f7359311e13f702f15"
+    },
+    "data/geo/poi_fuel.geojson": {
+      "bytes": 52455,
+      "sha256": "90d5285e520c78f1adaf80137b0c10a1cf14f634f73f6592641909ce571b13e8"
+    },
+    "data/geo/poi_medical.geojson": {
+      "bytes": 55884,
+      "sha256": "ea9fbeef37130371d593defb54aa972a087d3fb8aa1dd0eac41b5730d96409ef"
+    },
+    "data/geo/poi_sacred.geojson": {
+      "bytes": 35872,
+      "sha256": "9f83f717b9b9bf514310816d4da71e8db1814932c477959ac9e72dfc77bcbf7c"
+    },
+    "data/geo/poi_settlements.geojson": {
+      "bytes": 109102,
+      "sha256": "5126515a85fd01eec12c6469054553d846a773287fb2f4f6c50c34d4e6bdfe6f"
+    },
+    "data/geo/poi_water.geojson": {
+      "bytes": 15825,
+      "sha256": "3f963bb3f5a2cf1f71e802f1be59df651db0c201c22d6257e5081e37f17a845b"
+    },
+    "data/geo/region.geojson": {
+      "bytes": 13417,
+      "sha256": "0fa2e73881e85bcb7ff8580624cb60bf752e2589865a04c801c74227f38ab0cf"
+    },
+    "data/geo/restricted.geojson": {
+      "bytes": 65036,
+      "sha256": "acbbde1e7d631b333924f100f0bf30adf488aab6fc9a0ff441219a7462e930e2"
+    },
+    "data/geo/roads.geojson.gz": {
+      "bytes": 4325876,
+      "sha256": "9794128c97dc3df07f93da384ff301a1680a2ff43ee9cb21b5b789adcf99dd15"
+    },
+    "data/geo/sor.geojson": {
+      "bytes": 123972,
+      "sha256": "a3b2f36f53b48f9915e623900971d5c1e4379948b9c744a95f227ae5ecdb3172"
+    },
+    "data/geo/turn_restrictions.json": {
+      "bytes": 35586,
+      "sha256": "3d138d057141f6f75a5d90bd45e14a4cbd281e0d5e94ffc51927ccc2777a9a40"
+    }
+  },
+  "graph": {
+    "bytes": 66533552,
+    "directed_edges": 121591,
+    "nodes": 43433,
+    "packed": "data/geo/roads.geojson.gz",
+    "sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+    "unpacked": "data/geo/roads.geojson"
+  },
+  "inputs": {
+    "coverage_dem": {
+      "attribution": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "gdal": "3.12.2",
+      "license": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "missing_tiles": [],
+      "rasterio": "1.5.2",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com",
+      "tiles": {
+        "Copernicus_DSM_COG_10_N41_00_E052_00_DEM.tif": {
+          "bytes": 8904352,
+          "sha256": "f314e0f8738ce1aa1b68a130acfe32fe5ab6265250a176efb07a17aefa2279ec"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E054_00_DEM.tif": {
+          "bytes": 29832673,
+          "sha256": "a4f6235ca19064d47aa5899e8888ac80bb599107b1dab94d8860caeb3370d93a"
+        },
+        "Copernicus_DSM_COG_10_N41_00_E055_00_DEM.tif": {
+          "bytes": 40725113,
+          "sha256": "9658de60a6025dc3b301aa26491c84f9b091a233f3c9d0c15801e4be0850944e"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E050_00_DEM.tif": {
+          "bytes": 374917,
+          "sha256": "556b66178e5136df7a11523b94f4680c3deed96a4483e38b6f04c6306c97dbdb"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E051_00_DEM.tif": {
+          "bytes": 33896764,
+          "sha256": "8ab4bfd35141ba453693419a0f846915e428875cbf959062693a8947a23b9689"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E052_00_DEM.tif": {
+          "bytes": 41201692,
+          "sha256": "403dec5a7767fc2791dd64d7d2c6f694a74d1ebdb43809f9897ce8cc1eb8e74a"
+        },
+        "Copernicus_DSM_COG_10_N43_00_E053_00_DEM.tif": {
+          "bytes": 42778842,
+          "sha256": "8beba5ff66c9493ae843ece7a1a38093ffce0b0f33591a5e84f54fbe24c8e778"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E051_00_DEM.tif": {
+          "bytes": 42026406,
+          "sha256": "762c7c9d2f0e6757dacea5f09d5ddf54955a73e884c891a7bb32efb40825d2c5"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E052_00_DEM.tif": {
+          "bytes": 46869286,
+          "sha256": "134767dcf2c4f9f2c5fabcf0611981006f2d0fdde678a6d1acc4d1f3c37e5226"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E053_00_DEM.tif": {
+          "bytes": 35134327,
+          "sha256": "a1655b93690f4f95174d86f8eb2f888b13f002575fef48a5fe46775fadc95e55"
+        },
+        "Copernicus_DSM_COG_10_N44_00_E054_00_DEM.tif": {
+          "bytes": 40151040,
+          "sha256": "184d320c3b9be53687508d2ea274c51cdfd12f0c8e4df04a8dc73f40fde19246"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E053_00_DEM.tif": {
+          "bytes": 33632008,
+          "sha256": "7fda0fd14cd6420626c34e6dd1160e15754b8676069c19e1fbd03c1654617756"
+        },
+        "Copernicus_DSM_COG_10_N45_00_E055_00_DEM.tif": {
+          "bytes": 44693754,
+          "sha256": "38809bb92f99d730990d2d3798f2de738aabb2dd842dbc19ac1fdc80c0d9ec5f"
+        }
+      }
+    },
+    "pbf": {
+      "bytes": 227403953,
+      "sha256": "c44d962812f684e0d23af6fe64ce9e7b448741aa42bb9f91e12b68c57eb50d2f",
+      "snapshot_at": "2026-11-27T21:21:21Z",
+      "url": "https://download.geofabrik.de/asia/kazakhstan/kazakhstan-261127.osm.pbf"
+    },
+    "reported_coverage": {
+      "bytes": 38680,
+      "geolocated": 36,
+      "path": "data/geo/sources/reported_coverage.json",
+      "reports": 37,
+      "sha256": "7544d5ea8701a93ca2b6598640abec304d16b110285b300678192774128523f1",
+      "unresolved": 1
+    },
+    "restricted_rules.json": {
+      "bytes": 337,
+      "sha256": "6fc31443eab6868cd08457a158557dde6b1bd39b200334c4fb255619f93520b1"
+    }
+  },
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "region": {
+    "iso3166_2": "KZ-47",
+    "osm_relation": 215686
+  },
+  "schema_version": 1,
+  "snapshot_at": "2026-11-27T21:21:21Z"
+}
