@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/answer.schema.json",
+  "title": "Answer output — one line of answers.jsonl per input qid (ТЗ L189–L190, L135)",
+  "type": "object",
+  "required": ["qid", "answer", "citations", "abstained", "lang", "missing", "warnings"],
+  "properties": {
+    "qid": { "type": "string" },
+    "answer": { "type": "string" },
+    "citations": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/Citation" } },
+    "abstained": { "description": "true only for a full refusal (L135)", "type": "boolean" },
+    "lang": { "$ref": "common.schema.json#/$defs/Lang" },
+    "missing": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/Warning" } }
+  },
+  "additionalProperties": false
+}

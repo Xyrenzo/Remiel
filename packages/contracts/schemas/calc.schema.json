@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/calc.schema.json",
+  "title": "Calc record — one line of <out>.calc.jsonl (ТЗ L135 «ссылка должна открываться»; DEF-15)",
+  "type": "object",
+  "required": ["ref", "owner_id", "part", "title", "values"],
+  "properties": {
+    "ref": { "$ref": "common.schema.json#/$defs/CalcCitation" },
+    "owner_id": { "type": "string" },
+    "part": { "type": "string" },
+    "title": {
+      "type": "object",
+      "required": ["kk", "ru", "en"],
+      "properties": { "kk": { "type": "string" }, "ru": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "values": { "type": "object" },
+    "exact": { "type": "object" },
+    "inputs": { "type": "object" },
+    "method": { "type": "string" }
+  },
+  "additionalProperties": false
+}

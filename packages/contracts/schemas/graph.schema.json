@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/graph.schema.json",
+  "title": "Road graph — geo/roads.geojson (ТЗ L144–L145), replaceable via --graph (L154)",
+  "description": "GeoJSON FeatureCollection of directed edges (LineString) and optional node Points. Missing boolean flag → false + warning (DEF-07). Synonyms: see competition.ts RawEdgeProperties.",
+  "type": "object",
+  "required": ["type", "features"],
+  "properties": {
+    "type": { "const": "FeatureCollection" },
+    "features": { "type": "array", "items": { "anyOf": [{ "$ref": "#/$defs/EdgeFeature" }, { "$ref": "#/$defs/NodeFeature" }] } }
+  },
+  "$defs": {
+    "EdgeFeature": {
+      "type": "object",
+      "required": ["type", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "id": { "$ref": "common.schema.json#/$defs/Id" },
+        "geometry": {
+          "anyOf": [
+            { "type": "null" },
+            { "type": "object", "properties": { "type": { "enum": ["LineString", "MultiLineString"] } } }
+          ]
+        },
+        "properties": {
+          "type": "object",
+          "required": ["from", "to", "length_km", "surface"],
+          "properties": {
+            "id": { "$ref": "common.schema.json#/$defs/Id" },
+            "from": { "$ref": "common.schema.json#/$defs/Id" },
+            "to": { "$ref": "common.schema.json#/$defs/Id" },
+            "length_km": { "$ref": "common.schema.json#/$defs/Decimal" },
+            "surface": { "description": "asphalt 60 / gravel 40 / dirt 30 / offroad 15 km/h (L58–L67)", "type": "string" },
+            "offroad": { "type": "boolean" },
+            "requires_4wd": { "type": "boolean" },
+            "no_coverage": { "type": "boolean" },
+            "sor": { "type": "boolean" },
+            "open_terrain": { "type": "boolean" },
+            "restricted": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "NodeFeature": {
+      "type": "object",
+      "required": ["type", "geometry", "properties"],
+      "properties": {
+        "type": { "const": "Feature" },
+        "geometry": {
+          "type": "object",
+          "required": ["type", "coordinates"],
+          "properties": { "type": { "const": "Point" }, "coordinates": { "$ref": "common.schema.json#/$defs/LonLat" } }
+        },
+        "properties": {
+          "type": "object",
+          "properties": {
+            "id": { "$ref": "common.schema.json#/$defs/Id" },
+            "node": { "$ref": "common.schema.json#/$defs/Id" },
+            "type": { "type": "string" },
+            "name": { "type": "string" },
+            "place_id": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

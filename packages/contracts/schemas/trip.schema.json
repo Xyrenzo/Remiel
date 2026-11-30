@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/trip.schema.json",
+  "title": "Trip input record — one line of trips_*.jsonl (ТЗ §5 L148–L149, example L167–L173)",
+  "description": "Canonical form. The reader is tolerant (synonyms listed in packages/contracts/src/competition.ts); unknown keys are allowed and reported in warnings. Mandatory-value policy: ADR-005 (literal insufficient_data).",
+  "type": "object",
+  "required": ["trip_id", "days", "vehicle", "vehicles", "people", "water_l", "weather"],
+  "properties": {
+    "trip_id": { "$ref": "common.schema.json#/$defs/Id" },
+    "days": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/Day" } },
+    "vehicle": {
+      "description": "ТЗ L149 «машина (привод, запас хода, доля топлива)», L171",
+      "type": "object",
+      "required": ["drive", "full_range_km", "fuel_fraction"],
+      "properties": {
+        "drive": { "description": "4WD/AWD/4x4 = all-wheel (DEF-11); 2WD/FWD/RWD = not", "type": "string" },
+        "full_range_km": { "$ref": "common.schema.json#/$defs/Decimal" },
+        "fuel_fraction": { "description": "share of a full tank at start, 0..1 (L72)", "$ref": "common.schema.json#/$defs/Decimal" }
+      }
+    },
+    "vehicles": { "description": "number of vehicles (L149)", "type": "integer", "minimum": 1 },
+    "people": { "description": "number of people (L149)", "type": "integer", "minimum": 1 },
+    "water_l": { "description": "total water, litres (L73, L172)", "$ref": "common.schema.json#/$defs/Decimal" },
+    "weather": { "$ref": "#/$defs/Weather" },
+    "points": { "type": "array", "items": { "$ref": "#/$defs/Point" } },
+    "point_types": { "description": "map node → type (alternative to points)", "type": "object", "additionalProperties": { "type": "string" } },
+    "parkings": { "type": "array", "items": { "$ref": "#/$defs/Parking" } },
+    "fuel_stations": {
+      "description": "Available fuel stations by scenario (L72). Absent = none (T-001 «Заправок нет»).",
+      "type": "array",
+      "items": {
+        "anyOf": [
+          { "$ref": "common.schema.json#/$defs/Id" },
+          {
+            "type": "object",
+            "required": ["node"],
+            "properties": {
+              "node": { "$ref": "common.schema.json#/$defs/Id" },
+              "name": { "type": "string" },
+              "place_id": { "type": "string" },
+              "available": { "type": "boolean" }
+            }
+          }
+        ]
+      }
+    },
+    "permit_zones": {
+      "description": "Zones requiring a permit (L99, L149)",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/Id" },
+          "name": { "type": "string" },
+          "place_id": { "type": "string" },
+          "edges": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/Id" } },
+          "nodes": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/Id" } },
+          "segments": { "type": "array", "items": { "type": "string" } },
+          "polygon": { "type": "object", "required": ["type", "coordinates"] }
+        }
+      }
+    },
+    "sacred_points": {
+      "description": "Sacred points (L101, L149); rules from kb:place:<place_id>#rules",
+      "type": "array",
+      "items": {
+        "anyOf": [
+          { "$ref": "common.schema.json#/$defs/Id" },
+          {
+            "type": "object",
+            "required": ["node"],
+            "properties": {
+              "node": { "$ref": "common.schema.json#/$defs/Id" },
+              "place_id": { "type": "string" },
+              "name": { "type": "string" }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "Day": {
+      "type": "object",
+      "required": ["nodes", "start_at", "stops"],
+      "properties": {
+        "day": { "type": "integer", "minimum": 1 },
+        "nodes": {
+          "description": "mandatory points in order (L57)",
+          "type": "array",
+          "minItems": 1,
+          "items": { "anyOf": [{ "$ref": "common.schema.json#/$defs/Id" }, { "$ref": "#/$defs/Point" }] }
+        },
+        "start_at": { "$ref": "common.schema.json#/$defs/IsoDateTime" },
+        "stops": { "description": "explicit [] = no stops (a value, not missing)", "type": "array", "items": { "$ref": "#/$defs/Stop" } },
+        "night_windows": {
+          "description": "optional (L149); used instead of astronomy when present (L69)",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["node", "sunset_at", "next_sunrise_at"],
+            "properties": {
+              "node": { "$ref": "common.schema.json#/$defs/Id" },
+              "sunset_at": { "$ref": "common.schema.json#/$defs/IsoDateTime" },
+              "next_sunrise_at": { "$ref": "common.schema.json#/$defs/IsoDateTime" }
+            }
+          }
+        },
+        "points": { "type": "array", "items": { "$ref": "#/$defs/Point" } },
+        "point_types": { "type": "object", "additionalProperties": { "type": "string" } },
+        "parkings": { "type": "array", "items": { "$ref": "#/$defs/Parking" } },
+        "weather": { "$ref": "#/$defs/WeatherValues" }
+      }
+    },
+    "Stop": {
+      "description": "dwell at a node of the day path (L69); duration in minutes",
+      "anyOf": [
+        { "$ref": "common.schema.json#/$defs/Id" },
+        {
+          "type": "object",
+          "required": ["node"],
+          "properties": {
+            "node": { "$ref": "common.schema.json#/$defs/Id" },
+            "duration_min": { "$ref": "common.schema.json#/$defs/Decimal" },
+            "day": { "type": "integer", "minimum": 1 }
+          }
+        }
+      ]
+    },
+    "Point": {
+      "type": "object",
+      "required": ["node"],
+      "properties": {
+        "node": { "$ref": "common.schema.json#/$defs/Id" },
+        "type": { "description": "start|finish|waypoint|settlement|overnight|camp|sacred|fuel|sight (+ synonyms)", "type": "string" },
+        "name": { "type": "string" },
+        "place_id": { "type": "string" },
+        "coordinates": { "$ref": "common.schema.json#/$defs/LonLat" }
+      }
+    },
+    "Parking": {
+      "description": "parking / camp / overnight with coordinates and distance to cliff (L149, L97)",
+      "type": "object",
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/Id" },
+        "node": { "$ref": "common.schema.json#/$defs/Id" },
+        "day": { "type": "integer", "minimum": 1 },
+        "kind": { "enum": ["parking", "camp", "overnight"] },
+        "coordinates": { "$ref": "common.schema.json#/$defs/LonLat" },
+        "cliff_distance_m": { "$ref": "common.schema.json#/$defs/Decimal" }
+      }
+    },
+    "WeatherNumbers": {
+      "type": "object",
+      "properties": {
+        "temp_c": { "$ref": "common.schema.json#/$defs/Decimal" },
+        "gust_m_s": { "$ref": "common.schema.json#/$defs/Decimal" },
+        "rain_72h_mm": { "$ref": "common.schema.json#/$defs/Decimal" }
+      }
+    },
+    "WeatherValues": {
+      "allOf": [{ "$ref": "#/$defs/WeatherNumbers" }],
+      "type": "object",
+      "properties": { "segments": { "type": "array", "items": { "$ref": "#/$defs/WeatherOverride" } } }
+    },
+    "WeatherOverride": {
+      "description": "per segment (`A-C` or from+to) or per edge",
+      "allOf": [{ "$ref": "#/$defs/WeatherNumbers" }],
+      "type": "object",
+      "properties": {
+        "segment": { "type": "string" },
+        "from": { "$ref": "common.schema.json#/$defs/Id" },
+        "to": { "$ref": "common.schema.json#/$defs/Id" },
+        "edge": { "$ref": "common.schema.json#/$defs/Id" }
+      }
+    },
+    "Weather": {
+      "description": "DEF-12: lookup edge → segment → day → trip. Object for the whole trip (L173), array of days, or {days, segments}.",
+      "anyOf": [
+        {
+          "allOf": [{ "$ref": "#/$defs/WeatherNumbers" }],
+          "type": "object",
+          "properties": {
+            "days": {
+              "type": "array",
+              "items": { "allOf": [{ "$ref": "#/$defs/WeatherValues" }], "required": ["day"], "properties": { "day": { "type": "integer" } } }
+            },
+            "segments": { "type": "array", "items": { "$ref": "#/$defs/WeatherOverride" } }
+          }
+        },
+        {
+          "type": "array",
+          "items": { "allOf": [{ "$ref": "#/$defs/WeatherValues" }], "properties": { "day": { "type": "integer" } } }
+        }
+      ]
+    }
+  }
+}

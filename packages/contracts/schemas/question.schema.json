@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/question.schema.json",
+  "title": "Question — one line of qa_*.jsonl (ТЗ L150–L151, example L187–L188)",
+  "type": "object",
+  "required": ["qid", "question"],
+  "properties": {
+    "qid": { "$ref": "common.schema.json#/$defs/Id" },
+    "lang": { "description": "priority over auto-detection (L118)", "$ref": "common.schema.json#/$defs/Lang" },
+    "question": { "type": "string" },
+    "context": {
+      "type": "object",
+      "properties": {
+        "trip_id": { "$ref": "common.schema.json#/$defs/Id" },
+        "node": { "description": "current location as graph node (L118)", "$ref": "common.schema.json#/$defs/Id" },
+        "target": { "$ref": "common.schema.json#/$defs/Id" },
+        "now": { "$ref": "common.schema.json#/$defs/IsoDateTime" },
+        "fuel_fraction": { "$ref": "common.schema.json#/$defs/Decimal" },
+        "range_km": { "$ref": "common.schema.json#/$defs/Decimal" }
+      }
+    }
+  }
+}

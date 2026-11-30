@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/common.schema.json",
+  "title": "Remiel common definitions (ТЗ §5)",
+  "$defs": {
+    "IsoDateTime": {
+      "description": "ISO-8601 instant with offset; ТЗ L139 «время со смещением UTC+5», e.g. 2026-11-28T14:00:00+05:00",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?(Z|[+-]\\d{2}:?\\d{2})$"
+    },
+    "Id": { "description": "ID; numbers are converted with String(x) (ADR-003)", "type": ["string", "integer"] },
+    "LonLat": {
+      "description": "GeoJSON position [longitude, latitude] (ТЗ L139)",
+      "type": "array",
+      "prefixItems": [
+        { "type": "number", "minimum": -180, "maximum": 180 },
+        { "type": "number", "minimum": -90, "maximum": 90 }
+      ],
+      "minItems": 2,
+      "maxItems": 3
+    },
+    "Decimal": { "description": "number or decimal string; treated as an exact decimal (ADR-004)", "type": ["number", "string"] },
+    "Lang": { "enum": ["kk", "ru", "en"] },
+    "FactorCode": {
+      "description": "ТЗ §4.5 L77–L102",
+      "enum": [
+        "fuel_gap", "no_coverage_long", "sor_wet", "after_sunset", "heat_water", "single_vehicle_offroad",
+        "vehicle_mismatch", "long_drive", "wind_dust", "cliff_camp", "permit_required", "sacred_site_rules"
+      ]
+    },
+    "RiskLevel": { "description": "ТЗ §4.6 + L75", "enum": ["red", "yellow", "green", "insufficient_data"] },
+    "KbCitation": { "type": "string", "pattern": "^kb:place:[^#\\s]+#[^#\\s]+$" },
+    "CalcCitation": { "type": "string", "pattern": "^calc:[^#\\s]+#[^\\s]+$" },
+    "Citation": { "anyOf": [{ "$ref": "#/$defs/KbCitation" }, { "$ref": "#/$defs/CalcCitation" }] },
+    "Warning": {
+      "type": "object",
+      "required": ["code", "message"],
+      "properties": { "code": { "type": "string" }, "path": { "type": "string" }, "message": { "type": "string" } },
+      "additionalProperties": false
+    }
+  }
+}

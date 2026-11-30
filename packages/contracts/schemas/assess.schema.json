@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remiel.local/schemas/assess.schema.json",
+  "title": "Assess output — one line of assess.jsonl per input trip ID (ТЗ L174–L185, L114, L75)",
+  "type": "object",
+  "required": ["trip_id", "risk", "segments", "factors", "mitigations", "summary_ru", "summary_kk", "summary_en", "missing_fields", "warnings", "calc_ref"],
+  "properties": {
+    "trip_id": { "type": "string" },
+    "risk": { "$ref": "common.schema.json#/$defs/RiskLevel" },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "distance_km", "drive_min"],
+        "properties": {
+          "id": { "description": "<from>-<to> of consecutive mandatory points (DEF-13)", "type": "string" },
+          "distance_km": { "description": "rounded to 0.1 km (L75)", "type": "number" },
+          "drive_min": { "description": "rounded to 1 min (L75)", "type": "integer" },
+          "day": { "type": "integer" },
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "edges": { "type": "array", "items": { "type": "string" } },
+          "arrive_at": { "$ref": "common.schema.json#/$defs/IsoDateTime" }
+        }
+      }
+    },
+    "factors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "segment", "day", "evidence"],
+        "properties": {
+          "code": { "$ref": "common.schema.json#/$defs/FactorCode" },
+          "segment": { "description": "location ID: segment, edge, interval, point, parking, zone or day-<n> (L114, DEF-08)", "type": "string" },
+          "day": { "type": "integer", "minimum": 1 },
+          "evidence": { "type": "object" },
+          "location_kind": { "enum": ["segment", "edge", "interval", "point", "parking", "zone", "day"] }
+        }
+      }
+    },
+    "mitigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code"],
+        "properties": {
+          "code": { "type": "string" },
+          "parameter": {},
+          "segment": { "type": "string" },
+          "factors": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/FactorCode" } },
+          "text_ru": { "type": "string" },
+          "text_kk": { "type": "string" },
+          "text_en": { "type": "string" }
+        }
+      }
+    },
+    "summary_ru": { "type": "string" },
+    "summary_kk": { "type": "string" },
+    "summary_en": { "type": "string" },
+    "missing_fields": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/Warning" } },
+    "calc_ref": { "anyOf": [{ "type": "null" }, { "$ref": "common.schema.json#/$defs/CalcCitation" }] }
+  },
+  "additionalProperties": false
+}
