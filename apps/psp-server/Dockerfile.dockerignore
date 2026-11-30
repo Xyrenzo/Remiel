@@ -1,0 +1,10 @@
+**
+!packages/contracts/package.json
+!packages/contracts/src
+!packages/core/package.json
+!packages/core/src
+!apps/psp-server/package.json
+!apps/psp-server/src
+!apps/psp-server/public
+**/*.test.ts
+**/test-support

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Диспетчерская Remiel</title>
+  <link rel="stylesheet" href="/dispatcher/dispatcher.css">
+  <script type="module" src="/dispatcher/dispatcher.js"></script>
+</head>
+<body>
+  <header>
+    <div class="frame">
+      <h1>Диспетчерская Remiel</h1>
+      <p>Симулятор тревог и уведомлений тестовых контактов</p>
+    </div>
+  </header>
+  <main class="frame">
+    <form id="login">
+      <label for="token">Токен оператора</label>
+      <div class="controls">
+        <input id="token" type="password" autocomplete="off" required spellcheck="false" aria-describedby="status">
+        <button type="submit">Открыть журнал</button>
+      </div>
+    </form>
+    <p id="status" role="status" aria-live="polite">Введите токен, чтобы увидеть тревоги.</p>
+    <section id="dashboard" hidden>
+      <div class="section-head">
+        <h2>Тревоги</h2>
+        <button id="logout" type="button" class="secondary">Выйти</button>
+      </div>
+      <div id="alerts"></div>
+      <h2>Доставки в симуляторе</h2>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Время</th><th>Тревога</th><th>Получатель</th><th>Событие</th></tr></thead>
+          <tbody id="deliveries"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

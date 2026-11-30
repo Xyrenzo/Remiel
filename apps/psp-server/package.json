@@ -1,0 +1,19 @@
+{
+  "name": "@remiel/psp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/main.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@remiel/contracts": "0.1.0",
+    "@remiel/core": "0.1.0"
+  },
+  "devDependencies": {
+    "@remiel/predict": "0.1.0"
+  }
+}

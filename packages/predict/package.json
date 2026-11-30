@@ -1,0 +1,28 @@
+{
+  "name": "@remiel/predict",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eta": "./eta/index.ts",
+    "./network": "./network/index.ts",
+    "./location": "./location/index.ts",
+    "./psp-agent": "./psp-agent/index.ts",
+    "./psp-client": "./psp-client/index.ts",
+    "./psp-client/sqlite": "./psp-client/sqlite.ts"
+  },
+  "scripts": {
+    "build:agent": "esbuild psp-agent/index.ts --bundle --format=iife --global-name=RemielPspAgent --target=es2020 --outfile=dist/psp-agent.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"**/*.test.ts\" \"**/*.test.mjs\""
+  },
+  "dependencies": {
+    "@remiel/contracts": "0.1.0",
+    "@remiel/core": "0.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "quickjs-emscripten": "^0.32.0",
+    "fast-check": "^4.11.0"
+  }
+}
