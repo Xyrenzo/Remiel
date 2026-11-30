@@ -98,6 +98,7 @@ export const S3: React.FC<SceneProps> = ({ s, recs }) => {
         <AbsoluteFill style={{ opacity: flightO }}>
           <RouteFlight t={t} a={tB} b={tC + 0.2} />
           <Vignette strength={0.5} />
+          <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(14,20,22,0.62) 0%, rgba(14,20,22,0) 34%, rgba(14,20,22,0) 72%, rgba(14,20,22,0.5) 100%)' }} />
           <div style={{ position: 'absolute', right: 110, top: 96, fontFamily: FONT, color: C.stone, textAlign: 'right', opacity: ramp(t, tB + 0.8, tB + 1.5, ease) }}>
             <div style={{ fontSize: 76, fontWeight: 600, letterSpacing: '-0.02em' }}>{fmtKm(Math.min(route.distance_km, lerp(0, route.distance_km, ramp(t, tB + 0.8, tB + 3.0, ease))))} км</div>
             <div style={{ fontSize: 40, fontWeight: 460, color: C.ink2, marginTop: 4 }}>≈ {Math.floor(durMin / 60)} ч {durMin % 60} мин · Актау → Бозжыра</div>

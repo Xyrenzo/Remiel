@@ -16,7 +16,7 @@ const CARDS: { n: string; x: number; y: number; z: number; kind?: 'fuel' | 'q2' 
   { n: 'Тузбаир', x: -330, y: 330, z: -80 },
   { n: 'Караман-Ата', x: 520, y: -430, z: -160 },
   { n: 'Жыгылган', x: -560, y: 400, z: -200 },
-  { n: 'Айракты (Долина замков)', x: 560, y: 420, z: -60 },
+  { n: 'Айракты (Долина замков)', x: -640, y: -10, z: -60 },
 ];
 
 const Plane: React.FC<{ size?: number; color?: string }> = ({ size = 28, color = C.stone }) => (
