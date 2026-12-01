@@ -6,7 +6,7 @@
 
 | Материал | Где находится |
 |---|---|
-| Исходный код и сборка | Репозиторий, [Makefile](Makefile), [Dockerfile](Dockerfile) |
+| Исходный код и сборка | [Проверенный снимок исходников](https://github.com/Xyrenzo/Remiel/commit/c49fd0ed4c42578e90e403bf03b85658fceeea28), [Makefile](Makefile), [Dockerfile](Dockerfile) |
 | Входы и схемы | [Данные](data/), [схемы](packages/contracts/schemas/), [источники](docs/data_provenance.md) |
 | Результаты валидации | [Оценка поездок](tools/eval/results/assess_val.jsonl), [ответы](tools/eval/results/answers_val.jsonl), [сводки](tools/eval/results/review_2026-12-01/) |
 | Проверка данных человеком | [Подтверждение](data/trips_labels/manual_review.md) |
@@ -14,6 +14,8 @@
 | Список для презентации | [THIRD_PARTY.md](THIRD_PARTY.md#5-краткий-список-для-презентации) |
 
 Имена участников, контакты команды и подтверждение отправки на конкурсной платформе в материалах репозитория отсутствуют.
+
+Проверки прошли на Node.js 24 и Python. Рабочие пакеты прошли 432 теста, корневой набор — 63 теста, Chromium — 12 сценариев и Python — 19 тестов. Стандартный Docker-образ собрался и прошёл T-001, Q-001 и валидацию при отключённой сети, 4 CPU и 8 ГБ RAM. [Отчёт Docker](tools/eval/results/review_2026-12-01/val.docker-lexical.json)
 
 ## APK и офлайн-пакет
 
