@@ -8,7 +8,7 @@ import { layers as protomapsLayers, LIGHT } from "@protomaps/basemaps";
 import { Capacitor } from "@capacitor/core";
 import { FetchSource, FileSource, PMTiles, Protocol } from "pmtiles";
 import type { Language, Translate } from "../i18n/index.ts";
-import { OBSERVED_COLORS, overlayColors } from "../domain/map.ts";
+import { OBSERVED_COLORS, overlayColors, ZONE_PRIORITY_COLORS } from "../domain/map.ts";
 import type { ObservedSummary } from "../domain/observed.ts";
 import type { mapOverlays } from "../domain/map.ts";
 import { glyph, poiStyles } from "../domain/poi.ts";
@@ -135,9 +135,20 @@ function overlayLayers(language: Language): LayerSpecification[] {
       paint: { "line-color": poiStyles.permit.color, "line-width": 1.4, "line-dasharray": [4, 2], "line-opacity": 0.6 } },
     { id: "remiel-cliff", type: "line", source: "remiel-areas", filter: ["==", ["get", "cat"], "cliff"], minzoom: 8,
       paint: { "line-color": poiStyles.cliff.color, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 1.2, 14, 3.5], "line-dasharray": [1, 0.8] } },
-    { id: "remiel-zone-band", type: "line", source: "remiel-overlays",
-      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"]],
-      paint: { "line-color": overlayColors.predicted, "line-width": 16, "line-opacity": 0.3 } },
+    // Search zone by priority: they differ in width, dash and lightness as well as hue (dispatcher page too).
+    // Priority 3 thin and dashed, priority 2 amber with a white casing; priority 1 is drawn above the route below.
+    { id: "remiel-zone-p3", type: "line", source: "remiel-overlays",
+      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"], ["==", ["coalesce", ["get", "priority"], 3], 3]],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": ZONE_PRIORITY_COLORS[3], "line-width": ["interpolate", ["linear"], ["zoom"], 6, 1.2, 14, 2.6], "line-dasharray": [2, 1.6], "line-opacity": 0.85 } },
+    { id: "remiel-zone-p2-casing", type: "line", source: "remiel-overlays",
+      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"], ["==", ["get", "priority"], 2]],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 4.5, 14, 9] } },
+    { id: "remiel-zone-p2", type: "line", source: "remiel-overlays",
+      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"], ["==", ["get", "priority"], 2]],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": ZONE_PRIORITY_COLORS[2], "line-width": ["interpolate", ["linear"], ["zoom"], 6, 2.6, 14, 5.5] } },
     { id: "remiel-zone-fill", type: "fill", source: "remiel-overlays",
       filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "Polygon"]],
       paint: { "fill-color": overlayColors.predicted, "fill-opacity": 0.17 } },
@@ -153,8 +164,6 @@ function overlayLayers(language: Language): LayerSpecification[] {
     { id: "remiel-observed-silent", type: "line", source: "remiel-observed", filter: ["==", ["get", "state"], "no_signal"],
       paint: { "line-color": OBSERVED_COLORS.no_signal, "line-width": ["interpolate", ["linear"], ["zoom"], 6, 2.5, 14, 5],
         "line-offset": -4, "line-dasharray": [1.2, 1] } },
-    { id: "remiel-coverage", type: "line", source: "remiel-overlays", filter: ["==", ["get", "role"], "coverage"],
-      paint: { "line-color": overlayColors.coverage, "line-width": 3, "line-offset": -7, "line-dasharray": [1, 1.4] } },
     { id: "remiel-fuel", type: "line", source: "remiel-overlays", filter: ["==", ["get", "role"], "fuel"],
       paint: { "line-color": overlayColors.fuel, "line-width": 3, "line-offset": 7, "line-dasharray": [2, 1] } },
     { id: "remiel-pois", type: "symbol", source: "remiel-pois",
@@ -166,6 +175,14 @@ function overlayLayers(language: Language): LayerSpecification[] {
         "text-offset": [0, 1.3], "text-anchor": "top", "text-optional": true, "text-max-width": 9,
       },
       paint: { "text-color": "#1b1f1d", "text-halo-color": "#ffffff", "text-halo-width": 1.4 } },
+    { id: "remiel-zone-p1-casing", type: "line", source: "remiel-overlays",
+      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"], ["==", ["get", "priority"], 1]],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": "#ffffff", "line-width": ["interpolate", ["linear"], ["zoom"], 6, 8, 14, 15] } },
+    { id: "remiel-zone-p1", type: "line", source: "remiel-overlays",
+      filter: ["all", ["==", ["get", "role"], "predicted"], ["==", ["geometry-type"], "LineString"], ["==", ["get", "priority"], 1]],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": ZONE_PRIORITY_COLORS[1], "line-width": ["interpolate", ["linear"], ["zoom"], 6, 4.5, 14, 9] } },
     { id: "remiel-confirmed", type: "circle", source: "remiel-overlays", filter: ["==", ["get", "role"], "confirmed"],
       paint: { "circle-color": overlayColors.confirmed, "circle-radius": 8, "circle-stroke-color": "#fff", "circle-stroke-width": 3 } },
     { id: "remiel-ends", type: "circle", source: "remiel-ends",

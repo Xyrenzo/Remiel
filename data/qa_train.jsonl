@@ -43,15 +43,15 @@
 {"qid": "QA-kb-kenty-baba-description-en", "question": "What type of site is Kenty-Baba?", "lang": "en"}
 {"qid": "QA-kb-kenty-baba-description-kk", "question": "Кенті Баба қандай нысан?", "lang": "kk"}
 {"qid": "QA-kb-kenty-baba-description-ru", "question": "Кенти-Баба на карте это что?", "lang": "ru"}
-{"qid": "QA-kb-novoaleksandrovsky-fort-description-en", "question": "What remains of Novoaleksandrovsky Fort according to the map?"}
-{"qid": "QA-kb-novoaleksandrovsky-fort-description-kk", "question": "Жаңа Александровск бекінісінен картада не қалған?"}
-{"qid": "QA-kb-novoaleksandrovsky-fort-description-ru", "question": "Что отмечено на карте в урочище Кызылташ у Новоалександровского форта?"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-en", "question": "What remains of Novoaleksandrovsky Fort according to the map?", "lang": "en"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-kk", "question": "Жаңа Александровск бекінісінен картада не қалған?", "lang": "kk"}
+{"qid": "QA-kb-novoaleksandrovsky-fort-description-ru", "question": "Что отмечено на карте в урочище Кызылташ у Новоалександровского форта?", "lang": "ru"}
 {"qid": "QA-kb-np-aktau-description-en", "question": "What population does OSM list for Aktau?", "lang": "en"}
 {"qid": "QA-kb-np-aktau-description-kk", "question": "OSM дерегінде Ақтау халқы қанша деп көрсетілген?", "lang": "kk"}
 {"qid": "QA-kb-np-aktau-description-ru", "question": "Какое население Актау указано в OSM?", "lang": "ru"}
-{"qid": "QA-kb-np-beyneu-description-en", "question": "What is the OSM population figure for Beineu?"}
-{"qid": "QA-kb-np-beyneu-description-kk", "question": "Бейнеудің OSM бойынша халқы қанша?"}
-{"qid": "QA-kb-np-beyneu-description-ru", "question": "Население Бейнеу по OSM?"}
+{"qid": "QA-kb-np-beyneu-description-en", "question": "What is the OSM population figure for Beineu?", "lang": "en"}
+{"qid": "QA-kb-np-beyneu-description-kk", "question": "Бейнеудің OSM бойынша халқы қанша?", "lang": "kk"}
+{"qid": "QA-kb-np-beyneu-description-ru", "question": "Население Бейнеу по OSM?", "lang": "ru"}
 {"qid": "QA-kb-np-senek-description-en", "question": "How many people does OSM list for Senek?", "lang": "en"}
 {"qid": "QA-kb-np-senek-description-kk", "question": "Сенек ауылының халқы OSM-де қанша?", "lang": "kk"}
 {"qid": "QA-kb-np-senek-description-ru", "question": "Сколько жителей Сенека указано в OSM?", "lang": "ru"}
@@ -70,15 +70,15 @@
 {"qid": "QA-kb-tamshaly-gorge-description-en", "question": "What is Tamshaly mapped as?", "lang": "en"}
 {"qid": "QA-kb-tamshaly-gorge-description-kk", "question": "Тамшалы картада не деп белгіленген?", "lang": "kk"}
 {"qid": "QA-kb-tamshaly-gorge-description-ru", "question": "Тамшалы это ущелье?", "lang": "ru"}
-{"qid": "QA-kb-tuzbair-viewpoint-description-en", "question": "What does the Tuzbair viewpoint overlook?"}
-{"qid": "QA-kb-tuzbair-viewpoint-description-kk", "question": "Тұзбайыр шолу нүктесінен не көрінеді?"}
-{"qid": "QA-kb-tuzbair-viewpoint-description-ru", "question": "На что рассчитана смотровая Тузбаир?"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-en", "question": "What does the Tuzbair viewpoint overlook?", "lang": "en"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-kk", "question": "Тұзбайыр шолу нүктесінен не көрінеді?", "lang": "kk"}
+{"qid": "QA-kb-tuzbair-viewpoint-description-ru", "question": "На что рассчитана смотровая Тузбаир?", "lang": "ru"}
 {"qid": "QA-kb-ustyurt-reserve-description-en", "question": "What kind of reserve is the Ustyurt Nature Reserve?", "lang": "en"}
 {"qid": "QA-kb-ustyurt-reserve-description-kk", "question": "Үстірт қорығы қандай нысан?", "lang": "kk"}
 {"qid": "QA-kb-ustyurt-reserve-description-ru", "question": "Что за объект Устюртский заповедник?", "lang": "ru"}
-{"qid": "QA-kb-ybykty-say-description-en", "question": "Is Ybykty Say a canyon?"}
-{"qid": "QA-kb-ybykty-say-description-kk", "question": "Ybykty Say деген не?"}
-{"qid": "QA-kb-ybykty-say-description-ru", "question": "Что на карте называют Ыбыкты-Сай?"}
+{"qid": "QA-kb-ybykty-say-description-en", "question": "Is Ybykty Say a canyon?", "lang": "en"}
+{"qid": "QA-kb-ybykty-say-description-kk", "question": "Ybykty Say деген не?", "lang": "kk"}
+{"qid": "QA-kb-ybykty-say-description-ru", "question": "Что на карте называют Ыбыкты-Сай?", "lang": "ru"}
 {"qid": "QA-rooms-free-en", "question": "Are there any free rooms tonight near Shopan-Ata?", "lang": "en"}
 {"qid": "QA-rooms-free-kk", "question": "Шопан Ата жанында бүгін түнге бос бөлме бар ма?", "lang": "kk"}
 {"qid": "QA-rooms-free-ru", "question": "Есть ли сегодня свободные номера на ночь возле Шопан-Аты?", "lang": "ru"}
@@ -88,3 +88,129 @@
 {"qid": "QA-tomorrow-weather-en", "question": "will it rain at Bozzhyra tomorrow?", "lang": "en"}
 {"qid": "QA-tomorrow-weather-kk", "question": "Ертең Бозжырада жаңбыр жауа ма?", "lang": "kk"}
 {"qid": "QA-tomorrow-weather-ru", "question": "пойдет ли завтра дождь в боджире?", "lang": "ru"}
+{"qid": "QG-elevation-adai-ata-en", "question": "What is the elevation of Adai-Ata above sea level?", "lang": "en"}
+{"qid": "QG-elevation-adai-ata-kk", "question": "Адай-Ата теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-adai-ata-ru", "question": "На какой высоте над уровнем моря находится Адай-Ата?", "lang": "ru"}
+{"qid": "QG-elevation-airakty-en", "question": "What is the elevation of Airakty (Valley of Castles) above sea level?", "lang": "en"}
+{"qid": "QG-elevation-airakty-kk", "question": "Айрақты теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-airakty-ru", "question": "На какой высоте над уровнем моря находится Айракты (Долина замков)?", "lang": "ru"}
+{"qid": "QG-elevation-akpan-salt-flat-en", "question": "What is the elevation of Akpan salt flat above sea level?", "lang": "en"}
+{"qid": "QG-elevation-akpan-salt-flat-kk", "question": "Ақпан соры теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-akpan-salt-flat-ru", "question": "На какой высоте над уровнем моря находится Солончак Акпан?", "lang": "ru"}
+{"qid": "QG-elevation-aktau-history-museum-en", "question": "What is the elevation of Museum of History and Local Lore (Aktau) above sea level?", "lang": "en"}
+{"qid": "QG-elevation-aktau-history-museum-kk", "question": "Тарихи-өлкетану мұражайы (Ақтау) теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-aktau-history-museum-ru", "question": "На какой высоте над уровнем моря находится Историко-краеведческий музей (Актау)?", "lang": "ru"}
+{"qid": "QG-elevation-beket-ata-en", "question": "What is the elevation of Beket-Ata above sea level?", "lang": "en"}
+{"qid": "QG-elevation-beket-ata-kk", "question": "Бекет-Ата теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-beket-ata-ru", "question": "На какой высоте над уровнем моря находится Бекет-Ата?", "lang": "ru"}
+{"qid": "QG-elevation-blue-bay-en", "question": "What is the elevation of Blue Bay above sea level?", "lang": "en"}
+{"qid": "QG-elevation-blue-bay-kk", "question": "Көгілдір шығанақ теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-blue-bay-ru", "question": "На какой высоте над уровнем моря находится Голубая бухта?", "lang": "ru"}
+{"qid": "QG-elevation-bokty-mountain-en", "question": "What is the elevation of Mount Bokty above sea level?", "lang": "en"}
+{"qid": "QG-elevation-bokty-mountain-kk", "question": "Бөкті тауы теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-bokty-mountain-ru", "question": "На какой высоте над уровнем моря находится Гора Бокты?", "lang": "ru"}
+{"qid": "QG-elevation-bozzhyra-en", "question": "What is the elevation of Bozzhyra above sea level?", "lang": "en"}
+{"qid": "QG-elevation-bozzhyra-kk", "question": "Бозжыра теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-bozzhyra-ru", "question": "На какой высоте над уровнем моря находится Бозжыра?", "lang": "ru"}
+{"qid": "QG-elevation-bozzhyra-viewpoint-en", "question": "What is the elevation of Bozzhyra observation deck above sea level?", "lang": "en"}
+{"qid": "QG-elevation-bozzhyra-viewpoint-kk", "question": "Бозжыра шолу алаңы теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-bozzhyra-viewpoint-ru", "question": "На какой высоте над уровнем моря находится Смотровая площадка Бозжыры?", "lang": "ru"}
+{"qid": "QG-elevation-kapamsay-viewpoint-en", "question": "What is the elevation of Kapamsay canyon viewpoint above sea level?", "lang": "en"}
+{"qid": "QG-elevation-kapamsay-viewpoint-kk", "question": "Қапамсай шатқалының шолу нүктесі теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-kapamsay-viewpoint-ru", "question": "На какой высоте над уровнем моря находится Смотровая на каньон Капамсай?", "lang": "ru"}
+{"qid": "QG-elevation-karaman-ata-en", "question": "What is the elevation of Karaman-Ata above sea level?", "lang": "en"}
+{"qid": "QG-elevation-karaman-ata-kk", "question": "Қараман-Ата теңіз деңгейінен қандай биіктікте орналасқан?", "lang": "kk"}
+{"qid": "QG-elevation-karaman-ata-ru", "question": "На какой высоте над уровнем моря находится Караман-Ата?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n10792604478-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Beineu)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n10792604478-kk", "question": "Жанармай бекеті «Qazaq Oil» (Бейнеу маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n10792604478-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Бейнеу)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n12964362472-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Rauan)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n12964362472-kk", "question": "Жанармай бекеті «Qazaq Oil» (Рауан маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n12964362472-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Рауан)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n2362018783-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Şetpe)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n2362018783-kk", "question": "Жанармай бекеті «Qazaq Oil» (Шетпе маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n2362018783-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Шетпе)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n2678737450-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Beineu) №2?", "lang": "en"}
+{"qid": "QG-hours-fuel-n2678737450-kk", "question": "Жанармай бекеті «Qazaq Oil» (Бейнеу маңы) №2 жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n2678737450-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Бейнеу) №2?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n2749434725-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Fort-Şevtşenko)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n2749434725-kk", "question": "Жанармай бекеті «Qazaq Oil» (Форт-Шевченко маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n2749434725-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Форт-Шевченко)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n2929076347-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Aktau)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n2929076347-kk", "question": "Жанармай бекеті «Qazaq Oil» (Ақтау маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n2929076347-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Актау)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n4052441669-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Jañaözen)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n4052441669-kk", "question": "Жанармай бекеті «Qazaq Oil» (Жаңаөзен маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n4052441669-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Жанаозен)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n4052497292-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Aktau) №2?", "lang": "en"}
+{"qid": "QG-hours-fuel-n4052497292-kk", "question": "Жанармай бекеті «Qazaq Oil» (Ақтау маңы) №2 жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n4052497292-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Актау) №2?", "lang": "ru"}
+{"qid": "QG-hours-fuel-n4052497293-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Atameken)?", "lang": "en"}
+{"qid": "QG-hours-fuel-n4052497293-kk", "question": "Жанармай бекеті «Qazaq Oil» (Атамекен маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-n4052497293-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Атамекен)?", "lang": "ru"}
+{"qid": "QG-hours-fuel-w328915129-en", "question": "What are the opening hours of Fuel station “Qazaq Oil” (near Aktau) №3?", "lang": "en"}
+{"qid": "QG-hours-fuel-w328915129-kk", "question": "Жанармай бекеті «Qazaq Oil» (Ақтау маңы) №3 жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-w328915129-ru", "question": "Какие часы работы у АЗС «Qazaq Oil» (около Актау) №3?", "lang": "ru"}
+{"qid": "QG-hours-fuel-w359633634-en", "question": "What are the opening hours of Fuel station “Sinooil” (near Jañaözen)?", "lang": "en"}
+{"qid": "QG-hours-fuel-w359633634-kk", "question": "Жанармай бекеті «Sinooil» (Жаңаөзен маңы) жұмыс уақыты қандай?", "lang": "kk"}
+{"qid": "QG-hours-fuel-w359633634-ru", "question": "Какие часы работы у АЗС «Sinooil» (около Жанаозен)?", "lang": "ru"}
+{"qid": "QG-nearby-medical-adai-ata-en", "question": "Where is the nearest medical facility near Adai-Ata?", "lang": "en"}
+{"qid": "QG-nearby-medical-adai-ata-kk", "question": "Адай-Ата маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-adai-ata-ru", "question": "Где ближайший медпункт рядом с Адай-Ата?", "lang": "ru"}
+{"qid": "QG-nearby-medical-airakty-en", "question": "Where is the nearest medical facility near Airakty (Valley of Castles)?", "lang": "en"}
+{"qid": "QG-nearby-medical-airakty-kk", "question": "Айрақты маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-airakty-ru", "question": "Где ближайший медпункт рядом с Айракты (Долина замков)?", "lang": "ru"}
+{"qid": "QG-nearby-medical-akpan-salt-flat-en", "question": "Where is the nearest medical facility near Akpan salt flat?", "lang": "en"}
+{"qid": "QG-nearby-medical-akpan-salt-flat-kk", "question": "Ақпан соры маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-akpan-salt-flat-ru", "question": "Где ближайший медпункт рядом с Солончак Акпан?", "lang": "ru"}
+{"qid": "QG-nearby-medical-aktau-history-museum-en", "question": "Where is the nearest medical facility near Museum of History and Local Lore (Aktau)?", "lang": "en"}
+{"qid": "QG-nearby-medical-aktau-history-museum-kk", "question": "Тарихи-өлкетану мұражайы (Ақтау) маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-aktau-history-museum-ru", "question": "Где ближайший медпункт рядом с Историко-краеведческий музей (Актау)?", "lang": "ru"}
+{"qid": "QG-nearby-medical-beket-ata-en", "question": "Where is the nearest medical facility near Beket-Ata?", "lang": "en"}
+{"qid": "QG-nearby-medical-beket-ata-kk", "question": "Бекет-Ата маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-beket-ata-ru", "question": "Где ближайший медпункт рядом с Бекет-Ата?", "lang": "ru"}
+{"qid": "QG-nearby-medical-blue-bay-en", "question": "Where is the nearest medical facility near Blue Bay?", "lang": "en"}
+{"qid": "QG-nearby-medical-blue-bay-kk", "question": "Көгілдір шығанақ маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-blue-bay-ru", "question": "Где ближайший медпункт рядом с Голубая бухта?", "lang": "ru"}
+{"qid": "QG-nearby-medical-bokty-mountain-en", "question": "Where is the nearest medical facility near Mount Bokty?", "lang": "en"}
+{"qid": "QG-nearby-medical-bokty-mountain-kk", "question": "Бөкті тауы маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-bokty-mountain-ru", "question": "Где ближайший медпункт рядом с Гора Бокты?", "lang": "ru"}
+{"qid": "QG-nearby-medical-bozzhyra-en", "question": "Where is the nearest medical facility near Bozzhyra?", "lang": "en"}
+{"qid": "QG-nearby-medical-bozzhyra-kk", "question": "Бозжыра маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-bozzhyra-ru", "question": "Где ближайший медпункт рядом с Бозжыра?", "lang": "ru"}
+{"qid": "QG-nearby-medical-bozzhyra-viewpoint-en", "question": "Where is the nearest medical facility near Bozzhyra observation deck?", "lang": "en"}
+{"qid": "QG-nearby-medical-bozzhyra-viewpoint-kk", "question": "Бозжыра шолу алаңы маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-bozzhyra-viewpoint-ru", "question": "Где ближайший медпункт рядом с Смотровая площадка Бозжыры?", "lang": "ru"}
+{"qid": "QG-nearby-medical-kapamsay-viewpoint-en", "question": "Where is the nearest medical facility near Kapamsay canyon viewpoint?", "lang": "en"}
+{"qid": "QG-nearby-medical-kapamsay-viewpoint-kk", "question": "Қапамсай шатқалының шолу нүктесі маңындағы ең жақын медпункт қайда?", "lang": "kk"}
+{"qid": "QG-nearby-medical-kapamsay-viewpoint-ru", "question": "Где ближайший медпункт рядом с Смотровая на каньон Капамсай?", "lang": "ru"}
+{"qid": "QG-nearby-water-adai-ata-en", "question": "Where can I get water near Adai-Ata?", "lang": "en"}
+{"qid": "QG-nearby-water-adai-ata-kk", "question": "Адай-Ата маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-adai-ata-ru", "question": "Где набрать воды рядом с Адай-Ата?", "lang": "ru"}
+{"qid": "QG-nearby-water-airakty-en", "question": "Where can I get water near Airakty (Valley of Castles)?", "lang": "en"}
+{"qid": "QG-nearby-water-airakty-kk", "question": "Айрақты маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-airakty-ru", "question": "Где набрать воды рядом с Айракты (Долина замков)?", "lang": "ru"}
+{"qid": "QG-nearby-water-akpan-salt-flat-en", "question": "Where can I get water near Akpan salt flat?", "lang": "en"}
+{"qid": "QG-nearby-water-akpan-salt-flat-kk", "question": "Ақпан соры маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-akpan-salt-flat-ru", "question": "Где набрать воды рядом с Солончак Акпан?", "lang": "ru"}
+{"qid": "QG-nearby-water-aktau-history-museum-en", "question": "Where can I get water near Museum of History and Local Lore (Aktau)?", "lang": "en"}
+{"qid": "QG-nearby-water-aktau-history-museum-kk", "question": "Тарихи-өлкетану мұражайы (Ақтау) маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-aktau-history-museum-ru", "question": "Где набрать воды рядом с Историко-краеведческий музей (Актау)?", "lang": "ru"}
+{"qid": "QG-nearby-water-beket-ata-en", "question": "Where can I get water near Beket-Ata?", "lang": "en"}
+{"qid": "QG-nearby-water-beket-ata-kk", "question": "Бекет-Ата маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-beket-ata-ru", "question": "Где набрать воды рядом с Бекет-Ата?", "lang": "ru"}
+{"qid": "QG-nearby-water-blue-bay-en", "question": "Where can I get water near Blue Bay?", "lang": "en"}
+{"qid": "QG-nearby-water-blue-bay-kk", "question": "Көгілдір шығанақ маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-blue-bay-ru", "question": "Где набрать воды рядом с Голубая бухта?", "lang": "ru"}
+{"qid": "QG-nearby-water-bokty-mountain-en", "question": "Where can I get water near Mount Bokty?", "lang": "en"}
+{"qid": "QG-nearby-water-bokty-mountain-kk", "question": "Бөкті тауы маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-bokty-mountain-ru", "question": "Где набрать воды рядом с Гора Бокты?", "lang": "ru"}
+{"qid": "QG-nearby-water-bozzhyra-en", "question": "Where can I get water near Bozzhyra?", "lang": "en"}
+{"qid": "QG-nearby-water-bozzhyra-kk", "question": "Бозжыра маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-bozzhyra-ru", "question": "Где набрать воды рядом с Бозжыра?", "lang": "ru"}
+{"qid": "QG-nearby-water-bozzhyra-viewpoint-en", "question": "Where can I get water near Bozzhyra observation deck?", "lang": "en"}
+{"qid": "QG-nearby-water-bozzhyra-viewpoint-kk", "question": "Бозжыра шолу алаңы маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-bozzhyra-viewpoint-ru", "question": "Где набрать воды рядом с Смотровая площадка Бозжыры?", "lang": "ru"}
+{"qid": "QG-nearby-water-kapamsay-viewpoint-en", "question": "Where can I get water near Kapamsay canyon viewpoint?", "lang": "en"}
+{"qid": "QG-nearby-water-kapamsay-viewpoint-kk", "question": "Қапамсай шатқалының шолу нүктесі маңында су қайдан алуға болады?", "lang": "kk"}
+{"qid": "QG-nearby-water-kapamsay-viewpoint-ru", "question": "Где набрать воды рядом с Смотровая на каньон Капамсай?", "lang": "ru"}

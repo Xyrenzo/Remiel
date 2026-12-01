@@ -9,7 +9,7 @@ import { readBundledGraph } from "./bundled-graph.ts";
 import { applyObservations } from "./observed.ts";
 import type { ObservedSummary } from "./observed.ts";
 import type { SignalSample } from "@remiel/coverage";
-import { assessInput, demoSearchEvidence, loadRegion, routePreview } from "./engine.ts";
+import { assessInput, demoSearchEvidence, loadRegion, routePreview, serverZoneLines } from "./engine.ts";
 import type { AssessOptions, Region, RegionData, RoutePreview } from "./engine.ts";
 import { nearestNode, placeChoices } from "./places.ts";
 import type { PlaceChoice, SnappedPoint } from "./places.ts";
@@ -39,7 +39,8 @@ export type EngineRequest =
   | { method: "observe"; samples: SignalSample[]; now: number }
   | { method: "nearest"; at: LonLat }
   | { method: "places"; language: Language }
-  | { method: "demoSearch"; input: TripInput; alertAt: string };
+  | { method: "demoSearch"; input: TripInput; alertAt: string }
+  | { method: "zoneLines"; intervals: { edge_id: string; from_m: number; to_m: number; priority?: 1 | 2 | 3 }[] };
 
 export interface EngineResults {
   loadBundled: RegionInfo;
@@ -51,6 +52,7 @@ export interface EngineResults {
   nearest: SnappedPoint | null;
   places: PlaceChoice[];
   demoSearch: Pick<CheckInState, "point" | "zone"> | null;
+  zoneLines: ReturnType<typeof serverZoneLines>;
 }
 
 /** Requests from the worker to the page: only the native embedder lives on the page. */
@@ -121,6 +123,8 @@ export function createEngineHost(embed: (call: EmbedCall) => Promise<readonly Fl
         return region ? placeChoices(region, request.language) : [];
       case "demoSearch":
         return demoSearchEvidence(current(), request.input, request.alertAt);
+      case "zoneLines":
+        return serverZoneLines(current(), request.intervals);
     }
   }
   return { handle };

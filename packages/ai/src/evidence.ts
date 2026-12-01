@@ -71,11 +71,20 @@ export function readCalculation(
     const field = { nearest_fuel: 'fuel', nearest_water: 'water', nearest_medical: 'medical' }[facts.intent];
     const type = { nearest_fuel: 'fuel_station', nearest_water: 'water_source', nearest_medical: 'medical_facility' }[facts.intent];
     const place = places.get(facts.place_id);
-    if (!place || place.type !== type || !nonnegative(facts.distance_km)) return undefined;
-    name = place.names[lang];
-    const kb = readField(place, field, lang) ?? readField(place, 'description', lang);
-    if (!kb || !name?.trim()) return undefined;
-    citations.push(...kb.citations);
+    if (!nonnegative(facts.distance_km)) return undefined;
+    if (!place && facts.intent === 'nearest_fuel' && facts.station_node) {
+      // A station the trip lists without a KB record: named as the input names it, backed by the calculation only.
+      name = facts.station_name?.trim() || {
+        ru: `заправка в узле ${facts.station_node}`, kk: `${facts.station_node} түйініндегі жанармай бекеті`,
+        en: `the fuel station at node ${facts.station_node}`,
+      }[lang];
+    } else {
+      if (!place || place.type !== type) return undefined;
+      name = place.names[lang];
+      const kb = readField(place, field, lang) ?? readField(place, 'description', lang);
+      if (!kb || !name?.trim()) return undefined;
+      citations.push(...kb.citations);
+    }
   }
   const ends = facts.intent === 'sunset_eta' || facts.intent === 'route_howto' ? endNames(lang, facts, places) : {};
   // When CORE supplies a projected fact in its sidecar, it must match the answer.

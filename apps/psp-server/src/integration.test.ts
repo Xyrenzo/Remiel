@@ -204,7 +204,7 @@ test('offline watchdog, simulator deliveries, outbox restart, redelivery and PIN
   assert.equal(alerted.predicted_zone?.status, 'inferred');
   assert.equal(alerted.predicted_zone?.confidence, null);
   assert.deepEqual(alerted.predicted_zone?.intervals,
-    [{ edge_id: 'fixture:edge', from_m: 0, to_m: 5_000, on_planned_route: true }]);
+    [{ edge_id: 'fixture:edge', from_m: 0, to_m: 5_000, on_planned_route: true, priority: 1, reach_min: 0 }]);
   assert.equal(alerted.predicted_zone?.elapsed_s, (alert_at_ms - START) / 1000);
   assert.equal('lat' in alerted.predicted_zone!, false);
   assert.equal(before.deliveries.length, 3);

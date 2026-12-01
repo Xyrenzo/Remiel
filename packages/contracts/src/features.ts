@@ -10,7 +10,7 @@ export interface FeatureFlags {
   'routing.backend': RoutingBackend; // bmssp = experimental, must give identical routes or fall back
   'ai.dense': boolean;               // dense retrieval in ask (hybrid RRF)
   'ai.llm': boolean;                 // constrained LLM intent + paraphrase behind validator
-  'ai.online': boolean;              // app only: optional online LLM rephrasing of cited evidence (user's own key); never used by the CLI
+  'ai.online': boolean;              // always false: no external AI at runtime (ТЗ §8); the online rephrasing was removed
   'psp': boolean;
   'vehicle.obd': boolean;
   'predict.eta': boolean;

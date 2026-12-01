@@ -139,7 +139,8 @@ org("dchs-mangystau",
      "Mangystau Region Department of Emergency Situations"),
     ["ДЧС", "ДЧС Мангистау", "МЧС Мангистау", "спасатели", "служба спасения", "құтқарушылар",
      "төтенше жағдайлар департаменті", "ТЖД", "экстренные службы", "жедел қызметтер", "rescue service",
-     "emergency services"],
+     "emergency services", "DChS", "DChS Mangystau", "DES Mangystau", "Emergency Situations Department",
+     "Department of Emergency Situations"],
     ("dchs", "tourism-main"), {
         "contacts": F(T(
             "Шұғыл жағдайда: 112 (бірыңғай кезекші-диспетчерлік қызмет), өрт кезінде 101. Дағдарыс жағдайларын басқару: 112; +7 (7292) 701701; 31-90-99; 31-90-00. Қабылдау бөлмесі: +7 (7292) 426844. Туризм басқармасының бетінде: 102 — полиция, 103 — жедел жәрдем, 104 — газ қызметі. Мекенжайы: Ақтау қ., 24-шағын аудан, 6-ғимарат.",

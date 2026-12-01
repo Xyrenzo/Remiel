@@ -3,7 +3,7 @@ import type { AskKbPlace } from "@remiel/ai";
 import { FolderOpen, Layers, LocateFixed, Maximize, Navigation, Route as RouteIcon, X } from "lucide-react";
 import type { Language, TextKey, Translate } from "../i18n/index.ts";
 import type { CheckInState } from "../domain/check-in.ts";
-import { mapOverlays, OBSERVED_COLORS, overlayColors } from "../domain/map.ts";
+import { mapOverlays, OBSERVED_COLORS, overlayColors, ZONE_PRIORITY_COLORS } from "../domain/map.ts";
 import type { ObservedSummary } from "../domain/observed.ts";
 import { poiStyles } from "../domain/poi.ts";
 import type { PoiCategory } from "../domain/poi.ts";
@@ -21,12 +21,14 @@ const legendLines: { key: TextKey; color: string; dash?: boolean; area?: boolean
   { key: "mapRoute", color: overlayColors.route },
   { key: "riskSegment", color: overlayColors.risk },
   { key: "fuelGap", color: overlayColors.fuel, dash: true },
-  { key: "coverageGap", color: overlayColors.coverage, dash: true },
   { key: "poi_cliff", color: poiStyles.cliff.color, dash: true },
   { key: "poi_permit", color: poiStyles.permit.color, dash: true, area: true },
   { key: "poi_salt_flat", color: poiStyles.salt_flat.color, area: true },
   { key: "confirmedPoint", color: overlayColors.confirmed },
   { key: "predictedZone", color: overlayColors.predicted, area: true },
+  { key: "zonePriority1", color: ZONE_PRIORITY_COLORS[1] },
+  { key: "zonePriority2", color: ZONE_PRIORITY_COLORS[2] },
+  { key: "zonePriority3", color: ZONE_PRIORITY_COLORS[3], dash: true },
   { key: "mapObservedCovered", color: OBSERVED_COLORS.covered },
   { key: "mapObservedNoSignal", color: OBSERVED_COLORS.no_signal, dash: true },
 ];
@@ -90,7 +92,6 @@ export function MapScreen({ t, language, result, tracking, simulator, places, la
       </div>}
       {!picked && (result || tracking.zone || tracking.point) && <div className="map-info">
         {result && <strong>{t(levelLabels[result.level])} · {result.distanceKm === null ? t("unknown") : t("km", { value: result.distanceKm })} · {duration(t, result.driveMin)}</strong>}
-        {result?.segments.some(segment => segment.coverageGap) && <p className="small muted">{t("mapCoverageNote")}</p>}
         {tracking.zone && <p className="small">{t("predictionNote")}{simulator && ` · ${t("demoZone")}`}</p>}
         {tracking.point && <p className="small">{t("confirmedPoint")}: {formatTripTime(tracking.point.at)}</p>}
       </div>}
@@ -107,7 +108,6 @@ export function MapScreen({ t, language, result, tracking, simulator, places, la
           background: line.area ? `${line.color}55` : line.dash ? `repeating-linear-gradient(90deg, ${line.color} 0 7px, transparent 7px 11px)` : line.color,
           border: line.area ? `2px ${line.dash ? "dashed" : "solid"} ${line.color}` : undefined,
         }} />{t(line.key)}</li>)}</ul>
-      <p className="muted" style={{ marginTop: 12 }}>{t("mapCoverageNote")}</p>
       <h3>{t("mapAttributionTitle")}</h3>
       {capabilities?.attribution.map(text => <p key={text} className="small">{text}</p>)}
       {capabilities?.notices.map(text => <p key={text} className="small muted">{text}</p>)}

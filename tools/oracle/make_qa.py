@@ -15,6 +15,7 @@ from oracle import Graph
 from oracle.assess import shown
 from oracle.sun import sun_times
 from qa_bank import DISTANCE, KB_QUESTIONS, PARTIAL, RULES_UNAVAILABLE, SUNSET, UNANSWERABLE
+from qa_generated import generated
 
 LANGS = ("kk", "ru", "en")
 REFUSAL_VAL = {"wifi_password", "fuel_price_today", "road_state_now", "visitors_yesterday",
@@ -90,7 +91,10 @@ def collect(kb_path):
                 should_abstain=True, reference={"unavailable": topic})
 
     for split, place_id, *questions in RULES_UNAVAILABLE:
-        assert "rules" not in places[place_id]["fields"], place_id
+        # The questions ask for the site's own official rules. A `rules` field with scope "general" (mosque rules
+        # published for every mosque, muftyat.kz) is not that, so the expected answer stays a refusal.
+        rules = places[place_id]["fields"].get("rules")
+        assert rules is None or rules.get("scope") == "general", place_id
         for lang, question in zip(LANGS, questions, strict=True):
             add(split, f"rules-{place_id}", lang, question, "unavailable_rules",
                 should_abstain=True, reference={"place_id": place_id, "unavailable": "rules"})
@@ -103,8 +107,8 @@ def collect(kb_path):
         for lang, question in zip(LANGS, questions, strict=True):
             fact = field["text"][lang]
             assert all(re.search(p, fact, re.IGNORECASE) for p in patterns), (place_id, lang, fact)
-            add(split, f"kb-{place_id}-{field_id}", lang, question, "kb",
-                include_lang=idx % 6 != 0, facts=[[p] for p in patterns],
+            # ТЗ §5: every question record carries `lang` (auto-detection is tested in packages/ai).
+            add(split, f"kb-{place_id}-{field_id}", lang, question, "kb", facts=[[p] for p in patterns],
                 citations_any=[f"kb:place:{place_id}#{field_id}"],
                 reference={"text": fact, "sources": records, "i18n": field["i18n"][lang]})
 
@@ -125,6 +129,11 @@ def collect(kb_path):
         context = {"node": node, "target": target, "now": now}
         add(split, slug, lang, PARTIAL[lang], "calc_partial", context=context,
             **route_gold(graph, f"QA-{slug}-{lang}", "calc_partial", context, lang))
+
+    # Answerable questions from KB fields, so all question sets together hold about 15 % refusals (ТЗ §6.3).
+    asked = {(place_id, field_id) for _, place_id, field_id, *_ in KB_QUESTIONS}
+    for split, _, _, question, gold in generated(places, asked):
+        splits[split].append((question, gold))
     return splits
 
 
@@ -141,9 +150,13 @@ def main():
     for split, rows in splits.items():
         rows.sort(key=lambda item: item[0]["qid"])
         counts = Counter((g["lang"], g["should_abstain"]) for _, g in rows)
-        assert all(counts[(lang, True)] * 4 >= counts[(lang, False)] for lang in LANGS)
-        for path, content in ((DATA / f"qa_{split}.jsonl", dumps(q for q, _ in rows)),
-                              (DATA / "qa_labels" / f"{split}.gold.jsonl", dumps(g for _, g in rows))):
+        # ТЗ §6.3: about 15 % correct refusals; every language of every split stays between 10 % and 25 %.
+        assert all(0.10 <= counts[(lang, True)] / (counts[(lang, True)] + counts[(lang, False)]) <= 0.25 for lang in LANGS), counts
+        # These generated "val" questions were tuned on: since 2026-12-01 they are the `dev` split, and
+        # data/qa_val.jsonl holds the never-tuned former held-out test (ТЗ §6.3, tools/oracle/freeze_val.py).
+        name = "dev" if split == "val" else split
+        for path, content in ((DATA / f"qa_{name}.jsonl", dumps(q for q, _ in rows)),
+                              (DATA / "qa_labels" / f"{name}.gold.jsonl", dumps(g for _, g in rows))):
             if args.check:
                 if not path.exists() or path.read_text(encoding="utf-8") != content:
                     print("would change:", path.relative_to(DATA.parent))

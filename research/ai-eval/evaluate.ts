@@ -33,9 +33,10 @@ const { values } = parseArgs({ options: {
   models: { type: 'string' },
   out: { type: 'string', default: 'dist/ai-eval' },
 } });
-const split = values.split ?? (values.frozen ? 'val' : 'train');
+// `dev` is the former val split (tuned on); at its freeze commit it lived at data/qa_val.jsonl.
+const split = values.split ?? (values.frozen ? 'dev' : 'train');
 const variant = values.variant as AskAblation;
-if (split !== 'train' && split !== 'val') throw new Error('Expected --split train or val');
+if (split !== 'train' && split !== 'dev') throw new Error('Expected --split train or dev');
 if (!/^B[0-6]$/.test(variant)) throw new Error('Expected --variant B0 through B6');
 if (values.fit && (split !== 'train' || !['B4', 'B6'].includes(variant))) {
   throw new Error('--fit requires --split train with B4 or B6');
@@ -49,8 +50,8 @@ const questionsPath = join(data, `qa_${split}.jsonl`);
 const labelsPath = join(data, 'qa_labels', `${split}.gold.jsonl`);
 const kbPath = join(data, 'kb', 'places.jsonl');
 const jsonl = <T>(text: string): T[] => text.split(/\r?\n/u).filter(line => line.trim()).map(line => JSON.parse(line) as T);
-const frozen = split === 'val' ? values.frozen : undefined;
-if (split === 'val' && !frozen) throw new Error('Pass --frozen with the QA freeze commit for val');
+const frozen = split === 'dev' ? values.frozen : undefined;
+if (split === 'dev' && !frozen) throw new Error('Pass --frozen with the QA freeze commit for dev');
 const hashes = {
   questions: sha256(readFileSync(questionsPath)),
   labels: sha256(readFileSync(labelsPath)),
@@ -89,7 +90,7 @@ const indexBytes = embedding ? readFileSync(join(data, 'kb', `dense_index.${mode
 const denseIndex = indexBytes ? JSON.parse(indexBytes.toString('utf8')) as DenseIndex : undefined;
 const calibration = values.calibration ? JSON.parse(readFileSync(values.calibration, 'utf8')) as AnswerCalibration : undefined;
 const places = jsonl<KbPlace>(readFileSync(kbPath, 'utf8'));
-const trips = ['train', 'val'].flatMap(s => {
+const trips = ['train', 'val', 'val_context'].flatMap(s => {
   const file = join(data, `trips_${s}.jsonl`);
   return existsSync(file) ? parseJsonl(readFileSync(file, 'utf8')) : [];
 });

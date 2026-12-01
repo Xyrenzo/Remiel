@@ -15,16 +15,12 @@ export interface AppSettings {
   inAppSimulator: boolean;
   /** Record the phone's signal with GPS (kept on the device) to mark measured coverage. */
   recordSignal: boolean;
-  /** Rephrase assistant answers online with the traveller's own key. Off by default. */
-  onlineAnswers: boolean;
-  onlineModel: string;
 }
 
 const keys = {
   language: "remiel.language", theme: "remiel.theme", pspServer: "remiel.psp.address",
   developer: "remiel.developer", inAppSimulator: "remiel.dev.inAppSimulator",
   recordSignal: "remiel.coverage.record",
-  onlineAnswers: "remiel.online.answers", onlineModel: "remiel.online.model",
 } as const;
 
 function read(key: string): string | null {
@@ -58,8 +54,6 @@ export function loadSettings(): AppSettings {
     developer: read(keys.developer) === "1",
     inAppSimulator: read(keys.inAppSimulator) === "1",
     recordSignal: read(keys.recordSignal) === "1",
-    onlineAnswers: read(keys.onlineAnswers) === "1",
-    onlineModel: read(keys.onlineModel) === "claude-sonnet-5-5" ? "claude-sonnet-5-5" : "claude-haiku-5-5",
   };
 }
 
@@ -70,8 +64,6 @@ export function saveSettings(settings: AppSettings) {
   write(keys.developer, settings.developer ? "1" : "0");
   write(keys.inAppSimulator, settings.inAppSimulator ? "1" : "0");
   write(keys.recordSignal, settings.recordSignal ? "1" : "0");
-  write(keys.onlineAnswers, settings.onlineAnswers ? "1" : "0");
-  write(keys.onlineModel, settings.onlineModel);
 }
 
 /** Last trip parameters the traveller entered (vehicle, party, water), reused for the next plan. */

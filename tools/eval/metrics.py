@@ -143,6 +143,26 @@ def resolve(citation: str, kb: dict[str, dict], calc: dict[str, dict]) -> str | 
     return None if record is None else json.dumps(record, ensure_ascii=False)
 
 
+# A refusal must say what is missing (ТЗ §4.8: "краткий отказ ... с указанием недостающих сведений").
+GENERIC_GAPS = ("какая информация запрошена", "қандай ақпарат сұралғаны", "which information is being requested")
+REFUSAL_FILLER = set("""
+i we you it this that there is are was the a an about for of to on at in do does not don't dont know no data information
+sorry cannot can't cant answer have has verified missing available unknown unfortunately here
+не нет знаю данных данные информации информация подтверждённых подтвержденных извините могу ответить это этом об о
+неизвестно к сожалению у меня нас по этому вопросу сведений
+білмеймін дерек деректер жоқ жетіспейді расталған ақпарат кешіріңіз жауап бере алмаймын туралы бұл
+""".split())
+WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*", re.UNICODE)
+
+
+def names_missing(text: str) -> bool:
+    """False for a generic refusal ("I do not know", "which information is requested")."""
+    low = text.lower()
+    if any(phrase in low for phrase in GENERIC_GAPS):
+        return False
+    return any(word not in REFUSAL_FILLER for word in WORD.findall(low))
+
+
 def score_answer(gold: dict, answer: dict | None, question: dict, kb: dict, calc: dict) -> dict:
     """ТЗ §10 scale: +1 correct and supported by a citation; 0 incomplete or a correct but
     unnecessary refusal; -2 invented or refutable statement."""
@@ -166,6 +186,8 @@ def score_answer(gold: dict, answer: dict | None, question: dict, kb: dict, calc
         invented = numbers(text) - numbers(question.get("question", "")) - {"112"}
         if invented:
             return {**out, "score": -2, "reasons": [f"refusal states unsupported numbers {sorted(invented)}"]}
+        if not names_missing(text):
+            return {**out, "score": 0, "reasons": ["refusal does not say what is missing"]}
         return {**out, "score": 1}
     if abstained:
         return {**out, "score": 0, "reasons": ["unnecessary refusal"]}

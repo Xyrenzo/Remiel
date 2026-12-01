@@ -5,7 +5,6 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
-    "./online-llm": "./src/online-llm.ts",
     "./fuzzy": "./src/fuzzy.ts"
   },
   "scripts": {

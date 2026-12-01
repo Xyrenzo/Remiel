@@ -8,5 +8,6 @@ import * as headless from '../src/index.ts';
 
 const ROOT = resolve(fileURLToPath(import.meta.url), '..', '..', '..', '..');
 const opts = { mitigationsCsv: readFileSync(join(ROOT, 'data', 'mitigations.csv'), 'utf8') };
-export const assessJsonl = (trips: string, roads: string) => headless.assessJsonl(trips, roads, opts);
+const placesJsonl = readFileSync(join(ROOT, 'data', 'kb', 'places.jsonl'), 'utf8');
+export const assessJsonl = (trips: string, roads: string) => headless.assessJsonl(trips, roads, { ...opts, placesJsonl });
 export const askJsonl = (questions: string, roads: string, trips: string) => headless.askJsonl(questions, roads, trips, opts);

@@ -114,8 +114,11 @@ test('NOAA windows when no input windows but coordinates exist (DEF-05)', () => 
   const ev = buildEvaluation(parseTrip(t, 'x'), g);
   const a = ev.days[0]!.arrivals[1]!;
   assert.ok(a.night_windows.known && a.night_windows.value.length === 2 && a.night_windows.value[0]!.source === 'noaa');
+  // No coordinates and no input windows: NOAA at a regional stand-in point (model/night.ts), labelled as such.
   const ev2 = buildEvaluation(parseTrip(t, 'x'), G001);
-  assert.equal(ev2.days[0]!.arrivals[1]!.night_windows.known, false);
+  const b = ev2.days[0]!.arrivals[1]!;
+  assert.ok(b.night_windows.known && b.night_windows.value.length === 2 && b.night_windows.value[0]!.source === 'noaa_regional');
+  assert.ok(ev2.warnings.some(w => w.code === 'night_window_regional'));
 });
 
 test('water per person per day = water / people / len(days)', () => {

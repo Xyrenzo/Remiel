@@ -71,8 +71,11 @@ export interface NightWindowEval {
   readonly node: NodeId;
   readonly sunset: Instant;
   readonly next_sunrise: Instant;
-  /** `input` = night_windows from the trip (ТЗ L69), `noaa` = computed by @remiel/core/sun (DEF-05). */
-  readonly source: 'input' | 'noaa';
+  /**
+   * `input` = night_windows from the trip (ТЗ L69), `noaa` = computed by @remiel/core/sun at the node (DEF-05),
+   * `noaa_regional` = the node has no coordinates: computed at a regional stand-in point (model/night.ts).
+   */
+  readonly source: 'input' | 'noaa' | 'noaa_regional';
 }
 
 // ───────────────────────────── route ─────────────────────────────

@@ -2,7 +2,7 @@
 // the phone is online, and ages it while the app stays open.
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { WeatherTripPlan, WeatherTripResult } from "@remiel/weather";
-import { forecastNeedsRefresh, readTripWeather, refreshTripWeather, weatherPlan } from "./domain/weather.ts";
+import { forecastNeedsRefresh, readTripWeather, refreshTripWeather, tripWeatherKeys, weatherPlan } from "./domain/weather.ts";
 import type { MobileServices } from "./services.ts";
 import type { TripInput } from "./domain/trip.ts";
 
@@ -23,10 +23,8 @@ const storage = {
 
 /** `route` is the trip without its weather; null while the plan is incomplete or the road data loads. */
 export function useTripWeather(services: MobileServices, route: TripInput | null): TripWeather {
-  const day = route?.days[0];
-  const vehicle = route?.vehicle as { drive?: unknown } | undefined;
-  const routeKey = day ? (day.nodes as string[]).join("-") : "";
-  const requestKey = day ? `${routeKey}|${String(day.start_at)}|${String(vehicle?.drive ?? "")}` : "";
+  // Every day of the trip, not only the first: a change on day 2 needs another forecast lookup too.
+  const { routeKey, requestKey } = tripWeatherKeys(route);
   const latest = useRef(route);
   latest.current = route;
   const [state, setState] = useState<{ key: string; result: WeatherTripResult | null; failed: boolean }>(

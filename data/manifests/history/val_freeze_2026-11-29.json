@@ -1,0 +1,39 @@
+{
+  "freeze_version": 1,
+  "frozen_at": "2026-11-29T19:19:40+05:00",
+  "files": {
+    "data/qa_val.jsonl": "0ca509956c80b56da29ad8bffaa8c651994f6a550f7f4b3b486bcbbe0360ba0f",
+    "data/qa_labels/val.gold.jsonl": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce",
+    "data/trips_val.jsonl": "5949444a02c661021df0ff57bb3a8df6e2506d1bfd3bbb36ecb3436e040ea711",
+    "data/trips_labels/val.labels.jsonl": "993adf2cfdd2f2b8c0bd9940f3c05e6feeaf41507b73501edc4399b44812cd9d",
+    "data/trips_graphs/synthetic.geojson": "d740e1128fd08e5e2dca06de6e1a90f4cf6cab64a23aeaaea3c10deb656c0847",
+    "data/geo/roads.geojson": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509",
+    "data/mitigations.csv": "54c096be3ea005418916925e435a63b4ef1269fa0986f9678f7ca45840d9b315"
+  },
+  "kb": {
+    "path": "data/kb/places.jsonl",
+    "commit": "45a9f8d905fb79592bfdc1a5c6c4f2f8ce997b54",
+    "sha256": "7e4b2266e2a26c5ff44d77e5b19e07dd04fbce028cd13cc311f7311d7ca5e609"
+  },
+  "questions_by_language": {
+    "en": 27,
+    "kk": 27,
+    "ru": 27
+  },
+  "unanswerable": 27,
+  "repins": [
+    {
+      "pinned_at": "2026-11-30T19:39:33+05:00",
+      "reason": "Road graph republished on purpose after the freeze (cellular coverage model, stream COVERAGE r1/r2). Edge-by-edge comparison with the frozen graph: same 121591 edge ids and geometry; only no_coverage (1470 edges) and provenance_ref (61761 edges) values differ. mitigations.csv: text columns only (ru wording of depart_earlier, kk wording of move_camp_back, kk/ru/en wording of check_site_rules); codes, factors, conditions and parameters are unchanged. Questions, gold answers, trips, trip labels, the synthetic graph and the pinned KB snapshot are unchanged.",
+      "files": {
+        "data/geo/roads.geojson": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+        "data/mitigations.csv": "9a408051b11d4d556044fcf4a5a86c6c1a01c2df0a87faa04eb45640933327f6"
+      },
+      "evidence": [
+        "30.11.2026, val assess (46 trips) with the current CLI and mitigations.csv, on both the frozen graph and the current graph: macro-F1(level), micro-F1(factors) and micro-F1(mitigations) 1.0, segments 76/76, 0 mismatching trips.",
+        "Between the two graphs 6 of 46 output records differ, only inside factors (coverage source string in evidence); risk levels, factor codes, segments, days and mitigations are equal.",
+        "Output on the current graph: assess_val.jsonl sha256 a586648157f0d8caf85c22cab30545c03962d356f32f85cada1478b52ce472b0, equal to the committed tools/eval/results/assess_val.jsonl."
+      ]
+    }
+  ]
+}

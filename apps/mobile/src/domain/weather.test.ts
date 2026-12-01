@@ -52,7 +52,8 @@ test("a fresh forecast fills empty fields, typed values win, and it is cached fo
   assert.ok(cachedForecast(storage, "a-b"));
   assert.equal(forecastNeedsRefresh(result), false);
   const filled = effectiveWeather({ ...nothing, gust: "20" }, result, false);
-  assert.deepEqual(filled.values, { temperature: "7.3", gust: "20", rain: "0" });
+  assert.deepEqual(filled.values, { temperature: "7.25", gust: "20", rain: "0" });
+  assert.equal(effectiveWeather(nothing, result, false).values.gust, "12.04");
   assert.deepEqual(filled.origins, { temperature: "forecast", gust: "manual", rain: "forecast" });
 });
 

@@ -22,6 +22,7 @@ import { edgeProvenance } from '../parse/provenance.ts';
 import { nightWindowsAround } from '../sun/index.ts';
 import { instantAt, makeOrigin, offsetNs, parseIso } from '../time/index.ts';
 import { graphRouter } from './graph-router.ts';
+import { nightCheckApplies, regionalReference } from './night.ts';
 import type { RouterPort } from './router.ts';
 import {
   type CoverageGap, type DayEvaluation, type EdgeVisit, type FuelInterval, type InputIssue, type Instant, type K,
@@ -150,6 +151,9 @@ export function buildEvaluation(parsed: ParsedTrip, g: RoadGraph, opts: BuildOpt
   }
   for (const [id, n] of g.nodes) if (n.type) addType(id, n.type);
   const coordOf = (n: NodeId): LonLat | null => g.nodes.get(n)?.coordinates ?? coordsByNode.get(n) ?? null;
+  // A node without coordinates and without input night windows: sunset at a regional stand-in point (ТЗ §4.2).
+  let regional: ReturnType<typeof regionalReference> | undefined;
+  const regionalPoint = () => regional ??= regionalReference([...[...g.nodes.values()].map((n) => n.coordinates), ...coordsByNode.values()]);
 
   // input night windows by node (all days)
   const inputWindows = new Map<NodeId, { sunset: string; sunrise: string; path: string }[]>();
@@ -210,6 +214,7 @@ export function buildEvaluation(parsed: ParsedTrip, g: RoadGraph, opts: BuildOpt
       const types = [...(typesByNode.get(node) ?? [])].sort();
       const iw = inputWindows.get(node) ?? [];
       let nw: K<readonly NightWindowEval[]>;
+      let approximated = false;
       const coords = coordOf(node);
       if (iw.length) {
         if (!origin) nw = unknown('depends', `days[${di}].start_at`);
@@ -223,7 +228,13 @@ export function buildEvaluation(parsed: ParsedTrip, g: RoadGraph, opts: BuildOpt
           }
           nw = bad.length && !evs.length ? mergeUnknown(...bad) : known(evs);
         }
-      } else if (!coords) nw = unknown('no_coordinates', `days[${di}].night_windows`);
+      } else if (!coords && arrive.known && origin) {
+        const ms = origin.epoch_ms + Math.floor(arrive.value.t / NS_PER_MS);
+        nw = known(nightWindowsAround(regionalPoint().point, ms).map((x) => ({
+          node, sunset: inst((x.sunset - origin!.epoch_ms) * NS_PER_MS), next_sunrise: inst((x.next_sunrise - origin!.epoch_ms) * NS_PER_MS), source: 'noaa_regional' as const,
+        })));
+        approximated = true;
+      } else if (!coords) nw = arrive.known ? unknown('depends', `days[${di}].start_at`) : arrive;
       else if (!arrive.known || !origin) nw = arrive.known ? unknown('depends', `days[${di}].start_at`) : arrive;
       else {
         const ms = origin.epoch_ms + Math.floor(arrive.value.t / NS_PER_MS);
@@ -231,11 +242,16 @@ export function buildEvaluation(parsed: ParsedTrip, g: RoadGraph, opts: BuildOpt
           node, sunset: inst((x.sunset - origin!.epoch_ms) * NS_PER_MS), next_sunrise: inst((x.next_sunrise - origin!.epoch_ms) * NS_PER_MS), source: 'noaa' as const,
         })));
       }
-      return {
+      const point: PointArrival = {
         node, day: dayNo, day_index: di, index: j, leg_id: legId, arrive, depart,
         is_day_start: j === 0, is_day_end: j === nodes.length - 1, is_trip_end: di === trip.days.length - 1 && j === nodes.length - 1,
         types, has_input_night_window: iw.length > 0, night_windows: nw, coordinates: coords,
       };
+      if (approximated && nightCheckApplies(point)) {
+        const { point: [lon, lat], basis } = regionalPoint();
+        w('night_window_regional', `days[${di}].nodes[${j}]`, `node ${node} has neither coordinates nor night_windows: sunset and sunrise computed by NOAA at ${basis === 'graph_centroid' ? 'the mean of the graph node coordinates' : 'the centre of the Mangystau region'} (${lon.toFixed(3)}, ${lat.toFixed(3)}); give night_windows or node coordinates for exact times (ТЗ §4.2)`);
+      }
+      return point;
     };
 
     if (nodes.length) {

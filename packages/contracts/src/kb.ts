@@ -115,6 +115,11 @@ export interface KbField {
   notes?: string;
   /** The words of a cited source that the text rests on, for reviewers (tools/data/kb/verify_quotes.py). */
   quotes?: { source_id: string; text: string }[];
+  /**
+   * Who the text applies to. `general`: guidance an official body publishes for every place of this kind
+   * (e.g. conduct in any mosque), not rules issued for this site. Absent means `site`.
+   */
+  scope?: 'site' | 'general';
 }
 
 export const KB_SOURCE_KINDS = [
@@ -302,6 +307,7 @@ export function validateKbPlace(input: unknown): string[] {
       checkLocalized(errors, where, field.text, field.i18n);
       if (field.basis !== 'stated' && field.basis !== 'inferred') errors.push(`${where}: bad basis`);
       if (field.basis === 'inferred' && !field.method) errors.push(`${where}: inferred field needs method`);
+      if (field.scope !== undefined && field.scope !== 'site' && field.scope !== 'general') errors.push(`${where}: bad scope`);
       if (!Array.isArray(field.source_ids) || field.source_ids.length === 0) errors.push(`${where}: no source_ids`);
       else {
         for (const sid of field.source_ids) if (!sourceIds.has(sid)) errors.push(`${where}: unknown source ${sid}`);

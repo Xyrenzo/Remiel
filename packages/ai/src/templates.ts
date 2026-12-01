@@ -70,13 +70,35 @@ const destinationLabel = {
   en: 'the destination of the route (name the place to go to)',
 };
 
-export function missingText(lang: AiLanguage, missing: Missing, name?: string): string {
+const quoted = { ru: (text: string) => `«${text}»`, kk: (text: string) => `«${text}»`, en: (text: string) => `“${text}”` };
+
+/** `topic` names an unrecognised request in the user's own words instead of "which information is requested". */
+export function missingText(lang: AiLanguage, missing: Missing, name?: string, topic?: string): string {
   const t = translations[lang];
-  const value = missing === 'destination' ? destinationLabel[lang]
+  const value = missing === 'question' && topic ? quoted[lang](topic)
+    : missing === 'destination' ? destinationLabel[lang]
     : missing === 'place' || missing === 'question' || missing === 'malformed'
     ? t[missing]
     : labels[missing][lang === 'ru' ? 0 : lang === 'kk' ? 1 : 2];
   return t.missing(name ? `${name} — ${value}` : value);
+}
+
+// Question words, particles and prepositions: what is left after them is the thing asked about.
+const topicStop = new Set((
+  'есть ли в во на у о об про к ко с со до по из от за для там тут здесь это эта этот эти то такой какой какая какое какие ' +
+  'каков какова где когда как что кто чем можно ли нужно надо мне нам нас мы я вы ты он она они их его ее её был была было ' +
+  'будет бы же а и или но не нет да ну скажите скажи подскажите подскажи пожалуйста сколько который которая которые имеется ' +
+  'бар жоқ ма ме ба бе па пе ғой қандай қайда қашан қалай не кім неше қанша осы сол бұл мұнда онда жерде және немесе ' +
+  'бола болады айтыңызшы айтшы өтінемін бізге маған біз мен сен сіз ол олар оның да де та те ' +
+  'is are was were be there here a an the at in on of to for from with by any some do does did what where when how who ' +
+  'which can could i we you he she it they my our your me us please tell know'
+).split(' '));
+
+/** The content words of an unrecognised question, at most five, as written. Empty when nothing is left. */
+export function topicOf(text: string, _lang: AiLanguage): string | undefined {
+  const words = text.split(/[^\p{L}\p{N}-]+/u).map(word => word.replace(/^-+|-+$/gu, ''))
+    .filter(word => word && word.length > 1 && !topicStop.has(word.toLowerCase()));
+  return words.length ? words.slice(0, 5).join(' ') : undefined;
 }
 
 export function fieldText(lang: AiLanguage, name: string, text: string, inferred: boolean, heading = false): string {

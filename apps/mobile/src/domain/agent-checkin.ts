@@ -4,7 +4,7 @@ import type { MobileBridgePlugins, MobileTripStart } from "@remiel/contracts/mob
 import type { AgentState, AgentTripPlan, AgentUserCommand, TripState } from "@remiel/contracts/psp-agent";
 import { initialCheckIn } from "./check-in.ts";
 import type { CheckInPhase, CheckInProvider, CheckInState } from "./check-in.ts";
-import { newRegistration, PspRefusal } from "./psp-provider.ts";
+import { newRegistration, PspRefusal, serverEvidence } from "./psp-provider.ts";
 import type { SimulatorTransport } from "./psp-provider.ts";
 import { atUtcPlus5 } from "./trip.ts";
 
@@ -56,6 +56,27 @@ export function createAgentCheckIn(options: AgentCheckInOptions): CheckInProvide
 
   /** Kept after the service has ended a completed trip: its snapshot no longer holds one. */
   let completed: CheckInState | null = null;
+  /** The server's fix and zone during an alert, fetched at most once a minute (the zone changes every 5 min). */
+  let evidence: { tripId: string; at: number; value: Pick<CheckInState, "point" | "serverZone"> } | null = null;
+  const EVIDENCE_EVERY_MS = 60_000;
+
+  async function withEvidence(state: AgentState | null, view: CheckInState): Promise<CheckInState> {
+    if ((view.phase !== "alert" && view.phase !== "recovery") || !state?.trip_id || !state.token) return view;
+    if (!evidence || evidence.tripId !== state.trip_id || now() - evidence.at >= EVIDENCE_EVERY_MS) {
+      try {
+        const response = await options.transport({
+          method: "GET", url: `${options.origin}/trips/${state.trip_id}`,
+          headers: { accept: "application/json", authorization: `Bearer ${state.token}` },
+        });
+        if (response.status === 200) {
+          evidence = { tripId: state.trip_id, at: now(), value: serverEvidence(response.body as never) };
+        }
+      } catch {
+        // Offline: keep the last evidence; the alert itself is the agent's, not this view's.
+      }
+    }
+    return evidence?.tripId === state.trip_id ? { ...view, ...evidence.value } : view;
+  }
 
   async function read(): Promise<{ state: AgentState | null; view: CheckInState }> {
     const snapshot = await options.agent.getState();
@@ -102,7 +123,8 @@ export function createAgentCheckIn(options: AgentCheckInOptions): CheckInProvide
   return {
     async getState() {
       const current = await read();
-      return !current.state?.trip_id && completed ? completed : current.view;
+      if (!current.state?.trip_id && completed) return completed;
+      return withEvidence(current.state, current.view);
     },
 
     async register(input) {

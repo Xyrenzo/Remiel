@@ -55,5 +55,6 @@ const fixture = graphReachability(buildGraph([{
   geometry: { type: 'LineString', coordinates: [[0, 0], [0, 0.045]] },
 }]), { source: 'remiel:psp-test-fixture', synthetic: true });
 
-export const syntheticReachability: Reachability = (fix, elapsedSeconds, plan) =>
-  plan.synthetic && plan.edge_ids.includes('fixture:edge') ? fixture(fix, elapsedSeconds, plan) : 'graph_unavailable';
+export const syntheticReachability = Object.assign(((fix, elapsedSeconds, plan) =>
+  plan.synthetic && plan.edge_ids.includes('fixture:edge') ? fixture(fix, elapsedSeconds, plan) : 'graph_unavailable') as Reachability,
+{ map: fixture.map });

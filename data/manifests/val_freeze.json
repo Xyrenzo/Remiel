@@ -1,39 +1,66 @@
 {
-  "freeze_version": 1,
-  "frozen_at": "2026-11-29T19:19:40+05:00",
+  "freeze_version": 2,
+  "frozen_at": "2026-12-01T14:34:01+05:00",
   "files": {
-    "data/qa_val.jsonl": "0ca509956c80b56da29ad8bffaa8c651994f6a550f7f4b3b486bcbbe0360ba0f",
-    "data/qa_labels/val.gold.jsonl": "08223868eecc97c4a677cecda3c212483abaf4d5ba509020d7c07e4e76a742ce",
+    "data/qa_val.jsonl": "2250a127b60b931451867fb240f0c12cbb7b80a407927abcfec9b2f851f2b635",
+    "data/qa_labels/val.gold.jsonl": "683f5e8277427d4ba0a4dad0ad99d0aac0651f1fc9e88c4bbec4337ef5ba9441",
     "data/trips_val.jsonl": "5949444a02c661021df0ff57bb3a8df6e2506d1bfd3bbb36ecb3436e040ea711",
     "data/trips_labels/val.labels.jsonl": "993adf2cfdd2f2b8c0bd9940f3c05e6feeaf41507b73501edc4399b44812cd9d",
+    "data/trips_val_context.jsonl": "4a05fd5ca7aa9f22e86c0146e3a71f741e665830b3e277bd9b94852b8b8de830",
     "data/trips_graphs/synthetic.geojson": "d740e1128fd08e5e2dca06de6e1a90f4cf6cab64a23aeaaea3c10deb656c0847",
-    "data/geo/roads.geojson": "d3c934d8cf06a6750b8a734c23c31c21b16e0a786ce777043f6faa8dd7318509",
-    "data/mitigations.csv": "54c096be3ea005418916925e435a63b4ef1269fa0986f9678f7ca45840d9b315"
+    "data/geo/roads.geojson": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+    "data/mitigations.csv": "9a408051b11d4d556044fcf4a5a86c6c1a01c2df0a87faa04eb45640933327f6"
   },
   "kb": {
     "path": "data/kb/places.jsonl",
-    "commit": "45a9f8d905fb79592bfdc1a5c6c4f2f8ce997b54",
-    "sha256": "7e4b2266e2a26c5ff44d77e5b19e07dd04fbce028cd13cc311f7311d7ca5e609"
+    "commit": "707fadb4ecd93890fa38b5a91270ce8c5b5be6bc",
+    "sha256": "95dc6c645c7db677e5a867c1dc9b19748f58d3d825f2b49d71bc1dde7ed2363a"
   },
   "questions_by_language": {
-    "en": 27,
-    "kk": 27,
-    "ru": 27
+    "en": 21,
+    "kk": 21,
+    "ru": 21
   },
-  "unanswerable": 27,
-  "repins": [
-    {
-      "pinned_at": "2026-11-30T19:39:33+05:00",
-      "reason": "Road graph republished on purpose after the freeze (cellular coverage model, stream COVERAGE r1/r2). Edge-by-edge comparison with the frozen graph: same 121591 edge ids and geometry; only no_coverage (1470 edges) and provenance_ref (61761 edges) values differ. mitigations.csv: text columns only (ru wording of depart_earlier, kk wording of move_camp_back, kk/ru/en wording of check_site_rules); codes, factors, conditions and parameters are unchanged. Questions, gold answers, trips, trip labels, the synthetic graph and the pinned KB snapshot are unchanged.",
-      "files": {
-        "data/geo/roads.geojson": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
-        "data/mitigations.csv": "9a408051b11d4d556044fcf4a5a86c6c1a01c2df0a87faa04eb45640933327f6"
-      },
-      "evidence": [
-        "30.11.2026, val assess (46 trips) with the current CLI and mitigations.csv, on both the frozen graph and the current graph: macro-F1(level), micro-F1(factors) and micro-F1(mitigations) 1.0, segments 76/76, 0 mismatching trips.",
-        "Between the two graphs 6 of 46 output records differ, only inside factors (coverage source string in evidence); risk levels, factor codes, segments, days and mitigations are equal.",
-        "Output on the current graph: assess_val.jsonl sha256 a586648157f0d8caf85c22cab30545c03962d356f32f85cada1478b52ce472b0, equal to the committed tools/eval/results/assess_val.jsonl."
-      ]
+  "unanswerable": 12,
+  "origin": {
+    "data/qa_val.jsonl": {
+      "manifest": "data/manifests/history/test_freeze_2026-11-30.json",
+      "path": "data/qa_test.jsonl"
+    },
+    "data/qa_labels/val.gold.jsonl": {
+      "manifest": "data/manifests/history/test_freeze_2026-11-30.json",
+      "path": "data/qa_labels/test.gold.jsonl"
+    },
+    "data/trips_val_context.jsonl": {
+      "manifest": "data/manifests/history/test_freeze_2026-11-30.json",
+      "path": "data/trips_test.jsonl"
+    },
+    "data/trips_val.jsonl": {
+      "manifest": "data/manifests/history/val_freeze_2026-11-29.json",
+      "path": "data/trips_val.jsonl"
+    },
+    "data/trips_labels/val.labels.jsonl": {
+      "manifest": "data/manifests/history/val_freeze_2026-11-29.json",
+      "path": "data/trips_labels/val.labels.jsonl"
+    },
+    "data/trips_graphs/synthetic.geojson": {
+      "manifest": "data/manifests/history/val_freeze_2026-11-29.json",
+      "path": "data/trips_graphs/synthetic.geojson"
+    },
+    "data/geo/roads.geojson": {
+      "manifest": "data/manifests/history/val_freeze_2026-11-29.json",
+      "path": "data/geo/roads.geojson"
+    },
+    "data/mitigations.csv": {
+      "manifest": "data/manifests/history/val_freeze_2026-11-29.json",
+      "path": "data/mitigations.csv"
     }
+  },
+  "notes": [
+    "ТЗ §6.3: the validation part is fixed before the final measurements and is not used to tune rules or prompts. The questions of the previous val split (frozen 2026-11-29) were used to tune the assistant, so on 2026-12-01 they became the `dev` split (data/qa_dev.jsonl, data/qa_labels/dev.gold.jsonl).",
+    "The val questions and gold are the former held-out test (frozen 2026-11-30T02:21:56+05:00, never used for tuning); their bytes are unchanged (see `origin`). The trip that was the test's only trip is unlabelled context for these questions (data/trips_val_context.jsonl).",
+    "The val trips and labels for `assess` are those frozen on 2026-11-29; the repository records tuning on the val questions only (README, tests/compliance_status.md), not on these trips.",
+    "The KB is pinned to the 2026-12-01 rebuild (sources-backed `rules` fields). That file is not in commit 707fadb: the committed copy tools/eval/snapshots/val_kb_places.jsonl has the pinned hash and is what --check reads.",
+    "The archived manifests in data/manifests/history/ are unchanged and name the earlier paths."
   ]
 }

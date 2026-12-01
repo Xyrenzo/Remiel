@@ -5,7 +5,7 @@ import {
 import type {
   PspCommand, PspCommandAck, PspDispatcherFeed, PspExtendRequest, PspNotificationKind, PspOperatorCloseRequest,
   PspPingBatchAck, PspPingBatchRequest, PspPolicy, PspRegisterAck, PspRegisterRequest, PspSafeRequest, PspTripStatus,
-  PspTripView,
+  PspTripView, PspZoneMap, PspPredictedZone, PspLastConfirmedFix, PspPlan,
 } from '@remiel/contracts/psp';
 import { ApiError } from './errors.ts';
 import { alertOf, statusOf, viewOf, zoneRefreshAt } from './model.ts';
@@ -30,7 +30,10 @@ export interface ServiceOptions {
   defaultGraceSeconds: number;
   now?: () => number;
   newAlertId?: () => string;
-  reachable?: Reachability;
+  /** With `map`, the dispatcher can also draw the zone (graph-reachability.ts). */
+  reachable?: Reachability & {
+    map?: (zone: PspPredictedZone | null, fix: PspLastConfirmedFix | null, plan: PspPlan | null) => PspZoneMap;
+  };
 }
 
 function digest(text: string): string {
@@ -371,6 +374,19 @@ export class PspService {
         if (notified || completed) this.store.save(trip);
       }
     });
+  }
+
+  /**
+   * The open or closed alert of a trip as map features for the dispatcher: the last confirmed fix, the planned
+   * route and the ranked zone, each with its own role. Empty when no graph that can draw is configured.
+   */
+  zoneMap(tripId: string, token: string): PspZoneMap {
+    this.requireOperator(token);
+    const trip = this.store.get(tripId)?.trip;
+    if (!trip?.alert) throw new ApiError(404, 'not_found', 'No alert for this trip');
+    const draw = this.options.reachable?.map;
+    if (!draw) return { type: 'FeatureCollection', bbox: null, generated_at_ms: null, elapsed_s: null, synthetic: false, features: [] };
+    return draw(trip.alert.predicted_zone, trip.last_confirmed_fix, trip.plan);
   }
 
   feed(token: string): PspDispatcherFeed {

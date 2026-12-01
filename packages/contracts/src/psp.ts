@@ -173,11 +173,55 @@ export interface PspLastConfirmedFix extends PspFix {
   received_at_ms: number;
 }
 
+/**
+ * Search priority of a reachable road stretch: 1 = the planned route ahead of the last confirmed fix,
+ * 2 = within `detour_limit_min` of driving off that route, 3 = anything else reachable in the elapsed time.
+ */
+export type PspZonePriority = 1 | 2 | 3;
+
 export interface PspZoneInterval {
   edge_id: string;
   from_m: number;
   to_m: number;
   on_planned_route: boolean;
+  /** Absent in zones stored before 2026-12-01. */
+  priority?: PspZonePriority;
+  /** Earliest possible arrival at the start of the stretch, minutes after the fix (upper-bound speeds). */
+  reach_min?: number;
+}
+
+/** How the zone is ranked for a search: where to look first. */
+export interface PspZoneRanking {
+  method: 'route_ahead_then_detour';
+  detour_limit_min: number;
+  /** Road length per priority over the whole zone (not only the listed intervals). */
+  km_by_priority: { '1': number; '2': number; '3': number };
+  /** Milliseconds the server spent computing the zone. */
+  compute_ms: number;
+}
+
+/** GeoJSON for the dispatcher map. The fix is an observation; the zone and the plan are drawn separately. */
+export type PspZoneMapFeature =
+  /** The whole zone (not only the listed intervals), one multi-line per priority; `km` counts each road once. */
+  | { type: 'Feature'; geometry: { type: 'MultiLineString'; coordinates: [number, number][][] };
+      properties: { role: 'zone'; priority: PspZonePriority; km: number } }
+  /** The planned route, `passed` before the road of the last fix and `ahead` from it (all `ahead` without a fix). */
+  | { type: 'Feature'; geometry: { type: 'LineString'; coordinates: [number, number][] };
+      properties: { role: 'plan'; part: 'passed' | 'ahead' } }
+  | { type: 'Feature'; geometry: { type: 'Point'; coordinates: [number, number] };
+      properties: { role: 'plan_end'; end: 'start' | 'finish' } }
+  | { type: 'Feature'; geometry: { type: 'Point'; coordinates: [number, number] };
+      properties: { role: 'fix'; accuracy_m: number; received_at_ms: number } };
+
+export interface PspZoneMap {
+  type: 'FeatureCollection';
+  /** [west, south, east, north] over every feature, or null when there is nothing to draw. */
+  bbox: [number, number, number, number] | null;
+  generated_at_ms: number | null;
+  /** Time from the fix to the zone's computation: how long the traveller could have driven. */
+  elapsed_s: number | null;
+  synthetic: boolean;
+  features: PspZoneMapFeature[];
 }
 
 export interface PspPredictedZone {
@@ -199,6 +243,8 @@ export interface PspPredictedZone {
   offgraph_radius_m: number;
   total_km: number;
   synthetic: boolean;
+  /** Absent in zones stored before 2026-12-01. */
+  ranking?: PspZoneRanking;
 }
 
 export type PspZoneUnavailable = 'no_confirmed_fix' | 'graph_unavailable'

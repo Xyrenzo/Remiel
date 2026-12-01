@@ -108,10 +108,13 @@ test("regional graph and knowledge base: the app's answers equal `safetrip ask`"
     answers.push(answer);
   }
   assert.equal(answers[0]!.abstained, false);
-  // KB-ENRICH: no confirmed site rules, but sourced general etiquette is cited and labelled as such.
+  // The mosque rules published by muftyat.kz are cited as `#rules` (general, not site-specific: the text says so),
+  // and the site customs from a media article as `#etiquette`, labelled as not official.
+  assert.ok(answers[1]!.citations.some(citation => citation.uri === "kb:place:beket-ata#rules"),
+    "the rules come from the place's `rules` field (ТЗ §4.8)");
   assert.ok(answers[1]!.citations.some(citation => citation.uri === "kb:place:beket-ata#etiquette"),
-    "general etiquette comes from a cited KB field");
-  assert.match(answers[1]!.recordJsonl, /Нет подтверждённых данных/, "the answer still says no confirmed rules exist");
+    "site customs come from a cited KB field");
+  assert.match(answers[1]!.recordJsonl, /общие правила для всех мечетей/, "the answer says the rules are general ones");
   assert.equal(answers[2]!.abstained, true);
   assert.ok(answers[3]!.citations.some(citation => citation.uri === "kb:place:bozzhyra#description" && citation.value),
     "a knowledge-base record can be opened");

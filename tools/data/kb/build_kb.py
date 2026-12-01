@@ -27,6 +27,7 @@ except ModuleNotFoundError:
     pass
 
 import enrich_content  # noqa: E402
+import representative_points  # noqa: E402
 import enrich_records  # noqa: E402,F401  (appends new records to curated.PLACES)
 import enrich_sources  # noqa: E402
 
@@ -129,7 +130,7 @@ AUTHORED_META = {
 def make_field(spec):
     field = {"text": spec["text"], "i18n": spec.get("i18n", AUTHORED_META), "source_ids": spec["source_ids"],
              "basis": spec["basis"], "confidence": spec["confidence"]}
-    for key in ("method", "as_of", "notes", "quotes"):
+    for key in ("method", "as_of", "notes", "quotes", "scope"):
         if spec.get(key):
             field[key] = spec[key]
     return field
@@ -171,6 +172,7 @@ def extend_field(record, name, spec):
     record["fields"][name] = make_field({
         "text": text, "source_ids": ids, "basis": "stated", "confidence": spec.get("confidence", "medium"),
         "quotes": quotes, "notes": notes or None, "as_of": spec.get("as_of") or (old or {}).get("as_of"),
+        "scope": spec.get("scope"),
     })
 
 
@@ -263,6 +265,8 @@ def build(roads, out, derived_path):
     if derived_path and os.path.exists(derived_path):
         derived = json.load(open(derived_path, encoding="utf-8"))
     enrich(places, derived)
+    # Organisations and zones get a derived, labelled point that is never linked to the graph.
+    representative_points.apply(places)
     places.sort(key=lambda p: p["id"])
     dup = [k for k, v in collections.Counter(p["id"] for p in places).items() if v > 1]
     if dup:

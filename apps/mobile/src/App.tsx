@@ -31,10 +31,9 @@ import { Settings } from "./screens/Settings.tsx";
 import { Sos } from "./screens/Sos.tsx";
 import { TripScreen } from "./screens/Trip.tsx";
 import { weatherSourceText } from "./screens/WeatherCard.tsx";
-import { effectiveWeather, suggestionId, weatherKeys } from "./domain/weather.ts";
+import { appliesAutomatically, effectiveWeather, suggestionId, weatherKeys, withDayWeather } from "./domain/weather.ts";
 import { useTripWeather } from "./useTripWeather.ts";
 import { useSignalLog } from "./useSignalLog.ts";
-import { onlineAvailable } from "./domain/online.ts";
 import { SignalCard } from "./screens/SignalCard.tsx";
 import { Vehicle } from "./screens/Vehicle.tsx";
 
@@ -93,7 +92,13 @@ export function App({ services }: { services: MobileServices }) {
     { temperature: plan.temperature, gust: plan.gust, rain: plan.rain }, weather.result, weatherAccepted),
   [plan.temperature, plan.gust, plan.rain, weather.result, weatherAccepted]);
   const filled = useMemo<Plan>(() => ({ ...plan, ...effective.values }), [plan, effective]);
-  const input = useMemo(() => imported ?? buildTrip(filled), [imported, filled]);
+  const input = useMemo(() => {
+    if (imported) return imported;
+    const trip = buildTrip(filled);
+    // A trip of several days gets each day's own forecast for the fields the traveller left empty.
+    const applied = weather.result !== null && (appliesAutomatically(weather.result) || weatherAccepted);
+    return trip && withDayWeather(trip, weather.result, effective.origins, applied);
+  }, [imported, filled, weather.result, effective.origins, weatherAccepted]);
   const signalRefused = useCallback(() => setSettings(previous => ({ ...previous, recordSignal: false })), []);
   const signal = useSignalLog(services, settings.recordSignal,
     region.phase === "ready" ? region.info.fingerprint : null, signalRefused);
@@ -186,7 +191,22 @@ export function App({ services }: { services: MobileServices }) {
     if (page !== "vehicle") void vehicleSession.disconnect();
   }, [page, vehicleSession]);
 
+  // The server's zone arrives as edge intervals; it is drawn once per version with the phone's graph.
+  const drawnZone = useRef<{ generatedAt: string; zone: CheckInState["zone"] } | null>(null);
   const updateTracking = useCallback((next: CheckInState) => {
+    const server = next.serverZone;
+    if (server) {
+      if (drawnZone.current?.generatedAt === server.generatedAt) {
+        setTracking({ ...next, zone: drawnZone.current.zone });
+        return;
+      }
+      void services.zoneLines(server.intervals).then(({ ranked }) => {
+        const zone = ranked.length ? { ranked, lines: ranked.map(item => item.line), computedAt: server.generatedAt } : undefined;
+        drawnZone.current = { generatedAt: server.generatedAt, zone };
+        setTracking({ ...next, zone });
+      }, () => setTracking(next));
+      return;
+    }
     // Only the developer simulator synthesises search evidence; a server reports its own.
     if (simulator && next.phase === "alert" && !next.point && next.alertAt && input) {
       void services.demoSearch(input, next.alertAt).then(evidence => setTracking(evidence ? { ...next, ...evidence } : next),
@@ -327,8 +347,7 @@ export function App({ services }: { services: MobileServices }) {
       </div>}
       {keep("chat", <OfflineChat language={language} places={services.kbPlaces} trusted={trusted} />)}
       {keep("assistant", <Assistant key={region.phase === "ready" ? region.info.fingerprint : "loading"} t={t}
-        trip={input} services={services} ready={region.phase === "ready"}
-        online={onlineAvailable && settings.onlineAnswers ? settings.onlineModel : null} />)}
+        trip={input} services={services} ready={region.phase === "ready"} />)}
       {keep("vehicle", <Vehicle t={t} services={services} session={vehicleSession} frame={vehicle}
         profile={vehicleProfile} changeProfile={setVehicleProfile} tripRangeKm={tripRangeKm}
         nextFuelKm={result?.nextFuelKm ?? null} active={page === "vehicle"} developer={settings.developer} />)}

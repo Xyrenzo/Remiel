@@ -1,6 +1,7 @@
 // Traveller side of the PSP *simulator* (contracts/psp.ts). No real emergency service is contacted.
 import type {
   PspErrorResponse, PspExtendRequest, PspPolicy, PspRegisterAck, PspRegisterRequest, PspSafeRequest, PspTripStatus,
+  PspTripView,
 } from "@remiel/contracts/psp";
 import { initialCheckIn } from "./check-in.ts";
 import type { CheckInPhase, CheckInRegistration, CheckInState } from "./check-in.ts";
@@ -16,6 +17,26 @@ export type SimulatorTransport = (request: SimulatorRequest) => Promise<{ status
 
 /** The simulator and the on-device agent accept at most this many plan edges. */
 export const MAX_PLAN_EDGES = 4_000;
+
+/**
+ * The last fix the server confirmed and its search zone, from GET /trips/:id. The fix is what the phone sent;
+ * the zone is the server's estimate. Both exist only while the server holds an alert with a zone.
+ */
+export function serverEvidence(view: Partial<PspTripView> | undefined): Pick<CheckInState, "point" | "serverZone"> {
+  const out: Pick<CheckInState, "point" | "serverZone"> = {};
+  const fix = view?.last_confirmed_fix;
+  if (fix && Number.isFinite(fix.lat) && Number.isFinite(fix.lon)) {
+    out.point = { position: [fix.lon, fix.lat], at: atUtcPlus5(fix.received_at_ms), accuracyM: fix.accuracy_m ?? null };
+  }
+  const zone = view?.predicted_zone;
+  if (zone?.intervals.length) {
+    out.serverZone = {
+      intervals: zone.intervals.map(({ edge_id, from_m, to_m, priority }) => ({ edge_id, from_m, to_m, ...(priority ? { priority } : {}) })),
+      generatedAt: atUtcPlus5(zone.generated_at_ms), synthetic: zone.synthetic,
+    };
+  }
+  return out;
+}
 
 export class PspRefusal extends Error {
   readonly code: string;
@@ -121,9 +142,11 @@ export function createSimulatorCheckIn(options: SimulatorOptions) {
     if (!status) {
       return { ...initialCheckIn, phase: "pending", graceMin: (registration?.grace_s ?? 3_600) / 60, pendingAt };
     }
+    const phase = phases[status.state];
     return {
-      phase: phases[status.state], graceMin: status.grace_s / 60, pendingAt,
+      phase, graceMin: status.grace_s / 60, pendingAt,
       confirmedAt: atUtcPlus5(status.check_in_at_ms), alertAt: atUtcPlus5(status.alert_at_ms),
+      ...(phase === "alert" || phase === "recovery" ? serverEvidence(status as Partial<PspTripView>) : {}),
     };
   }
 

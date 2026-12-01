@@ -10,8 +10,6 @@ import type { SimulatorTransport } from "./domain/psp-provider.ts";
 import { createAgentCheckIn } from "./domain/agent-checkin.ts";
 import type { CheckInProvider } from "./domain/check-in.ts";
 import { createNativeAi } from "./domain/native-ai.ts";
-import { webKeyStore } from "./domain/online.ts";
-import type { KeyStorePort } from "./domain/online.ts";
 import type { NativeAi } from "./domain/native-ai.ts";
 import { startWebviewAgent } from "./domain/webview-agent.ts";
 
@@ -68,24 +66,6 @@ export function signalPort(): SignalPort | undefined {
       if (!native("MobilePermissions")) return true;
       return (await Permissions.request({ permission: "location" })).location === "granted";
     },
-  };
-}
-
-const SecretStore = registerPlugin<{
-  get(options: { name: string }): Promise<{ value: string | null }>;
-  set(options: { name: string; value: string }): Promise<void>;
-  remove(options: { name: string }): Promise<void>;
-}>("SecretStore");
-const ONLINE_KEY = "anthropic.key";
-
-/** The traveller's API key: Android Keystore in the app, plain web storage in a browser build. */
-export function onlineKeyStore(): KeyStorePort {
-  if (!native("SecretStore")) return webKeyStore;
-  return {
-    protected: true,
-    read: () => SecretStore.get({ name: ONLINE_KEY }).then(result => result.value),
-    save: value => SecretStore.set({ name: ONLINE_KEY, value }),
-    remove: () => SecretStore.remove({ name: ONLINE_KEY }),
   };
 }
 

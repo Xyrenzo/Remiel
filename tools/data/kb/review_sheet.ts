@@ -1,6 +1,6 @@
 // usage: node tools/data/kb/review_sheet.ts — writes docs/kb_review_batch1.md from data/kb/places.jsonl.
 import { readFileSync, writeFileSync } from 'node:fs';
-import type { KbPlace } from '../../../packages/contracts/src/kb.ts';
+import type { KbPlace, KbSourceKind } from '../../../packages/contracts/src/kb.ts';
 
 const places = new Map(readFileSync('data/kb/places.jsonl', 'utf8').trim().split('\n')
   .map((line) => JSON.parse(line) as KbPlace).map((p) => [p.id, p]));
@@ -20,26 +20,25 @@ const LABELS: Record<string, string> = {
   medical: 'Медицина', access: 'Подъезд', safety: 'Безопасность', permit: 'Разрешение', heritage: 'Охранный статус',
   status: 'Статус работы',
 };
-const SOURCE_KINDS: Record<string, string> = {
+const SOURCE_KINDS: Record<KbSourceKind, string> = {
   unesco: 'ЮНЕСКО', official: 'официальный', law: 'правовой акт', osm: 'OpenStreetMap', wikidata: 'Wikidata',
-  media: 'СМИ', guide: 'турсайт',
+  media: 'СМИ', guide: 'турсайт', encyclopedia: 'энциклопедия', dataset: 'набор данных',
 };
 const cell = (v: string) => v.replaceAll('|', '\\|');
 const total = GROUPS.reduce((n, [, ids]) => n + ids.length, 0);
 
 const out: string[] = [
   '# Проверка базы знаний, пакет 1', '',
-  '<!-- Файл создаётся скриптом tools/data/kb/review_sheet.ts. Решения пишите в чат или в копию файла. -->', '',
-  `Здесь ${total} записей. **Человек их ещё не проверял.** Статус каждой записи \`needs_review\`; он меняется только после вашего подтверждения.`, '',
+  '<!-- Файл создаётся скриптом tools/data/kb/review_sheet.ts. -->', '',
+  `Здесь ${total} записей. Статусы имён и текстов приведены по текущей базе. Подтверждение пользователя по §6.1 описано в [манифесте базы](../data/manifests/kb.json).`, '',
   'Статистики использования нет. В пакет вошли ключевые места из задания и записи, которые часто встречаются в тестовых вопросах и разметке репозитория.', '',
-  'Тексты написаны ИИ-ассистентом по указанным источникам (ru). Версии kk и en являются машинным переводом. Названия отмечены `needs_review` или `machine_translated`. Полные тексты на трёх языках лежат в `data/kb/places.jsonl`.', '',
-  '**Как ответить:** по каждой записи напишите «верно» или «исправить: …» и укажите её ID. Если вы подтверждаете только часть (например, только русский текст), так и напишите.', '',
-  '## Что проверить в первую очередь', '',
+  'Тексты подготовлены с помощью ИИ по указанным источникам. Полные тексты на трёх языках и сведения об их происхождении хранятся в `data/kb/places.jsonl`.', '',
+  '## Сведения об источниках', '',
   '1. **Телефоны ДЧС** (`dchs-mangystau`) и управления туризма. Они взяты со страниц gov.kz 29.11.2026. Откройте страницы и сверьте номера; звонить на экстренные номера для проверки не нужно.',
   '2. **Бекет-Ата.** Консультативный орган ИКОМОС [рекомендовал включить объект без Бекет-Ата](https://whc.unesco.org/document/227358). Комитет в [решении 48 COM 8B.20](https://whc.unesco.org/en/decisions/9174/) включил все пять частей по критериям (ii) и (iii). Это видно по копии страницы решения, сохранённой с сайта ЮНЕСКО; [сообщение МИД РК](https://www.gov.kz/memleket/entities/mfa/press/news/details/1263660?lang=en) тоже называет пять мечетей. Откройте решение в браузере и подтвердите.',
   '3. **Плато Устюрт** не входит в Список всемирного наследия. [Страница Предварительного списка](https://whc.unesco.org/en/tentativelists/6571/) (копия от 29.11.2026): «Ustyurt: Landscapes and Aran Hunting Traps», подано 25.08.2021. Прежнее название в базе было неточным и исправлено. О [подаче номинации](https://caspianpost.com/culture/kazakhstan-submits-dossier-for-ustyurt-s-unesco-nomination) в сентябре 2025 года известно только из СМИ; на какой стадии она сейчас, неизвестно. Устюртский заповедник и плато в базе записаны отдельно.',
   '4. **Заповедник и Карынжарык.** Разрешение, сезон и запрет спуска взяты из СМИ (Lada.kz). Официальный документ с этими правилами не найден.',
-  '5. **Правила посещения святынь.** Ни у одного из 10 сакральных объектов базы нет поля `rules`. Текст правил в официальном или первичном источнике пока не найден. В решении ЮНЕСКО упоминаются нормы поведения, связанные с духовными практиками, без перечисления самих норм. Рекомендация в `data/mitigations.csv` предлагает уточнить правила у смотрителей или управляющей организации. Если у вас есть документ музея-заповедника или другой официальный текст, пришлите ссылку.',
+  '5. **Правила посещения святынь.** Общие правила поведения в мечети из публикации ДУМК помечаются `scope: general`. Отдельные официальные правила посещения объектов в базе отсутствуют.',
   '6. Записи, основанные только на OpenStreetMap, имеют низкую или среднюю достоверность. Координаты показывают точку на карте. Они не подтверждают, что туда можно проехать.', '',
 ];
 
@@ -65,7 +64,10 @@ for (const [title, ids] of GROUPS) {
       const geo = p.sources.find((s) => s.id === p.geo?.source_id);
       out.push(`- **Точка на карте:** ${p.coordinates[1]}, ${p.coordinates[0]} ([источник](${geo?.url})); привязка к графу дорог: ${p.graph.node_id ? `есть, ${p.graph.snap_distance_m} м от точки` : 'нет'}.`);
     }
-    out.push('', 'Статус: `needs_review` · Решение: ☐ верно ☐ исправить', '');
+    const reviewed = [p.names_i18n, ...Object.values(p.fields).map((field) => field.i18n)]
+      .every((meta) => Object.values(meta).every(({ status }) => status === 'reviewed_user'));
+    const reviewStatus = reviewed ? '`reviewed_user`' : 'см. статусы языковых версий в базе';
+    out.push('', `Статус: ${reviewStatus}`, '');
   }
 }
 writeFileSync('docs/kb_review_batch1.md', `${out.join('\n').trimEnd()}\n`);

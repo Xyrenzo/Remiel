@@ -1,6 +1,15 @@
 /** Longitude, latitude in decimal degrees, in the same order as GeoJSON. */
 export type WeatherCoordinate = readonly [longitude: number, latitude: number];
 
+/** One leg of the planned trip between two of its points, with its own departure and arrival. */
+export interface WeatherLegPlan {
+  /** Trip day number (the trip input's `day`). */
+  readonly day: number;
+  readonly route: readonly WeatherCoordinate[];
+  readonly departureAtMs: number;
+  readonly arrivalAtMs: number;
+}
+
 export interface WeatherTripPlan {
   /** Geometry of the planned route, including its start and destination. */
   readonly route: readonly WeatherCoordinate[];
@@ -8,11 +17,18 @@ export interface WeatherTripPlan {
   readonly arrivalAtMs: number;
   /** Injected evaluation time. All timestamps are Unix milliseconds. */
   readonly nowMs: number;
+  /**
+   * The legs with their own times. With them, passage times follow each leg, so stops and nights between
+   * legs are not spread over the drive, and the result also has the weather of each day.
+   */
+  readonly legs?: readonly WeatherLegPlan[];
 }
 
 export interface WeatherRouteSample {
   readonly coordinates: WeatherCoordinate;
   readonly atMs: number;
+  /** Trip day of the leg the sample lies on, when the plan has legs. */
+  readonly day?: number;
 }
 
 export interface ForecastHour {
@@ -88,8 +104,15 @@ export type WeatherFieldProvenance = {
   readonly confidence: null;
 };
 
+/** `climatology_fill`: route points passed after the forecast's last hour take the climatology instead. */
 export type WeatherWarning = 'stale_forecast' | 'forecast_not_applicable' | 'forecast_incomplete'
-  | 'climatology_only' | 'climatology_outside_grid';
+  | 'climatology_only' | 'climatology_outside_grid' | 'climatology_fill';
+
+/** The weather of one trip day: the worst value of the samples on that day's legs. */
+export interface WeatherDayResult {
+  readonly day: number;
+  readonly weather: WeatherTripInput;
+}
 
 export interface WeatherTripResult {
   readonly weather: WeatherTripInput;
@@ -98,4 +121,6 @@ export interface WeatherTripResult {
   readonly cache: WeatherCacheAge | null;
   readonly climatologyPeriod: WeatherClimatology['period'] | null;
   readonly warnings: readonly WeatherWarning[];
+  /** Per trip day, ascending, when the plan has legs. */
+  readonly days?: readonly WeatherDayResult[];
 }

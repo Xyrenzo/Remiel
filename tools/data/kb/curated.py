@@ -3,7 +3,7 @@
 Rules of this file:
   * every sentence must be supported by a source listed on the record;
   * sacred sites get `rules` only from an official / UNESCO / legal source (none found => absent);
-  * ru is authored by an AI assistant, kk and en are machine translations; nothing is human verified;
+  * ru is authored by an AI assistant, kk and en are machine translations; see data/manifests/kb.json for the published review status;
   * coordinates always come from the referenced OSM object (never typed by hand).
 """
 

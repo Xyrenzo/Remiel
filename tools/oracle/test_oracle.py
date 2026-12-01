@@ -117,3 +117,34 @@ class Sun(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NightRule(unittest.TestCase):
+    """A node without coordinates or night windows takes a regional stand-in sunset (core model/night.ts),
+    and a trip that ends at a point marked only as a sight is not checked for after_sunset."""
+
+    def setUp(self):
+        import tempfile
+        features = [{"type": "Feature", "geometry": None, "properties": {
+            "id": e, "from": a, "to": b, "length_km": km, "surface": "asphalt", "offroad": False,
+            "requires_4wd": False, "no_coverage": False, "sor": False, "open_terrain": False, "restricted": False}}
+            for e, a, b, km in (("AB", "A", "B", 60), ("BC", "B", "C", 30))]
+        handle = tempfile.NamedTemporaryFile("w", suffix=".geojson", delete=False, encoding="utf-8")
+        json.dump({"type": "FeatureCollection", "features": features}, handle)
+        handle.close()
+        self.graph = Graph.load(Path(handle.name))
+        self.base = {"vehicle": {"drive": "4WD", "full_range_km": 1000, "fuel_fraction": 1}, "vehicles": 2,
+                     "people": 2, "water_l": 30, "weather": {"temp_c": 18, "gust_m_s": 3, "rain_72h_mm": 0}}
+
+    def trip(self, start, **day):
+        return {"trip_id": "T", "days": [{"day": 1, "nodes": ["A", "C"], "start_at": start, "stops": [], **day}], **self.base}
+
+    def test_regional_sunset_instead_of_missing_data(self):
+        self.assertEqual(assess(self.trip("2026-11-28T09:00:00+05:00"), self.graph)["risk"], "green")
+        night = assess(self.trip("2026-11-28T22:30:00+05:00"), self.graph)
+        self.assertEqual(night["risk"], "yellow")
+        self.assertEqual([f["code"] for f in night["factors"]], ["after_sunset"])
+
+    def test_trip_ending_at_a_sight_is_not_checked(self):
+        sight = self.trip("2026-11-28T22:30:00+05:00", points=[{"node": "C", "type": "sight"}])
+        self.assertEqual(assess(sight, self.graph)["risk"], "green")

@@ -4,10 +4,13 @@
     python tools/eval/evaluate.py --split val                    # CLI from apps/cli
     python tools/eval/evaluate.py --split val --kb data/kb/places.jsonl
     python tools/eval/evaluate.py --split val --oracle           # self-check of the harness
-    python tools/eval/evaluate.py --split test --out .cache/qa-test/screening.json
+    python tools/eval/evaluate.py --split dev                    # development questions (tuned on)
 
-Train and val commands are run twice and checked for byte-identical outputs.
-The held-out test runs once. Latency is the wall time of the whole batch divided by the number of
+Splits (ТЗ §6.3, since 2026-12-01): `val` is frozen and never used for tuning: the questions are the former
+held-out test, the trips are the assess validation frozen on 2026-11-29 (data/manifests/val_freeze.json).
+`dev` holds the former val questions, which the assistant was tuned on. `train` is unchanged.
+
+Every split is run twice and checked for byte-identical outputs. Latency is the wall time of the whole batch divided by the number of
 records (ТЗ §7.2). With --cli for a container, pass --workdir inside the mounted repo.
 Automatic ask scoring is a screening step: every score other than +1 is listed under
 needs_manual_audit.
@@ -196,10 +199,12 @@ def evaluate_ask(split: str, cli: list[str] | None, region: str | None, work: Pa
             graph = graph_path(name, region)
             if graph is None or not graph.is_file():
                 raise SystemExit(f"Missing graph for {name}: run node tools/data/geo/materialize.ts")
-            # Only the matching split is passed for trip-aware scenarios.
+            # Only the matching split is passed for trip-aware scenarios: its labelled trips and the unlabelled
+            # trips that exist only as context for its questions (trips_<split>_context.jsonl).
             trip_file = folder / "trips.jsonl"
             trip_ids = {questions[g["qid"]].get("context", {}).get("trip_id") for g in group} - {None}
-            trips = ([trip for trip in read_jsonl(DATA / f"trips_{split}.jsonl")
+            sources = [DATA / f"trips_{split}.jsonl", DATA / f"trips_{split}_context.jsonl"]
+            trips = ([trip for source in sources if source.is_file() for trip in read_jsonl(source)
                       if trip["trip_id"] in trip_ids] if trip_ids else [])
             if len(trips) != len(trip_ids):
                 raise SystemExit(f"Ask data references a trip outside {split}")
@@ -207,8 +212,7 @@ def evaluate_ask(split: str, cli: list[str] | None, region: str | None, work: Pa
             argv = ("--trips", str(trip_file), "--kb", str(kb_path))
             if lexical:
                 argv += ("--no-dense",)
-            run = run_cli(cli, "ask", "--questions", source, graph, folder, argv,
-                          attempts=1 if split == "test" else 2)
+            run = run_cli(cli, "ask", "--questions", source, graph, folder, argv, attempts=2)
             rows = {r.get("qid"): r for r in run["rows"]}
             calc = run["calc"]
             runs.append({"graph": name, "records": len(group), "outputs": len(run["rows"]),
@@ -258,12 +262,12 @@ def kb_for_run(split: str, work: Path) -> Path:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split", choices=["train", "val", "test"], default="val")
+    parser.add_argument("--split", choices=["train", "dev", "val"], default="val")
     parser.add_argument("--cli", help="command as a JSON array or a shell-like string")
     parser.add_argument("--oracle", action="store_true", help="self-check: score the oracle itself")
     parser.add_argument("--region-graph")
     parser.add_argument("--answers", help="score an existing answers.jsonl instead of running ask")
-    parser.add_argument("--kb", type=Path, help="alternate KB; val and test default to their frozen snapshots")
+    parser.add_argument("--kb", type=Path, help="alternate KB; val defaults to its frozen snapshot")
     parser.add_argument("--lexical", action="store_true", help="pass --no-dense for the keyword baseline")
     parser.add_argument("--skip", choices=["assess", "ask"])
     parser.add_argument("--workdir", help="keep inputs/outputs here (needed for containers)")
@@ -292,7 +296,7 @@ def main() -> int:
         "ask": None if kb is None else evaluate_ask(
             args.split, cli, args.region_graph, work, args.answers, kb, args.lexical, args.artifacts_dir),
     }
-    report_dir = ROOT / ".cache" / "qa-test" if args.split == "test" else HERE / "results"
+    report_dir = HERE / "results"
     out = Path(args.out) if args.out else report_dir / (
         f"{args.split}{'.oracle-selfcheck' if args.oracle else ''}.json")
     out.parent.mkdir(parents=True, exist_ok=True)

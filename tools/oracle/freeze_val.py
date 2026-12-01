@@ -1,8 +1,12 @@
-"""Freeze the validation or held-out test inputs by SHA-256.
+"""Freeze the validation inputs by SHA-256 (ТЗ §6.3: fixed before final measurements, never tuned on).
 
 The original freeze (`frozen_at`, `files`) is never rewritten. A later intentional change of the
 evaluation environment is appended to `repins` with its time, reason, evidence and new hashes.
 Only the road graph and mitigations.csv can be re-pinned; questions, gold, trips and labels cannot.
+
+`origin` (optional) records where a file came from: its earlier path and the archived freeze manifest that
+pinned it. `--check` also verifies that each such file still has the hash that manifest recorded, so a
+renamed split can be traced to its first freeze.
 """
 from __future__ import annotations
 
@@ -22,16 +26,12 @@ VAL_PATHS = (
     "data/qa_labels/val.gold.jsonl",
     "data/trips_val.jsonl",
     "data/trips_labels/val.labels.jsonl",
+    "data/trips_val_context.jsonl",
     "data/trips_graphs/synthetic.geojson",
     "data/geo/roads.geojson",
     "data/mitigations.csv",
 )
-TEST_PATHS = (
-    "data/qa_test.jsonl",
-    "data/qa_labels/test.gold.jsonl",
-    "data/trips_test.jsonl",
-    "data/geo/roads.geojson",
-)
+RECORD_KEYS = ("freeze_version", "frozen_at", "files", "kb", "questions_by_language", "unanswerable")
 KB = "data/kb/places.jsonl"
 REPINNABLE = frozenset({"data/geo/roads.geojson", "data/mitigations.csv"})
 # Committed copies of pinned KB snapshots, so a clone without the development history can verify them.
@@ -65,11 +65,24 @@ def effective_files(frozen):
     return files
 
 
-def record(commit, split, paths, pinned_sha=None):
+def check_origin(frozen):
+    """Each file listed in `origin` must still have the hash its archived freeze recorded."""
+    problems = []
+    for path, source in frozen.get("origin", {}).items():
+        archived = json.loads((ROOT / source["manifest"]).read_text(encoding="utf-8"))
+        recorded = effective_files(archived).get(source["path"])
+        if recorded is None:
+            problems.append(f"{path}: {source['path']} is not in {source['manifest']}")
+        elif sha(ROOT / path) != recorded:
+            problems.append(f"{path}: hash differs from {source['path']} in {source['manifest']}")
+    return problems
+
+
+def record(commit, split, paths, pinned_sha=None, version=1):
     gold = [json.loads(line) for line in (DATA / f"qa_labels/{split}.gold.jsonl")
             .read_text(encoding="utf-8").splitlines()]
     return {
-        "freeze_version": 1,
+        "freeze_version": version,
         "frozen_at": datetime.now(UTC5).isoformat(timespec="seconds"),
         "files": {path: sha(ROOT / path) for path in paths},
         "kb": {"path": KB, "commit": commit, "sha256": hashlib.sha256(kb_blob(commit, split, pinned_sha)).hexdigest()},
@@ -80,17 +93,17 @@ def record(commit, split, paths, pinned_sha=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split", choices=("val", "test"), default="val")
+    parser.add_argument("--split", choices=("val",), default="val")
     parser.add_argument("--kb-commit", help="pin the KB used for gold; required to create a freeze")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     manifest = DATA / "manifests" / f"{args.split}_freeze.json"
-    paths = VAL_PATHS if args.split == "val" else TEST_PATHS
+    paths = VAL_PATHS
     if args.check:
         frozen = json.loads(manifest.read_text(encoding="utf-8"))
-        expected = {key: value for key, value in frozen.items() if key != "repins"}
+        expected = {key: value for key, value in frozen.items() if key in RECORD_KEYS}
         expected["files"] = effective_files(frozen)
-        current = record(frozen["kb"]["commit"], args.split, paths, frozen["kb"]["sha256"])
+        current = record(frozen["kb"]["commit"], args.split, paths, frozen["kb"]["sha256"], frozen["freeze_version"])
         current["frozen_at"] = frozen["frozen_at"]
         if current != expected:
             for path in paths:
@@ -100,9 +113,14 @@ def main():
                 if current[key] != expected[key]:
                     print("changed:", key)
             return 1
+        problems = check_origin(frozen)
+        if problems:
+            print("\n".join(problems))
+            return 1
         repins = frozen.get("repins", [])
         note = f"; {len(repins)} documented re-pin(s), last {repins[-1]['pinned_at']}" if repins else ""
-        print(f"Verified {len(paths)} files and pinned KB from {frozen['frozen_at']}{note}")
+        traced = f"; {len(frozen.get('origin', {}))} file(s) traced to earlier freezes" if frozen.get("origin") else ""
+        print(f"Verified {len(paths)} files and pinned KB from {frozen['frozen_at']}{note}{traced}")
         return 0
     if not args.kb_commit:
         parser.error("--kb-commit is required to create the freeze")

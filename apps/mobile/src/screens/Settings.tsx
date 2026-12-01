@@ -9,8 +9,6 @@ import type { MobileServices } from "../services.ts";
 import type { RegionState } from "../App.tsx";
 import { AppMark, Field, Icon, Notice, Segmented, SectionTitle } from "../ui.tsx";
 import { AiPanel } from "./AiPanel.tsx";
-import { OnlineSettings } from "./OnlineSettings.tsx";
-import { onlineAvailable } from "../domain/online.ts";
 
 const themes: { value: Theme; label: TextKey }[] = [
   { value: "system", label: "themeSystem" }, { value: "light", label: "themeLight" },
@@ -88,7 +86,6 @@ export function Settings({ t, settings, change, services, region, openDeveloper 
       <p className="muted">{t("kbCount", { count: services.kbPlaces().length })}</p>
     </section>
 
-    {onlineAvailable && <OnlineSettings t={t} settings={settings} change={change} keys={services.onlineKeys} />}
 
     {services.ai && <section className="card">
       <SectionTitle>{t("aiTitle")}</SectionTitle>

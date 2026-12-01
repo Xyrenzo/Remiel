@@ -8,8 +8,8 @@ const checkinAt = '2026-11-28T18:00:00+05:00';
 test('SOS asks for coordinates and preserves the entered check-in time', () => {
   for (const coordinates of [undefined, [51, 91] as [number, number]]) {
     const result = buildSos({ description: 'x', checkin_at: checkinAt, ...(coordinates && { coordinates }) });
-    assert.deepEqual([result.status, result.text, result.length, result.checkin_at, result.missing],
-      ['needs_coordinates', '', 0, checkinAt, ['coordinates']]);
+    assert.deepEqual([result.status, result.text, result.length, result.checkin_at, result.missing, result.truncated],
+      ['needs_coordinates', '', 0, checkinAt, ['coordinates'], []]);
   }
 });
 
@@ -22,21 +22,31 @@ test('SOS includes only supplied values and transliterates Kazakh and Russian', 
   assert.equal(result.length, result.text.length);
   assert.equal(result.status_label.ru, 'Подготовлено к отправке');
   assert.deepEqual(result.missing, []);
+  assert.deepEqual(result.truncated, []);
   assert.deepEqual(buildSos({ coordinates: [51, 43], description: '' }).missing,
     ['people', 'vehicle', 'water_l', 'description']);
   assert.equal(transliterate('Қоңыр Шаңғы'), 'Qongyr SHangghy');
 });
 
-test('SOS shortens the description before the vehicle and preserves the coordinates', () => {
+test('a long vehicle cannot push the incident out: both are shortened and reported (ТЗ §4.10, DEF-16)', () => {
   const coordinates: [number, number] = [51.4321234, 43.25123456789];
-  const vehicle = 'V'.repeat(100);
-  const result = buildSos({ coordinates, people: 4, water_l: '10.5', vehicle, description: 'D'.repeat(300) });
-  assert.ok(result.text.startsWith('SOS 43.25123456789,51.4321234 P=4 CAR=' + vehicle + ' W=10.5L'));
+  // Coordinates are rounded to 5 decimals (about 1 m), never cut.
+  const base = 'SOS 43.25123,51.43212 P=4';
+  const result = buildSos({ coordinates, people: 4, water_l: '10.5', vehicle: 'V'.repeat(100), description: 'D'.repeat(300) });
+  assert.equal(result.text, `${base} CAR=${'V'.repeat(24)} W=10.5L ${'D'.repeat(97)}`);
   assert.equal(result.text.length, 160);
+  assert.deepEqual(result.truncated, ['vehicle', 'description']);
 
-  const longer = buildSos({ coordinates, people: 4, water_l: '10.5', vehicle: vehicle.repeat(5), description: 'D' });
-  assert.match(longer.text, /^SOS 43\.25123456789,51\.4321234 P=4 CAR=V+ W=10\.5L$/);
+  // A short description is kept whole; the vehicle takes the rest of the room.
+  const longer = buildSos({ coordinates, people: 4, water_l: '10.5', vehicle: 'V'.repeat(500), description: 'Stuck in sor' });
+  assert.equal(longer.text, `${base} CAR=${'V'.repeat(109)} W=10.5L Stuck in sor`);
   assert.equal(longer.text.length, 160);
+  assert.deepEqual(longer.truncated, ['vehicle']);
+
+  // Without a description the vehicle may use all of it.
+  const alone = buildSos({ coordinates, people: 4, water_l: '10.5', vehicle: 'V'.repeat(500), description: '' });
+  assert.equal(alone.text.length, 160);
+  assert.deepEqual(alone.missing, ['description']);
 });
 
 test('property: any SOS payload fits one 160-character ASCII SMS', () => {
@@ -49,6 +59,13 @@ test('property: any SOS payload fits one 160-character ASCII SMS', () => {
     assert.equal(result.status, 'prepared');
     assert.ok(result.text.length <= 160);
     assert.match(result.text, /^[ -~]+$/);
-    assert.ok(result.text.startsWith(`SOS ${lat},${lon}`));
+    const rounded = (value: number) => String(Number(value.toFixed(5)) + 0);
+    assert.ok(result.text.startsWith(`SOS ${rounded(lat)},${rounded(lon)}`));
+    // Every supplied part is in the message, at least its beginning.
+    const incident = transliterate(description);
+    if (incident) assert.ok(result.text.includes(incident.slice(0, 20).trimEnd()), result.text);
+    const car = transliterate(vehicle);
+    if (car) assert.ok(result.text.includes(` CAR=${car.slice(0, 20).trimEnd()}`), result.text);
+    assert.ok(result.truncated.every(field => field === 'vehicle' || field === 'description'));
   }), { seed: 16004, numRuns: 300 });
 });

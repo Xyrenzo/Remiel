@@ -6,7 +6,7 @@ import navigationConfig from "../../../config/navigation.json?raw";
 import turnRestrictions from "../../../data/geo/turn_restrictions.json?raw";
 import sampleRecording from "./data/obd-replay.synthetic.jsonl?raw";
 import type { AskKbPlace } from "@remiel/ai";
-import { agentRuntimeChoice, composeSms, nativeAi, obdPort, onlineKeyStore, readSignal, readVehicle, signalPort } from "./bridge.ts";
+import { agentRuntimeChoice, composeSms, nativeAi, obdPort, readSignal, readVehicle, signalPort } from "./bridge.ts";
 import type { AgentRuntimeChoice, ObdPort, SignalPort } from "./bridge.ts";
 import type { NativeAi } from "./domain/native-ai.ts";
 import type { Answer, Question } from "./domain/assistant.ts";
@@ -15,7 +15,6 @@ import { createEngineClient } from "./domain/engine-client.ts";
 import type { EngineSetup, RegionInfo } from "./domain/engine-host.ts";
 import type { ObservedSummary } from "./domain/observed.ts";
 import type { SignalSample } from "@remiel/coverage";
-import type { KeyStorePort } from "./domain/online.ts";
 import type { AssessOptions, RoutePreview } from "./domain/engine.ts";
 import type { PlaceChoice, SnappedPoint } from "./domain/places.ts";
 import type { Language } from "./i18n/index.ts";
@@ -45,7 +44,6 @@ export interface MobileServices {
   /** Applies the phone's signal log to the app's copy of the road graph. */
   observe(samples: SignalSample[]): Promise<ObservedSummary>;
   /** The traveller's own API key for online answers. */
-  onlineKeys: KeyStorePort;
   /** APK only: coverage readings and the trip service's signal log. */
   signal?: SignalPort;
   ask(question: Question, trip: TripInput): Promise<Answer>;
@@ -56,6 +54,8 @@ export interface MobileServices {
   composeSms(body: string): Promise<boolean>;
   /** Developer in-app check-in simulator: a simulated fix and reachable zone. */
   demoSearch(input: TripInput, alertAt: string): Promise<Pick<CheckInState, "point" | "zone"> | null>;
+  /** The server's search zone as map lines, drawn with the phone's regional graph. */
+  zoneLines(intervals: NonNullable<CheckInState["serverZone"]>["intervals"]): Promise<{ ranked: { line: [number, number][]; priority: 1 | 2 | 3 }[]; missing: number }>;
   readVehicle?: () => Promise<VehicleReading | null>;
   readSignal?: () => Promise<NetworkSample | null>;
   checkIn?: CheckInProvider;
@@ -120,7 +120,6 @@ export function createMobileServices(): MobileServices {
     preview: input => engine.call({ method: "preview", input, routeId: null }),
     observe: samples => engine.call({ method: "observe", samples, now: Date.now() }),
     signal: signalPort(),
-    onlineKeys: onlineKeyStore(),
     ask: async (question, trip) => {
       const dense = await ai?.dense(kb);
       engine.useEmbedder(dense);
@@ -138,6 +137,7 @@ export function createMobileServices(): MobileServices {
     obd: features["vehicle.obd"] ? obdPort() : undefined,
     composeSms,
     demoSearch: (input, alertAt) => engine.call({ method: "demoSearch", input, alertAt }),
+    zoneLines: intervals => engine.call({ method: "zoneLines", intervals }),
     readSignal,
     readVehicle,
     ...window.remielMobileServices,

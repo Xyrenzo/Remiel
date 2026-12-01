@@ -43,3 +43,24 @@ th, td { padding: .6rem .7rem; border-bottom: 1px solid var(--border); }
 details { margin: .55rem 0; overflow-wrap: anywhere; }
 summary { cursor: pointer; }
 .alert form { margin-top: .8rem; }
+.map-section { margin: .9rem 0; }
+.map-holder { border: 1px solid var(--border); border-radius: .5rem; padding: 1rem; background: #faf8f3; }
+.zmap { display: grid; gap: .55rem; }
+.zmap-toolbar { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center; }
+.zmap-views, .zmap-zoom { display: flex; flex-wrap: wrap; gap: .35rem; }
+.zmap-views button { padding: .4rem .7rem; font-size: .92rem; }
+.zmap-views button[aria-pressed="true"] { background: var(--teal); color: #fff; border-color: var(--teal); }
+.zmap-zoom button.icon { width: 2.3rem; padding: .35rem 0; font-size: 1.15rem; line-height: 1; }
+.zmap-frame { border: 1px solid #d8d1c2; border-radius: .55rem; overflow: hidden; background: #faf8f3; box-shadow: inset 0 0 0 1px #fff; }
+.zone-map { display: block; width: 100%; height: auto; touch-action: none; cursor: grab; user-select: none; }
+.zone-map.dragging { cursor: grabbing; }
+.zmap-legend { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+.zmap-toggle { display: flex; align-items: center; gap: .6rem; width: 100%; text-align: left; background: #fff; color: #152731; border: 1px solid var(--border); font-weight: 400; padding: .4rem .6rem; }
+.zmap-toggle[aria-pressed="false"] { opacity: .45; }
+.zmap-toggle[aria-pressed="false"] .zmap-legend-text { text-decoration: line-through; }
+.zmap-badge { flex: none; display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; color: #fff; font-weight: 800; font-size: .85rem; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #d8d1c2; }
+.zmap-legend-text { font-size: .93rem; }
+.zmap-km { color: var(--muted); }
+.zmap-static { display: flex; align-items: center; gap: .6rem; padding: .25rem .6rem; font-size: .93rem; color: #33474f; }
+.zmap-dot { flex: none; width: .9rem; height: .9rem; margin: 0 .3rem; border-radius: 50%; background: #1b5fb3; box-shadow: 0 0 0 3px #fff, 0 0 0 7px #1b5fb355; }
+.zmap-caption { margin: 0; font-size: .9rem; color: var(--muted); }

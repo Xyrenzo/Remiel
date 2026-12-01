@@ -239,3 +239,55 @@ test('aborts an unresponsive fetch and a stalled JSON body', async () => {
     assert.equal(signal?.aborted, true);
   }
 });
+
+test('legs keep their own times: a stop between legs is not spread over the drive, and each day gets its weather', () => {
+  // 1 h to B, a 3 h stop, 1 h to C. Without legs the middle of the route would be dated during the stop.
+  const legs = [
+    { day: 1, route: [[51, 44], [51.3, 44]] as const, departureAtMs: departure, arrivalAtMs: departure + HOUR_MS },
+    { day: 1, route: [[51.3, 44], [51.6, 44]] as const, departureAtMs: departure + 4 * HOUR_MS, arrivalAtMs: departure + 5 * HOUR_MS },
+    { day: 2, route: [[51.6, 44], [51.9, 44]] as const, departureAtMs: departure + 24 * HOUR_MS, arrivalAtMs: departure + 25 * HOUR_MS },
+  ];
+  const tripPlan: WeatherTripPlan = {
+    route: [[51, 44], [51.3, 44], [51.6, 44], [51.9, 44]], departureAtMs: departure, arrivalAtMs: departure + 25 * HOUR_MS,
+    nowMs: departure, legs,
+  };
+  const samples = sampleWeatherRoute(tripPlan);
+  assert.ok(samples.length <= MAX_ROUTE_SAMPLES);
+  assert.ok(samples.every(sample => sample.day === 1 || sample.day === 2));
+  // No sample is dated inside the stop (between B's arrival and departure) or in the night.
+  assert.ok(samples.every(({ atMs }) => !(atMs > departure + HOUR_MS && atMs < departure + 4 * HOUR_MS)));
+  assert.ok(samples.every(({ atMs }) => !(atMs > departure + 5 * HOUR_MS && atMs < departure + 24 * HOUR_MS)));
+  assert.deepEqual(samples.filter(sample => sample.day === 2).map(sample => sample.atMs).sort((a, b) => a - b).at(0), departure + 24 * HOUR_MS);
+
+  // Day 2 is hotter: the trip value is the worst one, and each day keeps its own.
+  const hours = Array.from({ length: 240 }, (_, index) =>
+    ({ temp_c: start + index * HOUR_MS >= departure + 20 * HOUR_MS ? 30 : 10, gust_m_s: 3, precipitation_mm: 0 }));
+  const keys = [...new Map(samples.map(sample => [sample.coordinates.join(','), sample.coordinates])).values()];
+  const cache: WeatherForecastCache = {
+    kind: 'forecast', version: 1, fetchedAtMs: departure, model: 'ecmwf_ifs025',
+    points: keys.map(coordinates => ({ coordinates, modelCoordinates: coordinates, firstHourMs: start, hours })),
+  };
+  const result = weatherForTrip(tripPlan, cache);
+  assert.equal(result.source, 'cached_forecast');
+  assert.equal(result.weather.temp_c, 30);
+  assert.deepEqual(result.days?.map(day => [day.day, day.weather.temp_c]), [[1, 10], [2, 30]]);
+});
+
+test('points passed after the forecast horizon take the climatology instead of leaving the field empty', () => {
+  const late = start + 119 * HOUR_MS; // the fake forecast's last hour
+  const tripPlan: WeatherTripPlan = {
+    route: [[51, 44], [51.3, 44]], departureAtMs: late - HOUR_MS, arrivalAtMs: late + 3 * HOUR_MS, nowMs: departure,
+  };
+  const keys = [...new Map(sampleWeatherRoute(tripPlan).map(sample => [sample.coordinates.join(','), sample.coordinates])).values()];
+  const cache: WeatherForecastCache = {
+    ...fakeCache(), points: keys.map(coordinates => ({ ...fakeCache().points[0]!, coordinates, modelCoordinates: coordinates })),
+  };
+  const result = weatherForTrip(tripPlan, cache);
+  assert.equal(result.source, 'cached_forecast');
+  assert.ok(result.warnings.includes('climatology_fill'));
+  assert.ok(!result.warnings.includes('forecast_incomplete'));
+  assert.ok(Object.values(result.weather).every(value => value !== null));
+  assert.equal(result.provenance.temp_c.confidence, 'low');
+  assert.match(String(result.provenance.temp_c.source), /ERA5|Copernicus|climat/iu);
+  assert.deepEqual(result.climatologyPeriod, { startYear: 1991, endYear: 2020 });
+});

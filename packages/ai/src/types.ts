@@ -38,6 +38,8 @@ export interface AskKbField {
   readonly basis: 'stated' | 'inferred';
   readonly source_ids: readonly string[];
   readonly method?: string;
+  /** `general`: guidance published for every place of this kind, not rules issued for this site. */
+  readonly scope?: 'site' | 'general';
 }
 
 /** Read-only projection of the DATA-KB place contract. */
@@ -56,7 +58,11 @@ export interface RouteEndIds { from_place_id?: string; to_place_id?: string }
 
 export type CalcPart =
   | (RouteEndIds & { intent: 'sunset_eta'; arrival_at: string; sunset_at: string; margin_min: number })
-  | { intent: 'nearest_fuel' | 'nearest_medical' | 'nearest_water'; place_id: string; distance_km: number }
+  | {
+    intent: 'nearest_fuel' | 'nearest_medical' | 'nearest_water'; place_id: string; distance_km: number;
+    /** A station given only in the trip input (no KB record): its node and, if given, its name. */
+    station_node?: string; station_name?: string;
+  }
   | (RouteEndIds & { intent: 'route_howto'; distance_km: number; drive_min: number; arrival_at?: string })
   | { intent: 'trip_risk'; risk: 'green' | 'yellow' | 'red' };
 

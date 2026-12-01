@@ -9,7 +9,6 @@ import type { Region } from "./engine.ts";
 import type { Language } from "../i18n/index.ts";
 import { asText, readNodes } from "./trip.ts";
 import type { TripInput } from "./trip.ts";
-import type { OnlineEvidence } from "./online.ts";
 
 export interface Question {
   qid: string;
@@ -33,8 +32,6 @@ export interface Answer {
   missing: string[];
   /** The exact line `safetrip ask` writes for this question. */
   recordJsonl: string;
-  /** The raw offline answer and its calculations, for the optional online rephrasing. */
-  evidence: OnlineEvidence;
 }
 
 export function initialContext(trip: TripInput): Question["context"] {
@@ -89,6 +86,5 @@ export async function askOffline(
     missing: [...answer.missing],
     citations: answer.citations.map(uri => describe(uri, region.places, calculations)),
     recordJsonl: toJsonl([ordered(answer, ANSWER_KEY_ORDER)]),
-    evidence: { offline: answer, calculations: result.calc as unknown as OnlineEvidence["calculations"] },
   };
 }

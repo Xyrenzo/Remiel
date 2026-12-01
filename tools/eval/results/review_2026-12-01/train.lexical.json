@@ -1,0 +1,329 @@
+{
+  "split": "train",
+  "predictor": "node apps/cli/src/main.ts",
+  "git_sha": "707fadb4ecd93890fa38b5a91270ce8c5b5be6bc",
+  "git_dirty": true,
+  "generated_at": "2026-12-01T18:41:01+05:00",
+  "note": "Team-authored scenarios on synthetic and real road graphs, and sourced QA. Travel conditions are scenario inputs.",
+  "assess": null,
+  "ask": {
+    "overall": {
+      "questions": 216,
+      "plus1": 203,
+      "zero": 13,
+      "minus2": 0,
+      "score": 203,
+      "mean_score": 0.9398148148148148,
+      "correct_share": 0.9398148148148148
+    },
+    "per_language": {
+      "kk": {
+        "questions": 72,
+        "plus1": 60,
+        "zero": 12,
+        "minus2": 0,
+        "score": 60,
+        "mean_score": 0.8333333333333334,
+        "correct_share": 0.8333333333333334
+      },
+      "ru": {
+        "questions": 72,
+        "plus1": 71,
+        "zero": 1,
+        "minus2": 0,
+        "score": 71,
+        "mean_score": 0.9861111111111112,
+        "correct_share": 0.9861111111111112
+      },
+      "en": {
+        "questions": 72,
+        "plus1": 72,
+        "zero": 0,
+        "minus2": 0,
+        "score": 72,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      }
+    },
+    "per_category": {
+      "calc_distance": {
+        "questions": 6,
+        "plus1": 6,
+        "zero": 0,
+        "minus2": 0,
+        "score": 6,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "calc_sunset": {
+        "questions": 6,
+        "plus1": 6,
+        "zero": 0,
+        "minus2": 0,
+        "score": 6,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "kb": {
+        "questions": 54,
+        "plus1": 52,
+        "zero": 2,
+        "minus2": 0,
+        "score": 52,
+        "mean_score": 0.9629629629629629,
+        "correct_share": 0.9629629629629629
+      },
+      "kb_generated": {
+        "questions": 126,
+        "plus1": 115,
+        "zero": 11,
+        "minus2": 0,
+        "score": 115,
+        "mean_score": 0.9126984126984127,
+        "correct_share": 0.9126984126984127
+      },
+      "unavailable_live_or_private": {
+        "questions": 21,
+        "plus1": 21,
+        "zero": 0,
+        "minus2": 0,
+        "score": 21,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "unavailable_rules": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      }
+    },
+    "refusal_precision": 0.6486486486486487,
+    "refusal_recall": 1.0,
+    "citation_validity": 1.0,
+    "needs_manual_audit": [
+      {
+        "qid": "QA-kb-novoaleksandrovsky-fort-description-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: «Жаңа Александровск бекінісінен картада қалған».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QA-kb-tuzbair-viewpoint-description-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Смотровая точка на Тузбаир — «рассчитана».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-adai-ata-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Адай-Ата — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-airakty-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Айрақты — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-akpan-salt-flat-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Ақпан соры — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-aktau-history-museum-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Тарихи-өлкетану мұражайы (Ақтау) — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-beket-ata-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бекет-Ата — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-blue-bay-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Көгілдір шығанақ — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-bokty-mountain-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бөкті тауы — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-bozzhyra-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бозжыра — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-bozzhyra-viewpoint-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бозжыра шолу алаңы — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-kapamsay-viewpoint-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Қапамсай шатқалының шолу нүктесі — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-elevation-karaman-ata-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Қараман-Ата — «теңіз деңгейінен биіктікте орналасқан».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      }
+    ],
+    "runs": [
+      {
+        "graph": "region",
+        "records": 216,
+        "outputs": 216,
+        "duplicate_ids": 0,
+        "seconds": [
+          8.751788900000975,
+          8.818774700001086
+        ],
+        "reproducible": true,
+        "calc_reproducible": true,
+        "output_sha256": [
+          "74b98741fc8f3e50a9ee4fb22831a06a86a05d4e3ada43a5e4da3172bf4bc4e5",
+          "74b98741fc8f3e50a9ee4fb22831a06a86a05d4e3ada43a5e4da3172bf4bc4e5"
+        ],
+        "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+        "errors": [],
+        "stderr": [
+          "safetrip ask: 216 answers → C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\train_l\\ask_train_region\\qa.ask.1.jsonl (abstained 37); trips C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\train_l\\ask_train_region\\trips.jsonl",
+          "safetrip ask: 216 answers → C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\train_l\\ask_train_region\\qa.ask.2.jsonl (abstained 37); trips C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\train_l\\ask_train_region\\trips.jsonl"
+        ]
+      }
+    ],
+    "timing": {
+      "seconds_per_record": 0.0408,
+      "worst_batch_seconds_per_record": 0.0408,
+      "limit_s": 15.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "scoring": "automatic screening; entries in needs_manual_audit require a manual check",
+    "inputs_sha256": {
+      "questions": "0defa2129f96133d33fcbf2aa0cff5dde224a6c71ae3712b914bd3bfeac5e347",
+      "gold": "fe84d461eab4dd80ea55c696fa770a0f387dfae35d6e55164e2c3dbbba55468a",
+      "kb": "df9887b60ac2a134482861486866f4e65a46189ba4a55235b2847ccbac3abe8a"
+    }
+  }
+}

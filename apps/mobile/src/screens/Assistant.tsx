@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { isLanguage, languages } from "../i18n/index.ts";
-import type { Language, TextKey, Translate } from "../i18n/index.ts";
-import { rephrase } from "../domain/online.ts";
+import type { Language, Translate } from "../i18n/index.ts";
 import { citationKind, initialContext } from "../domain/assistant.ts";
 import type { Answer, Citation } from "../domain/assistant.ts";
 import { formatTripTime, localToTripTime } from "../domain/trip.ts";
@@ -17,29 +16,13 @@ interface Exchange {
   id: string;
   question: string;
   answer: Answer;
-  online?: OnlineState;
-}
-
-type OnlineState = { phase: "pending" } | { phase: "done"; text: string } | { phase: "kept"; note: TextKey | null };
-
-/** What to say when the offline answer stays; null when there is nothing worth saying. */
-function keptNote(reason: string | undefined, status: number | undefined): TextKey | null {
-  if (reason === "no_key") return "onlineAddKey";
-  if (reason === "http_error") {
-    if (status === 401 || status === 403) return "onlineKeyRejected";
-    if (status === 400 || status === 404) return "onlineCheckModel";
-    return "onlineKept";
-  }
-  return reason && !["disabled", "offline", "abstained", "nothing_to_rephrase", "cancelled"].includes(reason)
-    ? "onlineKept" : null;
 }
 
 const noTrip: TripInput = { trip_id: "", days: [] };
 
-export function Assistant({ t, trip: plannedTrip, services, ready, online }: {
+/** Answers come from the offline assistant only: nothing is sent to an external AI service (ТЗ §8). */
+export function Assistant({ t, trip: plannedTrip, services, ready }: {
   t: Translate; trip: TripInput | null; services: MobileServices; ready: boolean;
-  /** The model for online rephrasing, or null while it is switched off. */
-  online: string | null;
 }) {
   const trip = plannedTrip ?? noTrip;
   const [question, setQuestion] = useState("");
@@ -52,34 +35,10 @@ export function Assistant({ t, trip: plannedTrip, services, ready, online }: {
   const dialog = useRef<HTMLDialogElement>(null);
   const questionField = useRef<HTMLTextAreaElement>(null);
   const inFlight = useRef(false);
-  const rephrasing = useRef<AbortController | null>(null);
-  useEffect(() => () => rephrasing.current?.abort(), []);
   const context = initialContext(trip);
   const node = override.node ?? context.node;
   const target = override.target ?? context.target;
   const now = override.now ?? formatTripTime(context.now).replace(" ", "T");
-
-  /** The offline answer is already on screen; this only replaces the wording when every check passes. */
-  async function improve(id: string, text: string, answer: Answer, model: string) {
-    rephrasing.current?.abort();
-    const controller = new AbortController();
-    rephrasing.current = controller;
-    const update = (state: OnlineState | undefined) => setChat(previous => previous.map(entry => {
-      if (entry.id !== id) return entry;
-      const next: Exchange = { id: entry.id, question: entry.question, answer: entry.answer };
-      return state ? { ...next, online: state } : next;
-    }));
-    if (!navigator.onLine || answer.abstained) return;
-    update({ phase: "pending" });
-    const apiKey = await services.onlineKeys.read().catch(() => null);
-    const result = await rephrase(text, answer.evidence, services.kbPlaces(), {
-      apiKey, model, online: navigator.onLine, signal: controller.signal,
-      fetch: (url, init) => window.fetch(url, init),
-    });
-    if (result.source === "online") return update({ phase: "done", text: result.answer.answer });
-    const note = keptNote(result.reason, result.status);
-    update(note ? { phase: "kept", note } : undefined);
-  }
 
   async function ask(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -99,7 +58,6 @@ export function Assistant({ t, trip: plannedTrip, services, ready, online }: {
       }, trip);
       setChat(previous => [...previous, { id: qid, question: text, answer }]);
       setQuestion("");
-      if (online) void improve(qid, text, answer, online);
     } catch {
       setFailed(true);
     } finally {
@@ -124,15 +82,7 @@ export function Assistant({ t, trip: plannedTrip, services, ready, online }: {
         <p className="chat-question">{exchange.question}</p>
         <Panel>
           {exchange.answer.abstained && <p className="segment-tag" data-abstained>{t("abstained")}</p>}
-          {exchange.online?.phase === "done" ? <div data-online-answer>
-            <p className="chat-answer" lang={exchange.answer.language}>{exchange.online.text}</p>
-            <p className="small muted">{t("onlineLabel")}</p>
-            <details><summary>{t("onlineShowOffline")}</summary>
-              <p className="chat-answer" lang={exchange.answer.language}>{exchange.answer.text}</p>
-            </details>
-          </div> : <p className="chat-answer" lang={exchange.answer.language}>{exchange.answer.text}</p>}
-          {exchange.online?.phase === "pending" && <p className="small muted" role="status">{t("onlineRephrasing")}</p>}
-          {exchange.online?.phase === "kept" && exchange.online.note && <p className="small muted">{t(exchange.online.note)}</p>}
+          <p className="chat-answer" lang={exchange.answer.language}>{exchange.answer.text}</p>
           {exchange.answer.language !== "en" && <span className="translation-mark" data-status="machine_translated">{t("translation")}</span>}
           {exchange.answer.citations.length > 0 && <div className="citation-list">
             <h3>{t("citations")}</h3>

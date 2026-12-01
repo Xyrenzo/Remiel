@@ -103,6 +103,14 @@ export function Sos({ t, trip, places, services }: { t: Translate; trip: TripInp
       {prepared.missing.length > 0 && <Notice warn>{t("sosMissing", {
         fields: prepared.missing.map(field => t(sosFields[field as keyof typeof sosFields] ?? "unknown")).join(", "),
       })}</Notice>}
+      {prepared.truncated.length > 0 && <Notice warn>{t("sosTruncated", {
+        fields: prepared.truncated.map(field => t(sosFields[field as keyof typeof sosFields] ?? "unknown")).join(", "),
+      })}</Notice>}
+      {/* ТЗ §4.10: the route and the check-in time stay on screen for a manual handoff, next to the message. */}
+      <DataList rows={[
+        [t("mapRoute"), route || t("noRoute")],
+        [t("returnTime"), prepared.returnAt ? formatTripTime(prepared.returnAt) : t("unknown")],
+      ]} />
       <div className="action-row">
         <button className="primary btn-danger btn-lg" type="button" disabled={opening} onClick={() => void handoff()}><Icon icon={MessageSquareText} />{t("openSms")}</button>
         <button className="secondary" type="button" onClick={() => void copy()}><Icon icon={Copy} />{t("copy")}</button>

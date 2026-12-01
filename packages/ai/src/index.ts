@@ -1,7 +1,7 @@
 import type { AiCalcIntent, AiIntent, AiIntentResult, AiLanguage } from '@remiel/contracts/ai-runtime';
 import { asksDescription, asksMembers } from './describe.ts';
 import { acceptEvidence, readCalculation, readField, rephrase } from './evidence.ts';
-import { NEARBY_OF_CALC, generalAnswer, nearMeCue, planFields } from './facts.ts';
+import { NEARBY_OF_CALC, STEPPE_RECORD, TRIP_SAFETY_FIELDS, generalAnswer, nearMeCue, planFields, tripSafetyCue } from './facts.ts';
 import type { Evidence } from './evidence.ts';
 import { createNameIndex } from './fuzzy.ts';
 import { buildGazetteer } from './gazetteer.ts';
@@ -13,7 +13,7 @@ import { detectLanguage } from './normalize.ts';
 import { createRetriever } from './retrieve.ts';
 import type { RetrievalMode } from './retrieve.ts';
 import { resolveRouteEnds } from './route-ends.ts';
-import { missingText, templateStatus } from './templates.ts';
+import { missingText, templateStatus, topicOf } from './templates.ts';
 import type { Missing as MissingLabel } from './templates.ts';
 import type { AnswerSignals, AskAnswer, AskContext, AskKbPlace, AskQuestion, AskTrace } from './types.ts';
 
@@ -35,8 +35,8 @@ export { lexicalTokens } from './normalize.ts';
 export type AskAblation = 'B0' | 'B1' | 'B2' | 'B3' | 'B4' | 'B5' | 'B6';
 
 type Missing = AiIntent | 'place' | 'question' | 'malformed';
-/** `label` words the refusal more precisely than the reported key. */
-type MissingEntry = { key: Missing; place?: AskKbPlace; label?: MissingLabel };
+/** `label` words the refusal more precisely than the reported key; `topic` repeats what was asked, in the user's words. */
+type MissingEntry = { key: Missing; place?: AskKbPlace; label?: MissingLabel; topic?: string };
 type Clause = { text: string; entities: ReturnType<ReturnType<typeof buildGazetteer>> };
 
 /** A distance guess may only narrow retrieval; a by-ear match is answered like an inflected name. */
@@ -114,6 +114,8 @@ const timeBound: ReadonlySet<AiIntent> = new Set<AiIntent>([
 
 const informationRequest = /tell (?:me|us)|information|details|расскаж|информаци|сведени|туралы|жайлы|жөнінде/iu;
 const bareNumber = /^[^\p{L}\p{N}]*(?:номер|нөмір[іы]?|(?:phone\s+)?number)[^\p{L}\p{N}]*$/iu;
+/** "Какой номер экстренной службы в Казахстане?": the organisation's name plus a word for a phone number. */
+const numberWord = /(?<!\p{L})(?:номер\p{L}*|телефон\p{L}*|нөмір\p{L}*|numbers?|phones?)(?!\p{L})/iu;
 // "The nearest water" asks where to go. Without such wording a kNN guess about a named place is about that place.
 const whereabouts = /where|near|clos|где|ближ|рядом|поблиз|недалеко|куда|қайда|кайда|жақын|жакын|маң|qaida|kaida|jaqyn|zhakyn/iu;
 
@@ -148,7 +150,7 @@ function coversQuestion(
 function output(
   question: AskQuestion, lang: AiLanguage, evidence: readonly Evidence[], missing: readonly MissingEntry[], text?: string,
 ): AskAnswer {
-  const gaps = [...new Set(missing.map(item => missingText(lang, item.label ?? item.key, item.place?.names[lang])))];
+  const gaps = [...new Set(missing.map(item => missingText(lang, item.label ?? item.key, item.place?.names[lang], item.topic)))];
   return {
     qid: question.qid,
     answer: [text ?? evidence.map(item => item.text).join(' '), ...gaps].filter(Boolean).join(' '),
@@ -233,7 +235,7 @@ function createPipeline(ctx: AskContext, ablation: AskAblation) {
       if (lexical.length) return lexical;
       // "МЧС Мангистау" is itself the organisation's name, so only "номер" is left to say what is asked.
       if (linkedPlaces.length && linkedPlaces.every(place => place.type === 'organization' && place.fields['contacts']) &&
-          bareNumber.test(withoutEntity(clause.text, subjects))) {
+          (bareNumber.test(withoutEntity(clause.text, subjects)) || numberWord.test(withoutEntity(clause.text, subjects)))) {
         return [{ intent: 'contacts', method: 'lexicon' }];
       }
       if (knn) {
@@ -277,6 +279,19 @@ function createPipeline(ctx: AskContext, ablation: AskAblation) {
       for (const field of plan.fields) {
         const evidence = coversQuestion(place, intent, clause.text, lang, field) ? readField(place, field, lang) : undefined;
         if (evidence && consider(evidence, { entity, intent: method, evidence: evidence.kind })) answered = true;
+      }
+      // "Is it safe to drive there alone?" with no safety notes for the place: the way there, its signal and the
+      // general steppe advice answer what is known, and the missing site-specific safety data is said too.
+      if (!answered && intent === 'safety' && tripSafetyCue.test(clause.text)) {
+        const steppe = place.id === STEPPE_RECORD ? undefined : byId.get(STEPPE_RECORD);
+        const notes = [...TRIP_SAFETY_FIELDS.map(field => readField(place, field, lang)), steppe && readField(steppe, 'safety', lang)];
+        for (const evidence of notes) {
+          if (evidence && consider(evidence, { entity, intent: method, evidence: evidence.kind })) answered = true;
+        }
+        if (answered) {
+          gaps.push({ key: intent, place });
+          return;
+        }
       }
       if (!answered) gaps.push({ key: intent, place });
       else if (plan.alsoMissing) gaps.push({ key: plan.alsoMissing, place });
@@ -419,7 +434,9 @@ function createPipeline(ctx: AskContext, ablation: AskAblation) {
           } else {
             // A refusal may name only a place the user mentioned, never a retrieval guess.
             const named = entities.matches.length === 1 && !entities.ambiguous ? byId.get(entities.matches[0]!.placeId) : undefined;
-            gaps.push({ key: entities.ambiguous ? 'place' : 'question', place: named });
+            // "Is there an ATM at Beket-Ata?" says what is missing in the user's own words, not "which information".
+            const topic = entities.ambiguous ? undefined : topicOf(withoutEntity(segment, entities.matches), lang);
+            gaps.push({ key: entities.ambiguous ? 'place' : 'question', place: named, ...(topic ? { topic } : {}) });
           }
         }
       }

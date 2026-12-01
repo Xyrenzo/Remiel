@@ -1,0 +1,574 @@
+{
+  "split": "val",
+  "predictor": "node apps/cli/src/main.ts",
+  "git_sha": "707fadb4ecd93890fa38b5a91270ce8c5b5be6bc",
+  "git_dirty": true,
+  "generated_at": "2026-12-01T19:56:13+05:00",
+  "note": "Team-authored scenarios on synthetic and real road graphs, and sourced QA. Travel conditions are scenario inputs.",
+  "assess": {
+    "trips": 46,
+    "macro_f1_level": 1.0,
+    "per_level": {
+      "red": {
+        "support": 11,
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "yellow": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "green": {
+        "support": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      }
+    },
+    "recall_red": 1.0,
+    "fpr_red": 0.0,
+    "micro_f1_factors": {
+      "tp": 70,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "micro_f1_mitigations": {
+      "trips": 46,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "insufficient_data": {
+      "support": 1,
+      "correct": 1
+    },
+    "segments_within_10pct": {
+      "ok": 76,
+      "total": 76,
+      "failures": []
+    },
+    "confusion": {
+      "green->green": 12,
+      "insufficient_data->insufficient_data": 1,
+      "red->red": 11,
+      "yellow->yellow": 22
+    },
+    "mismatches": [],
+    "runs": [
+      {
+        "graph": "region",
+        "records": 12,
+        "outputs": 12,
+        "duplicate_ids": 0,
+        "seconds": [
+          4.983307599999534,
+          4.660500600002706
+        ],
+        "reproducible": true,
+        "errors": [],
+        "calc_reproducible": true,
+        "output_sha256": [
+          "3a1341e48b4683ab0294ad8aa10875e113282c25f10e484b6bccee3761a0d089",
+          "3a1341e48b4683ab0294ad8aa10875e113282c25f10e484b6bccee3761a0d089"
+        ],
+        "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb"
+      },
+      {
+        "graph": "synthetic",
+        "records": 34,
+        "outputs": 34,
+        "duplicate_ids": 0,
+        "seconds": [
+          1.0149667000005138,
+          0.969366400000581
+        ],
+        "reproducible": true,
+        "errors": [],
+        "calc_reproducible": true,
+        "output_sha256": [
+          "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329",
+          "6a905fa777a4a727d7be2cb921fcc642a7ebad678133eecd2cdb01c751066329"
+        ],
+        "graph_sha256": "d740e1128fd08e5e2dca06de6e1a90f4cf6cab64a23aeaaea3c10deb656c0847"
+      }
+    ],
+    "timing": {
+      "seconds_per_record": 0.1304,
+      "worst_batch_seconds_per_record": 0.4153,
+      "limit_s": 5.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "inputs_sha256": {
+      "trips": "5949444a02c661021df0ff57bb3a8df6e2506d1bfd3bbb36ecb3436e040ea711",
+      "labels": "993adf2cfdd2f2b8c0bd9940f3c05e6feeaf41507b73501edc4399b44812cd9d"
+    }
+  },
+  "ask": {
+    "overall": {
+      "questions": 63,
+      "plus1": 41,
+      "zero": 22,
+      "minus2": 0,
+      "score": 41,
+      "mean_score": 0.6507936507936508,
+      "correct_share": 0.6507936507936508
+    },
+    "per_language": {
+      "kk": {
+        "questions": 21,
+        "plus1": 15,
+        "zero": 6,
+        "minus2": 0,
+        "score": 15,
+        "mean_score": 0.7142857142857143,
+        "correct_share": 0.7142857142857143
+      },
+      "ru": {
+        "questions": 21,
+        "plus1": 11,
+        "zero": 10,
+        "minus2": 0,
+        "score": 11,
+        "mean_score": 0.5238095238095238,
+        "correct_share": 0.5238095238095238
+      },
+      "en": {
+        "questions": 21,
+        "plus1": 15,
+        "zero": 6,
+        "minus2": 0,
+        "score": 15,
+        "mean_score": 0.7142857142857143,
+        "correct_share": 0.7142857142857143
+      }
+    },
+    "per_category": {
+      "calc_distance": {
+        "questions": 3,
+        "plus1": 2,
+        "zero": 1,
+        "minus2": 0,
+        "score": 2,
+        "mean_score": 0.6666666666666666,
+        "correct_share": 0.6666666666666666
+      },
+      "calc_nearest_fuel": {
+        "questions": 3,
+        "plus1": 2,
+        "zero": 1,
+        "minus2": 0,
+        "score": 2,
+        "mean_score": 0.6666666666666666,
+        "correct_share": 0.6666666666666666
+      },
+      "calc_sunset": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "kb": {
+        "questions": 42,
+        "plus1": 22,
+        "zero": 20,
+        "minus2": 0,
+        "score": 22,
+        "mean_score": 0.5238095238095238,
+        "correct_share": 0.5238095238095238
+      },
+      "unavailable_contacts": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "unavailable_live_or_private": {
+        "questions": 6,
+        "plus1": 6,
+        "zero": 0,
+        "minus2": 0,
+        "score": 6,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "unavailable_rules": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      }
+    },
+    "refusal_precision": 0.35294117647058826,
+    "refusal_recall": 1.0,
+    "citation_validity": 1.0,
+    "needs_manual_audit": [
+      {
+        "qid": "QT-fuel-nearest-ru",
+        "lang": "ru",
+        "category": "calc_nearest_fuel",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Шетпе — «доступная заправка ближе всего дороге».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-adai-ata-description-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Adai-Ata — “kind religious site”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-aktau-buzachi-sanctuary-description-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Ақтау — «Бозашы қорықша». Расталған дерек жетіспейді: Ақтау — «Қай ауданда».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-aktau-buzachi-sanctuary-description-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Актау — «Какого типа Бузачинский заказник каком».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-dchs-mangystau-contacts-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Mangystau Region Department of Emergency Situations — mobile coverage information.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2362018783-hours-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Şetpe — opening hours.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2362018783-hours-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Шетпе — жұмыс уақыты.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2362018783-hours-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Шетпе — «график указан OSM АЗС Qazaq».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2749434725-fuel-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Fort-Şevtşenko — fuel types.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2749434725-fuel-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Форт-Шевченко — жанармай түрлері.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-fuel-n2749434725-fuel-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Форт-Шевченко — виды топлива.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-med-n10583650393-medical-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: an unambiguous place name or ID.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-med-n10583650393-medical-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: орынның нақты атауы немесе ID.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-med-n10583650393-medical-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: однозначное название или ID места.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-np-ondy-description-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Онды — «жителей указано OSM».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-np-zhetybay-description-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Жетыбай — «считается городом селом».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-stay-w826222941-description-en",
+        "lang": "en",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Jañaözen — “map list Bastau near as”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-stay-w826222941-description-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Жаңаөзен — «маңындағы Бастау картада орын деп».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-stay-w826222941-description-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Жанаозен — «объект карте Бастау около».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-tourism-department-mangystau-contacts-kk",
+        "lang": "kk",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Маңғыстау облысының Туризм басқармасы — «электрондық поштасы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-kb-tourism-department-mangystau-contacts-ru",
+        "lang": "ru",
+        "category": "kb",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Управление туризма Мангистауской области — «электронный адрес писать».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QT-route-distance-ru",
+        "lang": "ru",
+        "category": "calc_distance",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Нет подтверждённых данных: Жанаозен — «километров минут езды осталось».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      }
+    ],
+    "runs": [
+      {
+        "graph": "region",
+        "records": 63,
+        "outputs": 63,
+        "duplicate_ids": 0,
+        "seconds": [
+          8.940790900000138,
+          9.620880800001032
+        ],
+        "reproducible": true,
+        "calc_reproducible": true,
+        "output_sha256": [
+          "c3684a25dad858046339ed77f443b2ef0d83a262a445f005c83e3db95304801f",
+          "c3684a25dad858046339ed77f443b2ef0d83a262a445f005c83e3db95304801f"
+        ],
+        "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+        "errors": [],
+        "stderr": [
+          "(node:9780) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\nsafetrip ask: 63 answers → dist\\final-validation\\lexical-work\\ask_val_region\\qa.ask.1.jsonl (abstained 34); trips dist\\final-validation\\lexical-work\\ask_val_region\\trips.jsonl",
+          "(node:14912) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\nsafetrip ask: 63 answers → dist\\final-validation\\lexical-work\\ask_val_region\\qa.ask.2.jsonl (abstained 34); trips dist\\final-validation\\lexical-work\\ask_val_region\\trips.jsonl"
+        ]
+      }
+    ],
+    "timing": {
+      "seconds_per_record": 0.1527,
+      "worst_batch_seconds_per_record": 0.1527,
+      "limit_s": 15.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "scoring": "automatic screening; entries in needs_manual_audit require a manual check",
+    "inputs_sha256": {
+      "questions": "2250a127b60b931451867fb240f0c12cbb7b80a407927abcfec9b2f851f2b635",
+      "gold": "683f5e8277427d4ba0a4dad0ad99d0aac0651f1fc9e88c4bbec4337ef5ba9441",
+      "kb": "c86db3aac3077b2774c4c794699dd2ae15b60ac68ba2e8050992a268b7b0223d"
+    }
+  }
+}

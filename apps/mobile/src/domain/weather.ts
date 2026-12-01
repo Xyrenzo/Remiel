@@ -23,10 +23,49 @@ export function weatherPlan(preview: RoutePreview, nowMs: number): WeatherTripPl
   const arrivalAtMs = Date.parse(preview.arrivalAt);
   if (!preview.geometry.length || !Number.isFinite(departureAtMs) || !Number.isFinite(arrivalAtMs)
     || arrivalAtMs < departureAtMs) return null;
+  // Legs carry their own times, so stops and nights are not spread over the drive (and each day gets its weather).
+  const legs = (preview.legs ?? []).map(leg => ({
+    day: leg.day, route: leg.geometry, departureAtMs: Math.round(Date.parse(leg.departAt)), arrivalAtMs: Math.round(Date.parse(leg.arriveAt)),
+  }));
+  const timed = legs.length > 0 && legs.every(leg => leg.route.length && Number.isFinite(leg.departureAtMs)
+    && Number.isFinite(leg.arrivalAtMs) && leg.arrivalAtMs >= leg.departureAtMs);
   return {
     route: preview.geometry, departureAtMs: Math.round(departureAtMs), arrivalAtMs: Math.round(arrivalAtMs),
-    nowMs: Math.round(nowMs),
+    nowMs: Math.round(nowMs), ...(timed ? { legs } : {}),
   };
+}
+
+/**
+ * What the forecast depends on, for every day of the trip: the nodes, the start and the stops of each day and the
+ * drive type. `routeKey` names the cached forecast (the route), `requestKey` the lookup (route and times).
+ */
+export function tripWeatherKeys(route: { days: readonly Record<string, unknown>[]; vehicle?: unknown } | null): { routeKey: string; requestKey: string } {
+  if (!route?.days.length) return { routeKey: "", requestKey: "" };
+  const nodes = route.days.map(day => (Array.isArray(day.nodes) ? day.nodes : []).map(String).join("-"));
+  const drive = String((route.vehicle as { drive?: unknown } | undefined)?.drive ?? "");
+  const times = route.days.map(day => [String(day.start_at ?? ""), JSON.stringify(day.stops ?? [])]);
+  return { routeKey: nodes.join("|"), requestKey: JSON.stringify([nodes, times, drive]) };
+}
+
+/**
+ * Per-day weather into a trip of several days, for the fields the traveller did not type: each day then carries
+ * its own forecast, not the worst value of the whole trip. A one-day trip is left as it is.
+ */
+export function withDayWeather<T extends { days: Record<string, unknown>[] }>(
+  trip: T, result: WeatherTripResult | null, origins: Record<WeatherKey, FieldOrigin>, applied: boolean,
+): T {
+  if (!result?.days || trip.days.length < 2 || !applied) return trip;
+  const days = trip.days.map(day => {
+    const found = result.days!.find(entry => entry.day === Number(day.day));
+    if (!found) return day;
+    const weather: Record<string, number> = {};
+    for (const key of weatherKeys) {
+      const value = found.weather[recordFields[key]];
+      if (origins[key] !== "manual" && origins[key] !== "none" && value !== null) weather[recordFields[key]] = value;
+    }
+    return Object.keys(weather).length ? { ...day, weather: { ...(day.weather as object | undefined), ...weather } } : day;
+  });
+  return { ...trip, days };
 }
 
 function read(storage: KeyValue, key: string): string | null {
@@ -74,7 +113,7 @@ export function suggestionId(routeKey: string, result: WeatherTripResult): strin
 export function suggestedValues(result: WeatherTripResult): WeatherValues {
   const text = (key: WeatherKey) => {
     const value = result.weather[recordFields[key]];
-    return value === null ? "" : String(Math.round(value * 10) / 10 + 0);
+    return value === null ? "" : String(value);
   };
   return { temperature: text("temperature"), gust: text("gust"), rain: text("rain") };
 }

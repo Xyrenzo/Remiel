@@ -96,8 +96,11 @@ export async function runAsk(f: Flags): Promise<number> {
   if (!existsSync(qpath)) throw new Error(`questions file not found: ${qpath}`);
   const s = loadSettings(root);
   const graph = loadGraph(f, root, false);
-  const tripsPath = str(f, 'trips') ?? findTripsNear(qpath);
-  const tripLines = tripsPath && existsSync(tripsPath) ? parseJsonl(readText(tripsPath)) : [];
+  const explicit = str(f, 'trips');
+  if (explicit && !existsSync(explicit)) throw new Error(`trips file not found: ${explicit}`);
+  const tripPaths = explicit ? [explicit] : findTrips([qpath, str(f, 'graph')]);
+  const tripLines = tripPaths.flatMap((p) => parseJsonl(readText(p)));
+  const tripsPath = tripPaths.length ? tripPaths.join(', ') : null;
   const places = loadPlaces(root, f);
   const dense = s.features['ai.dense'] && places.length && !f['no-dense'] ? await loadDense(root) : null;
   const res = await answerAll({
@@ -129,13 +132,23 @@ async function loadDense(root: string): Promise<{ embedder: Embedder; index: Den
   }
 }
 
-/** If --trips is not given, look for trips*.jsonl next to the questions file (ТЗ: context refers to trip_id). */
-function findTripsNear(qpath: string): string | null {
-  const dir = resolve(qpath, '..');
-  try {
-    const c = readdirSync(dir).filter((n) => /^trips.*\.jsonl$/u.test(n)).sort();
-    return c.length ? join(dir, c[0]!) : null;
-  } catch { return null; }
+/**
+ * If --trips is not given (the ТЗ §5 `ask` command has no such flag, yet a question's context names a trip_id),
+ * every trips*.jsonl next to the questions file, then next to --graph, then in the working directory.
+ * The first record of a trip_id wins; only trips that questions refer to are assessed.
+ */
+function findTrips(near: readonly (string | null)[]): string[] {
+  const dirs = [...new Set([...near.filter((p): p is string => !!p).map((p) => resolve(p, '..')), resolve('.')])];
+  const found: string[] = [];
+  for (const dir of dirs) {
+    try {
+      for (const n of readdirSync(dir).filter((n) => /^trips.*\.jsonl$/u.test(n)).sort()) {
+        const p = join(dir, n);
+        if (!found.includes(p)) found.push(p);
+      }
+    } catch { /* unreadable directory: skip */ }
+  }
+  return found;
 }
 
 export function runSos(f: Flags): number {

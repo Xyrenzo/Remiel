@@ -1,8 +1,8 @@
 """Sourced KB texts added by KB-ENRICH. Written by an AI assistant from the quoted sources on 2026-11-30;
-nothing here is human-verified (ru `needs_review`, kk/en `machine_translated`).
+published review status is recorded in data/manifests/kb.json.
 
 D(id, kk, ru, en, quotes)             sentences appended to the record's existing description
-F(id, field, kk, ru, en, quotes, ...) a stated field
+F(id, field, kk, ru, en, quotes, ...) a stated field (scope="general": guidance for every place of its kind)
 `quotes` is [(source_id, exact words from the cached page)]; the field's source_ids are the quoted sources.
 Where sources disagree, the disputed figure is left out and the disagreement is recorded in `notes`.
 """
@@ -15,9 +15,9 @@ def D(pid, kk, ru, en, quotes, notes=None):
     DESCRIPTIONS[pid] = {"text": {"kk": kk, "ru": ru, "en": en}, "quotes": quotes, "notes": notes}
 
 
-def F(pid, field, kk, ru, en, quotes, confidence="medium", as_of=None, notes=None):
+def F(pid, field, kk, ru, en, quotes, confidence="medium", as_of=None, notes=None, scope=None):
     FIELDS.append({"place": pid, "field": field, "text": {"kk": kk, "ru": ru, "en": en}, "quotes": quotes,
-                   "confidence": confidence, "as_of": as_of, "notes": notes})
+                   "confidence": confidence, "as_of": as_of, "notes": notes, "scope": scope})
 
 
 # ---------------------------------------------------------------- sacred sites
@@ -327,13 +327,16 @@ D("kyzylkup",
   "According to Lada.kz, the Kyzylkup tract is one of the main tourist sites of the Kyzylsay state regional nature park.",
   [("lada-fee-2026", "урочища Бозжыра, Тузбаир и Кызылкуп")])
 
-# ---------------------------------------------------------------- general etiquette (not site rules)
-_ETIQUETTE = {
-    "kk": "Мешіттегі жалпы әдеп (Қазақстан мұсылмандары діни басқармасының muftyat.kz сайты бойынша; бұл осы нысанның арнайы ережесі емес): таза киіммен келу, намаз оқитындар дәретпен келеді; денеге жабысатын не денені ашық қалдыратын киіммен келмеу; жағымсыз иіспен (пияз, сарымсақ, темекі) кірмеу; дауыс көтермеу; намаз оқып жатқан адамның алдын кесіп өтпеу.",
-    "ru": "Общий этикет в мечети (по материалам сайта muftyat.kz Духовного управления мусульман Казахстана; это не правила именно этого объекта): приходить в чистой одежде, молящимся — с омовением; не приходить в обтягивающей или открывающей тело одежде; не входить с неприятным запахом (лук, чеснок, табак); не повышать голос; не проходить перед молящимся.",
-    "en": "General mosque etiquette (from muftyat.kz, the site of the Spiritual Administration of Muslims of Kazakhstan; these are not rules of this particular site): come in clean clothes, and those who pray after ablution; do not wear tight or revealing clothes; do not enter with a strong unpleasant smell (onion, garlic, tobacco); do not raise your voice; do not walk in front of a person who is praying.",
+# ---------------------------------------------------------------- mosque rules (general, from muftyat.kz)
+# The Spiritual Administration of Muslims of Kazakhstan (an official body) publishes rules of conduct for every
+# mosque: confirmed rules a visitor of these mosques follows (ТЗ §6.1). Stored as `rules` with scope "general":
+# no site-specific official rules were found, and the text says so.
+_RULES = {
+    "kk": "Қазақстан мұсылмандары діни басқармасы (muftyat.kz) жариялаған мешіттегі әдеп ережелері. Бұл барлық мешітке ортақ ережелер; осы нысанның жеке ресми ережелері ашық дереккөздерден табылмады. Таза киіммен келу, намаз оқитындар дәретпен келеді; денеге жабысатын не денені ашық қалдыратын киіммен келмеу; жағымсыз иіспен (пияз, сарымсақ, темекі) кірмеу; дауыс көтермеу; намаз оқып жатқан адамның алдын кесіп өтпеу.",
+    "ru": "Правила поведения в мечети, опубликованные Духовным управлением мусульман Казахстана (muftyat.kz). Это общие правила для всех мечетей; отдельных официальных правил этого объекта в открытых источниках не найдено. Приходить в чистой одежде, молящимся — с омовением; не приходить в обтягивающей или открывающей тело одежде; не входить с неприятным запахом (лук, чеснок, табак); не повышать голос; не проходить перед молящимся.",
+    "en": "Rules of conduct in a mosque published by the Spiritual Administration of Muslims of Kazakhstan (muftyat.kz). They apply to every mosque; no separate official rules for this site were found in open sources. Come in clean clothes, and those who pray after ablution; do not wear tight or revealing clothes; do not enter with a strong unpleasant smell (onion, garlic, tobacco); do not raise your voice; do not walk in front of a person who is praying.",
 }
-_ETIQUETTE_QUOTES = [
+_RULES_QUOTES = [
     ("muftyat-etiquette", "келуші адам да дәретті болуына, киімінің таза болуына мән беруі қажет"),
     ("muftyat-etiquette", "мешітке денесіне тырысып тұратын, ашық-шашық киіммен келуге болмайды"),
     ("muftyat-etiquette", "өзгелердің құлшылығына кедергі келтірмес үшін дауыс көтеріп сөйлеуге тыйым салынады"),
@@ -341,19 +344,23 @@ _ETIQUETTE_QUOTES = [
     ("muftyat-etiquette-2", "Мешітке жағымсыз иіспен кірмеу керек."),
 ]
 MOSQUE_SITES = ("shopan-ata", "karaman-ata", "shakpak-ata", "sultan-epe", "masat-ata", "makhtum-baba",
-                "rock-mosques-unesco-series")
+                "rock-mosques-unesco-series", "beket-ata")
 for _pid in MOSQUE_SITES:
-    F(_pid, "etiquette", _ETIQUETTE["kk"], _ETIQUETTE["ru"], _ETIQUETTE["en"], _ETIQUETTE_QUOTES,
-      notes="General guidance for mosques; no site-specific official rules were found, so `rules` stays absent.")
+    F(_pid, "rules", _RULES["kk"], _RULES["ru"], _RULES["en"], _RULES_QUOTES, scope="general",
+      notes="General rules of conduct in mosques published by an official body (muftyat.kz); "
+            "no site-specific official rules were found.")
 
+# ---------------------------------------------------------------- site customs (not rules)
+# These words are the `rules` of the mosque sites now (see `_RULES` above), so only Beket-Ata keeps an
+# `etiquette` field: its site customs, from a media article, labelled as not official.
 F("beket-ata", "etiquette",
-  "weproject.media материалы бойынша (ресми ереже емес): бас киім бәріне керек — әйелдерге орамал, ерлерге кепка не капюшон; мешіт бөлмелерінен артымен шығу дәстүрі бар; мешітке түсетін жол тік, ыңғайлы аяқ киім киіңіз. " + _ETIQUETTE["kk"],
-  "По материалу weproject.media (не официальные правила): головной убор нужен всем — женщинам платок, мужчинам кепка или капюшон; из помещений мечети принято выходить спиной вперёд; спуск к мечети крутой, нужна удобная обувь. " + _ETIQUETTE["ru"],
-  "According to weproject.media (not official rules): everyone should cover their head — a headscarf for women, a cap or hood for men; by custom visitors leave the rooms of the mosque walking backwards; the descent to the mosque is steep, so wear comfortable shoes. " + _ETIQUETTE["en"],
+  "weproject.media материалы бойынша (ресми ереже емес): бас киім бәріне керек — әйелдерге орамал, ерлерге кепка не капюшон; мешіт бөлмелерінен артымен шығу дәстүрі бар; мешітке түсетін жол тік, ыңғайлы аяқ киім киіңіз.",
+  "По материалу weproject.media (не официальные правила): головной убор нужен всем — женщинам платок, мужчинам кепка или капюшон; из помещений мечети принято выходить спиной вперёд; спуск к мечети крутой, нужна удобная обувь.",
+  "According to weproject.media (not official rules): everyone should cover their head — a headscarf for women, a cap or hood for men; by custom visitors leave the rooms of the mosque walking backwards; the descent to the mosque is steep, so wear comfortable shoes.",
   [("weproject-mosques", "Головной убор обязателен для всех: женщины надевают платок, а мужчины — кепку или капюшон."),
    ("weproject-mosques", "Выходить из помещений мечети принято спиной вперед"),
-   ("weproject-mosques", "спуск к мечети крутой")] + _ETIQUETTE_QUOTES,
-  confidence="low", notes="Site customs come from a media article; no official site rules were found.")
+   ("weproject-mosques", "спуск к мечети крутой")],
+  confidence="low", notes="Site customs come from a media article, not official rules; the general mosque rules are in `rules`.")
 
 # ---------------------------------------------------------------- general records
 F("kz-emergency-numbers", "contacts",

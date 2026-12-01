@@ -13,7 +13,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 import { PSP_MAX_ZONE_INTERVALS } from '@remiel/contracts/psp';
 import type {
-  PspDispatcherFeed, PspLastConfirmedFix, PspPing, PspPlan, PspRegisterRequest, PspTripView,
+  PspDispatcherFeed, PspLastConfirmedFix, PspPing, PspPlan, PspRegisterRequest, PspTripView, PspZoneMap,
 } from '@remiel/contracts/psp';
 import type { AgentOutboxItem } from '@remiel/contracts/psp-agent';
 import { buildGraph } from '@remiel/core/graph';
@@ -302,4 +302,35 @@ test('PREDICT wire encoder and decoder work against this server, including SOS a
   assert.equal(status.kind, 'status', JSON.stringify(status));
   assert.deepEqual(status.kind === 'status' && status.snapshot.closure,
     { kind: 'operator_close', reason: 'Проверка в симуляторе' });
+});
+
+test('dispatcher zone map: operator only, an alert required, the fix, plan and ranked zone as separate features', async t => {
+  const { options, open, cleanups, clock } = setup(t);
+  const service = open();
+  const server = createPspServer(service, 10_000);
+  server.listen(0, '127.0.0.1');
+  await once(server, 'listening');
+  cleanups.push(() => new Promise<void>(resolve => { server.close(() => resolve()); }));
+  const origin = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+  const get = (path: string, token?: string) => fetch(origin + path, { headers: token ? { Authorization: `Bearer ${token}` } : {} });
+  const input = registration(service, 3_600);
+  const { ack } = service.register(input);
+  const path = `/dispatcher/trips/${input.trip_id}/zone`;
+  assert.equal((await get(path, options.operatorToken)).status, 404, 'no alert yet');
+  service.pings({ trip_id: input.trip_id, pings: [ping(1, START, 0.0045)] }, ack.token);
+  clock.now = START + 30 * 60_000;
+  service.command(input.trip_id, ack.token, 'manual_sos', { request_id: randomUUID() } as never);
+  assert.equal((await get(path)).status, 401);
+  assert.equal((await get(path, ack.token)).status, 401, 'the traveller token is not an operator token');
+  const response = await get(path, options.operatorToken);
+  assert.equal(response.status, 200);
+  const map = await response.json() as PspZoneMap;
+  const roles = map.features.map(feature => feature.properties.role).sort();
+  assert.deepEqual(roles, ['fix', 'plan', 'plan_end', 'plan_end', 'zone']);
+  const zone = map.features.find(feature => feature.properties.role === 'zone')!;
+  assert.equal(zone.properties.role === 'zone' && zone.properties.priority, 1);
+  // The fix is drawn where the phone said it was; the zone starts there and runs north along the fixture edge.
+  const fix = map.features.find(feature => feature.properties.role === 'fix')!;
+  assert.deepEqual(fix.geometry.coordinates, [0, 0.0045]);
+  assert.ok(map.bbox && map.bbox[1] <= 0.0045 && map.bbox[3] >= 0.0045);
 });

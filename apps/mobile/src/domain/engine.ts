@@ -279,11 +279,21 @@ export function assessInput(
   };
 }
 
+/** One leg of the planned route with its own departure and arrival (stops and nights fall between legs). */
+export interface PreviewLeg {
+  day: number;
+  geometry: LonLat[];
+  departAt: string;
+  arriveAt: string;
+}
+
 /** Geometry and timing of the planned route, for lookups that run before the assessment (weather). */
 export interface RoutePreview {
   geometry: LonLat[];
   departureAt: string;
   arrivalAt: string;
+  /** Every leg, when all of them have geometry and known times. */
+  legs?: PreviewLeg[];
 }
 
 export function routePreview(input: TripInput, region: Region, routeId: string | null = null): RoutePreview | null {
@@ -292,7 +302,15 @@ export function routePreview(input: TripInput, region: Region, routeId: string |
   const arrive = evaluated.evaluation.days.at(-1)?.arrivals.at(-1)?.arrive;
   const departureAt = String(input.days[0]?.start_at ?? "");
   if (!lines.length || !lines.every(line => line !== undefined) || !arrive?.known || !departureAt) return null;
-  return { geometry: lines.flatMap(line => line!), departureAt, arrivalAt: arrive.value.iso };
+  const legs = evaluated.evaluation.days.flatMap(day => day.legs.map(leg => {
+    const geometry = geometryOf(leg.edges);
+    return geometry && leg.depart.known && leg.arrive.known
+      ? { day: leg.day, geometry, departAt: leg.depart.value.iso, arriveAt: leg.arrive.value.iso } : null;
+  }));
+  return {
+    geometry: lines.flatMap(line => line!), departureAt, arrivalAt: arrive.value.iso,
+    ...(legs.every(leg => leg !== null) ? { legs: legs as PreviewLeg[] } : {}),
+  };
 }
 
 /** Sunset windows declared in the trip input for one node, oldest first. */
@@ -326,6 +344,27 @@ export function sliceLine(line: readonly LonLat[], from: number, to: number): Lo
     result.push(at(Math.min(to, end)));
   });
   return result;
+}
+
+/**
+ * The server's zone drawn with the phone's copy of the regional graph: each interval is an edge ID and a metre
+ * range along it. Intervals on edges this graph does not have are skipped (counted in `missing`).
+ */
+export function serverZoneLines(region: Region, intervals: readonly { edge_id: string; from_m: number; to_m: number; priority?: 1 | 2 | 3 }[]) {
+  const ranked: { line: LonLat[]; priority: 1 | 2 | 3 }[] = [];
+  let missing = 0;
+  for (const interval of intervals) {
+    const edge = region.graph.edgeById.get(String(interval.edge_id));
+    const lengthM = Number(edge?.length_km ?? 0) * 1000;
+    const geometry = edge?.geometry;
+    if (!edge || !geometry || !(lengthM > 0)) {
+      missing += 1;
+      continue;
+    }
+    const line = sliceLine(geometry.map(([lon, lat]): LonLat => [lon, lat]), interval.from_m / lengthM, interval.to_m / lengthM);
+    if (line.length > 1) ranked.push({ line, priority: interval.priority ?? 3 });
+  }
+  return { ranked, missing };
 }
 
 /**

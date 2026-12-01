@@ -30,3 +30,16 @@ class RepinTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OriginTest(unittest.TestCase):
+    """The val split was renamed on 2026-12-01; each file must trace to the hash its first freeze recorded."""
+
+    def test_current_val_traces_to_its_archived_freezes(self):
+        import json
+        from freeze_val import ROOT, check_origin
+        frozen = json.loads((ROOT / "data/manifests/val_freeze.json").read_text(encoding="utf-8"))
+        self.assertEqual(check_origin(frozen), [])
+        wrong = dict(frozen, origin={"data/qa_val.jsonl": {
+            "manifest": "data/manifests/history/val_freeze_2026-11-29.json", "path": "data/qa_val.jsonl"}})
+        self.assertEqual(len(check_origin(wrong)), 1)

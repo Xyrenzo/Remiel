@@ -4,7 +4,6 @@ import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { rephraseOnline } from '@remiel/ai/online-llm';
 import { parse } from '@remiel/core';
 import { answerAll } from '../src/ask.ts';
 
@@ -218,16 +217,4 @@ test('sunset questions take both ends from the text too', async () => {
   const answer = await ask('ru', 'успею из Актау в Бочиру до заката', { now: '2026-11-29T08:00:00+05:00' });
   assert.deepEqual([answer.values?.['from'], answer.values?.['to']], [AKTAU, BOZZHYRA]);
   assert.match(answer.answer, /^Актау → Бозжыра\. Расчётное прибытие/u);
-});
-
-test('the optional online step rebuilds the same route sentence from the record', async () => {
-  const question = 'how long is the drive from Aktau to Bochira';
-  const { calc, ...rest } = await answerAll({
-    questions: [{ ok: true, line: 1, value: { qid: 'q', lang: 'en', question, context: { node: HERE } } }],
-    trips: [], graph, places, features: {} as never, competition: {} as never, catalogue: [], root: ROOT,
-  });
-  const result = await rephraseOnline(
-    { question, offline: rest.answers[0]!, places: places as never, calculations: calc as never },
-    { enabled: true, online: true, apiKey: 'test', fetch: async () => { throw new Error('offline test'); } });
-  assert.equal(result.reason, 'nothing_to_rephrase', String(result.check));
 });

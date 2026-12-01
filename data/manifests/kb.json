@@ -2,8 +2,8 @@
  "name": "kb",
  "output": {
   "path": "data/kb/places.jsonl",
-  "sha256": "8b0307c4848267389cfbb6deeecebda17e6dc6882d899ad44b44197825ed139e",
-  "records": 349,
+  "sha256": "c86db3aac3077b2774c4c794699dd2ae15b60ac68ba2e8050992a268b7b0223d",
+  "records": 353,
   "by_type": {
    "accommodation": 77,
    "attraction": 2,
@@ -12,16 +12,22 @@
    "heritage_site": 1,
    "medical_facility": 25,
    "museum": 2,
-   "natural_landmark": 18,
-   "organization": 3,
+   "natural_landmark": 20,
+   "organization": 4,
    "police": 10,
    "protected_area": 4,
    "sacred_site": 10,
    "settlement": 66,
    "viewpoint": 3,
    "water_source": 35,
-   "zone": 1
+   "zone": 2
   }
+ },
+ "human_review": {
+  "status": "reviewed_user",
+  "basis": "user_confirmation",
+  "scope": "Current knowledge-base entries and localized names and fields (case section 6.1)",
+  "evidence": "data/trips_labels/manual_review.md"
  },
  "inputs": {
   "osm_pbf": {

@@ -83,6 +83,8 @@ function daylightStarts(input: TripEvaluation) {
   return input.days.map(day => {
     const point = day.arrivals.find(arrival => arrival.is_day_start);
     if (!day.start.known || !point?.night_windows.known) return null;
+    // A regional stand-in sunrise (node without coordinates) is not confirmed daylight to advise a departure by.
+    if (point.night_windows.value.some(window => window.source === 'noaa_regional')) return null;
     const start = day.start.value;
     const date = start.iso.slice(0, 10);
     let dawn = -Infinity;

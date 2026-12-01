@@ -175,6 +175,20 @@ function derivedAliases(places: readonly AskKbPlace[], primary: ReadonlySet<stri
 /** Case endings a short last word may carry inside a longer name (transliterated keys). */
 const kazakhCase = /^(?:nin|ga|ge|da|de|dan|den|nan|nen|ni|men)$/u;
 const honorific = /^at(?:i|e|u|oi)$/u;
+/**
+ * A one-word name written with its honorific ("Бекетата", "Шопаната"). Stemming strips the honorific too
+ * ("beketata" → "beke"), so a common noun with the same start ("жанармай бекеті", a fuel station) would match.
+ * Such a name matches only a word that still carries the honorific.
+ */
+const fusedHonorific = /(?:ata|baba|ana|apa|aulie)$/u;
+
+function keepsFusedHonorific(alias: Alias, window: readonly string[]): boolean {
+  const word = alias.exact;
+  if (word.includes(' ') || !fusedHonorific.test(word)) return true;
+  const honor = fusedHonorific.exec(word)![0];
+  const base = word.slice(0, -honor.length);
+  return window.length === 1 && window[0]!.startsWith(base + honor[0]);
+}
 
 function shortCaseForm(form: string, word: string): boolean {
   // "ата" also takes Russian case vowels: Бекет-Аты, Шопан-Ате, Шакпак-Ату, Караман-Атой.
@@ -251,7 +265,8 @@ export function buildGazetteer(places: readonly AskKbPlace[]): PlaceLinker {
         const window = variants.slice(start, end);
         for (const [alias, aliasWords, aliasRoots] of split) {
           if (exact === alias.exact) mentions.push({ placeId: alias.placeId, method: 'exact', cost: 0, startToken: start, endToken: end, span });
-          else if (root === alias.root || inflected(window, aliasWords, aliasRoots)) mentions.push({ placeId: alias.placeId, method: 'stem', cost: 1, startToken: start, endToken: end, span });
+          else if ((root === alias.root || inflected(window, aliasWords, aliasRoots)) &&
+                   keepsFusedHonorific(alias, keys.slice(start, end))) mentions.push({ placeId: alias.placeId, method: 'stem', cost: 1, startToken: start, endToken: end, span });
           else if (fuzzy && alias.exact.length >= 6 && Math.abs(exact.length - alias.exact.length) <= 2) {
             const limit = alias.exact.length >= 10 ? 2 : 1;
             const exactDistance = editDistance(exact, alias.exact, limit);

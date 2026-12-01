@@ -2,8 +2,8 @@ import type { Feature, FeatureCollection, LineString, Point, Polygon } from "geo
 import type { CheckInState } from "./check-in.ts";
 import type { LonLat, RouteSegment } from "./trip.ts";
 
-type MapRole = "route" | "risk" | "fuel" | "coverage" | "confirmed" | "predicted";
-type MapFeature = Feature<LineString | Point | Polygon, { role: MapRole; label: string }>;
+type MapRole = "route" | "risk" | "fuel" | "confirmed" | "predicted";
+type MapFeature = Feature<LineString | Point | Polygon, { role: MapRole; label: string; priority?: 1 | 2 | 3 }>;
 
 function validPosition(position: LonLat): boolean {
   return position.length === 2 && Number.isFinite(position[0]) && Math.abs(position[0]) <= 180
@@ -18,7 +18,8 @@ export function mapOverlays(segments: RouteSegment[], tracking: CheckInState): F
     const geometry: LineString = { type: "LineString", coordinates };
     const roles: MapRole[] = [segment.risk ? "risk" : "route"];
     if (segment.fuelGap) roles.push("fuel");
-    if (segment.coverageGap) roles.push("coverage");
+    // The modelled "no signal" stretches are not drawn: the coverage model is a low-confidence estimate that marks
+    // most of a route like Aktau → Beket-Ata, so on the map it read as a fact. Measured signal is drawn separately.
     for (const role of roles) features.push({ type: "Feature", properties: { role, label: segment.id }, geometry });
   }
   if (tracking.point && validPosition(tracking.point.position)) {
@@ -27,10 +28,12 @@ export function mapOverlays(segments: RouteSegment[], tracking: CheckInState): F
       geometry: { type: "Point", coordinates: tracking.point.position },
     });
   }
-  for (const line of tracking.zone?.lines ?? []) {
+  // A ranked zone keeps its search priority for the map colours; an unranked one is drawn as priority 3.
+  const zoneLines = tracking.zone?.ranked ?? (tracking.zone?.lines ?? []).map(line => ({ line, priority: 3 as const }));
+  for (const { line, priority } of zoneLines) {
     if (line.length > 1 && line.every(validPosition)) {
       features.push({
-        type: "Feature", properties: { role: "predicted", label: tracking.zone!.computedAt },
+        type: "Feature", properties: { role: "predicted", label: tracking.zone!.computedAt, priority },
         geometry: { type: "LineString", coordinates: line },
       });
     }
@@ -51,9 +54,12 @@ export function mapOverlays(segments: RouteSegment[], tracking: CheckInState): F
 }
 
 export const overlayColors = {
-  route: "#276457", risk: "#bd3c31", fuel: "#9f5715", coverage: "#694698",
+  route: "#276457", risk: "#bd3c31", fuel: "#9f5715",
   confirmed: "#1460a7", predicted: "#a94b77",
 } as const satisfies Record<MapRole, string>;
+
+/** Search priority colours of the predicted zone (same as the dispatcher page). */
+export const ZONE_PRIORITY_COLORS = { 1: "#b3121f", 2: "#e58a00", 3: "#6b7a8f" } as const;
 
 /** Roads measured by this phone; distinct from the dashed modelled gap. */
 export const OBSERVED_COLORS = { covered: "#1a8f5a", no_signal: "#8b1e3f" } as const;

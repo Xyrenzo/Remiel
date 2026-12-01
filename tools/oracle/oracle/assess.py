@@ -20,6 +20,17 @@ from .sun import UTC5, is_night
 FOUR_WD = {"4wd", "awd", "4x4", "full", "полный", "4х4"}
 NOT_FOUR_WD = {"2wd", "fwd", "rwd", "4x2", "передний", "задний"}
 NIGHT_TYPES = {"overnight", "settlement", "camp"}  # DEF-04
+# A trip that ends at a place marked only as one of these kinds does not end at an overnight stop or a settlement.
+OTHER_PLACE_TYPES = {"sacred", "fuel", "sight"}
+# Centre of the region's bounding box; sunset there stands in for a node without coordinates (core model/night.ts).
+MANGYSTAU_REFERENCE = (53.276, 43.883)
+
+
+def regional_reference(coords: dict) -> tuple[float, float]:
+    """Mean of the graph's node coordinates, else the region's centre (lon, lat)."""
+    if not coords:
+        return MANGYSTAU_REFERENCE
+    return (sum(c[0] for c in coords.values()) / len(coords), sum(c[1] for c in coords.values()) / len(coords))
 RED_ALONE = {"fuel_gap", "sor_wet", "vehicle_mismatch"}  # ТЗ §4.6
 FACTOR_CODES = (
     "fuel_gap", "no_coverage_long", "sor_wet", "after_sunset", "heat_water",
@@ -423,7 +434,9 @@ def assess(trip: dict, graph: Graph) -> dict:
             if node is None:
                 continue
             is_last = leg_index == len(legs) - 1
-            checked = node in windows or types.get(node) in NIGHT_TYPES or is_last
+            trip_end = is_last and index == len(routes) - 1
+            checked = (node in windows or types.get(node) in NIGHT_TYPES
+                       or (is_last and not (trip_end and types.get(node) in OTHER_PLACE_TYPES)))
             arrival = None
             if start is not None and elapsed is not None:
                 arrival = start + timedelta(seconds=float(elapsed * 60))
@@ -441,17 +454,17 @@ def assess(trip: dict, graph: Graph) -> dict:
                         r.add("after_sunset", node, number,
                               arrive_at=arrival.astimezone(UTC5).isoformat(),
                               sunset_at=sunset.isoformat())
-            elif node in graph.coords:
-                lon, lat = graph.coords[node]
+            else:
+                # No input window: NOAA at the node, or at the regional stand-in point when it has no coordinates.
+                lon, lat = graph.coords.get(node) or regional_reference(graph.coords)
                 night = is_night(arrival, lat, lon)
                 if night is None:
                     r.need(f"night_windows:{node}")
                 elif night[0]:
                     r.add("after_sunset", node, number,
                           arrive_at=arrival.astimezone(UTC5).isoformat(),
-                          sunset_at=night[2].isoformat(timespec="minutes"), method="NOAA")
-            else:
-                r.need(f"night_windows:{node}")
+                          sunset_at=night[2].isoformat(timespec="minutes"),
+                          method="NOAA" if node in graph.coords else "NOAA (regional reference)")
 
         if driving is not None and driving > 480:
             r.add("long_drive", f"day-{number}", number, drive_min=shown(driving, 0))  # DEF-08

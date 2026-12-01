@@ -33,16 +33,13 @@ function interpolateCoordinate(from: WeatherCoordinate, to: WeatherCoordinate, f
   return [wrapped, from[1] + (to[1] - from[1]) * fraction];
 }
 
-/** Evenly spaced by distance along the polyline, with travel times proportional to distance. */
-export function sampleWeatherRoute(plan: WeatherTripPlan): WeatherRouteSample[] {
-  const { route, departureAtMs, arrivalAtMs, nowMs } = plan;
-  if (!route.length || !route.every(isCoordinate) || !isEpochMs(departureAtMs)
-    || !isEpochMs(arrivalAtMs) || !isEpochMs(nowMs) || arrivalAtMs < departureAtMs) {
-    throw new RangeError('Weather sampling requires a route and valid departure, arrival, and evaluation times');
-  }
-  const start = route[0]!;
-  const destination = route.at(-1)!;
-  const duration = arrivalAtMs - departureAtMs;
+function validTimes(departureAtMs: number, arrivalAtMs: number): boolean {
+  return isEpochMs(departureAtMs) && isEpochMs(arrivalAtMs) && arrivalAtMs >= departureAtMs;
+}
+
+type Segment = { from: WeatherCoordinate; to: WeatherCoordinate; lengthKm: number; startKm: number; endKm: number };
+
+function segmentsOf(route: readonly WeatherCoordinate[]): { segments: Segment[]; totalKm: number } {
   let totalKm = 0;
   const segments = route.slice(1).flatMap((to, index) => {
     const from = route[index]!;
@@ -52,10 +49,24 @@ export function sampleWeatherRoute(plan: WeatherTripPlan): WeatherRouteSample[] 
     totalKm += lengthKm;
     return [{ from, to, lengthKm, startKm, endKm: totalKm }];
   });
+  return { segments, totalKm };
+}
 
-  const intervalCount = Math.min(MAX_ROUTE_SAMPLES - 1,
-    Math.ceil(Math.max(totalKm / SAMPLE_SPACING_KM, duration / HOUR_MS)));
-  const samples: WeatherRouteSample[] = [{ coordinates: start, atMs: departureAtMs }];
+/** Intervals a stretch would get on its own: one per 35 km or per hour, whichever is more. */
+function wantedIntervals(totalKm: number, durationMs: number): number {
+  return Math.ceil(Math.max(totalKm / SAMPLE_SPACING_KM, durationMs / HOUR_MS));
+}
+
+/** `intervalCount` + 1 samples evenly spaced by distance, times proportional to distance, both ends exact. */
+function samplePolyline(
+  route: readonly WeatherCoordinate[], departureAtMs: number, arrivalAtMs: number, intervalCount: number,
+  extra: { day?: number } = {},
+): WeatherRouteSample[] {
+  const start = route[0]!;
+  const destination = route.at(-1)!;
+  const duration = arrivalAtMs - departureAtMs;
+  const { segments, totalKm } = segmentsOf(route);
+  const samples: WeatherRouteSample[] = [{ coordinates: start, atMs: departureAtMs, ...extra }];
   if (intervalCount === 0) return samples;
 
   let segmentIndex = 0;
@@ -69,10 +80,45 @@ export function sampleWeatherRoute(plan: WeatherTripPlan): WeatherRouteSample[] 
         ? interpolateCoordinate(segment.from, segment.to, (pathKm - segment.startKm) / segment.lengthKm)
         : start,
       atMs: departureAtMs + Math.round(duration * fraction),
+      ...extra,
     });
   }
-  samples.push({ coordinates: destination, atMs: arrivalAtMs });
+  samples.push({ coordinates: destination, atMs: arrivalAtMs, ...extra });
   return samples;
+}
+
+/** Evenly spaced by distance along the polyline, with travel times proportional to distance. */
+export function sampleWeatherRoute(plan: WeatherTripPlan): WeatherRouteSample[] {
+  const { route, departureAtMs, arrivalAtMs, nowMs } = plan;
+  if (!route.length || !route.every(isCoordinate) || !validTimes(departureAtMs, arrivalAtMs) || !isEpochMs(nowMs)) {
+    throw new RangeError('Weather sampling requires a route and valid departure, arrival, and evaluation times');
+  }
+  const legs = plan.legs ?? [];
+  // Each leg keeps its own times, so a stop or a night between legs is not spread over the drive. Every leg has
+  // at least its two ends; the budget of points is shared out by need. Too many legs fall back to the whole route.
+  if (legs.length && legs.length * 2 <= MAX_ROUTE_SAMPLES) {
+    if (!legs.every(leg => leg.route.length && leg.route.every(isCoordinate) && Number.isInteger(leg.day)
+      && validTimes(leg.departureAtMs, leg.arrivalAtMs))) {
+      throw new RangeError('Weather sampling requires every leg to have a route, a day and valid times');
+    }
+    const wanted = legs.map(leg => Math.max(1, wantedIntervals(segmentsOf(leg.route).totalKm, leg.arrivalAtMs - leg.departureAtMs)));
+    // A leg of k intervals has k + 1 points, so at most MAX_ROUTE_SAMPLES distinct points in all.
+    const budget = MAX_ROUTE_SAMPLES - legs.length;
+    let counts = wanted;
+    const total = wanted.reduce((sum, count) => sum + count, 0);
+    if (total > budget) {
+      counts = wanted.map(count => Math.max(1, Math.floor(count * budget / total)));
+      while (counts.reduce((sum, count) => sum + count, 0) > budget) {
+        const largest = counts.indexOf(Math.max(...counts));
+        counts[largest]! -= 1;
+      }
+    }
+    return legs.flatMap((leg, index) =>
+      samplePolyline(leg.route, leg.departureAtMs, leg.arrivalAtMs, counts[index]!, { day: leg.day }));
+  }
+  const { totalKm } = segmentsOf(route);
+  const intervalCount = Math.min(MAX_ROUTE_SAMPLES - 1, wantedIntervals(totalKm, arrivalAtMs - departureAtMs));
+  return samplePolyline(route, departureAtMs, arrivalAtMs, intervalCount);
 }
 
 export function toRequestCoordinate([longitude, latitude]: WeatherCoordinate): WeatherCoordinate {

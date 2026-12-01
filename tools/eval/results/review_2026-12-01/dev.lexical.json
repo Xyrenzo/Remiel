@@ -1,0 +1,436 @@
+{
+  "split": "dev",
+  "predictor": "node apps/cli/src/main.ts",
+  "git_sha": "707fadb4ecd93890fa38b5a91270ce8c5b5be6bc",
+  "git_dirty": true,
+  "generated_at": "2026-12-01T18:40:22+05:00",
+  "note": "Team-authored scenarios on synthetic and real road graphs, and sourced QA. Travel conditions are scenario inputs.",
+  "assess": null,
+  "ask": {
+    "overall": {
+      "questions": 141,
+      "plus1": 121,
+      "zero": 20,
+      "minus2": 0,
+      "score": 121,
+      "mean_score": 0.8581560283687943,
+      "correct_share": 0.8581560283687943
+    },
+    "per_language": {
+      "kk": {
+        "questions": 47,
+        "plus1": 37,
+        "zero": 10,
+        "minus2": 0,
+        "score": 37,
+        "mean_score": 0.7872340425531915,
+        "correct_share": 0.7872340425531915
+      },
+      "ru": {
+        "questions": 47,
+        "plus1": 47,
+        "zero": 0,
+        "minus2": 0,
+        "score": 47,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "en": {
+        "questions": 47,
+        "plus1": 37,
+        "zero": 10,
+        "minus2": 0,
+        "score": 37,
+        "mean_score": 0.7872340425531915,
+        "correct_share": 0.7872340425531915
+      }
+    },
+    "per_category": {
+      "calc_distance": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "calc_partial": {
+        "questions": 3,
+        "plus1": 3,
+        "zero": 0,
+        "minus2": 0,
+        "score": 3,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "calc_sunset": {
+        "questions": 9,
+        "plus1": 9,
+        "zero": 0,
+        "minus2": 0,
+        "score": 9,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "kb": {
+        "questions": 39,
+        "plus1": 39,
+        "zero": 0,
+        "minus2": 0,
+        "score": 39,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "kb_generated": {
+        "questions": 60,
+        "plus1": 40,
+        "zero": 20,
+        "minus2": 0,
+        "score": 40,
+        "mean_score": 0.6666666666666666,
+        "correct_share": 0.6666666666666666
+      },
+      "unavailable_live_or_private": {
+        "questions": 21,
+        "plus1": 21,
+        "zero": 0,
+        "minus2": 0,
+        "score": 21,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      },
+      "unavailable_rules": {
+        "questions": 6,
+        "plus1": 6,
+        "zero": 0,
+        "minus2": 0,
+        "score": 6,
+        "mean_score": 1.0,
+        "correct_share": 1.0
+      }
+    },
+    "refusal_precision": 0.574468085106383,
+    "refusal_recall": 1.0,
+    "citation_validity": 1.0,
+    "needs_manual_audit": [
+      {
+        "qid": "QG-road-adai-ata-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Adai-Ata — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-adai-ata-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Адай-Ата — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-airakty-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Airakty (Valley of Castles) — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-airakty-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Айрақты — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-akpan-salt-flat-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Akpan salt flat — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-akpan-salt-flat-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Ақпан соры — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-aktau-history-museum-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Museum of History and Local Lore (Aktau) — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-aktau-history-museum-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Тарихи-өлкетану мұражайы (Ақтау) — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-beket-ata-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Beket-Ata — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-beket-ata-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бекет-Ата — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-blue-bay-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Blue Bay — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-blue-bay-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Көгілдір шығанақ — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bokty-mountain-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Mount Bokty — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bokty-mountain-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бөкті тауы — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bozzhyra-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Bozzhyra — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bozzhyra-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бозжыра — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bozzhyra-viewpoint-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Bozzhyra observation deck — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-bozzhyra-viewpoint-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Бозжыра шолу алаңы — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-kapamsay-viewpoint-en",
+        "lang": "en",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Verified information is missing: Kapamsay canyon viewpoint — “road like”.",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      },
+      {
+        "qid": "QG-road-kapamsay-viewpoint-kk",
+        "lang": "kk",
+        "category": "kb_generated",
+        "should_abstain": false,
+        "reasons": [
+          "unnecessary refusal"
+        ],
+        "abstained": true,
+        "answer": "Расталған дерек жетіспейді: Қапамсай шатқалының шолу нүктесі — «жолы».",
+        "citations": [],
+        "unresolved": [],
+        "score": 0
+      }
+    ],
+    "runs": [
+      {
+        "graph": "region",
+        "records": 141,
+        "outputs": 141,
+        "duplicate_ids": 0,
+        "seconds": [
+          6.81757110000035,
+          6.72205810000014
+        ],
+        "reproducible": true,
+        "calc_reproducible": true,
+        "output_sha256": [
+          "cf3641568cbe2bf88eb99a78b385fbfabc783678f14acd9b3f78e74cf8206d90",
+          "cf3641568cbe2bf88eb99a78b385fbfabc783678f14acd9b3f78e74cf8206d90"
+        ],
+        "graph_sha256": "31dbab27babef9a936ebc3642b939cf8d41271a945ba83517e328c064e5a9ceb",
+        "errors": [],
+        "stderr": [
+          "safetrip ask: 141 answers → C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\dev_l\\ask_dev_region\\qa.ask.1.jsonl (abstained 47); trips C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\dev_l\\ask_dev_region\\trips.jsonl",
+          "safetrip ask: 141 answers → C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\dev_l\\ask_dev_region\\qa.ask.2.jsonl (abstained 47); trips C:\\Users\\jaras\\AppData\\Local\\Temp\\claude\\f589534b67b5e429\\6aa22305-cfdd-4150-8c06-672ac43e0a50\\scratchpad\\final6\\dev_l\\ask_dev_region\\trips.jsonl"
+        ]
+      }
+    ],
+    "timing": {
+      "seconds_per_record": 0.0484,
+      "worst_batch_seconds_per_record": 0.0484,
+      "limit_s": 15.0,
+      "within_limit": true,
+      "note": "slower of two runs; whole batch wall time / records, on this machine (not the 4-CPU container unless --cli runs it)"
+    },
+    "scoring": "automatic screening; entries in needs_manual_audit require a manual check",
+    "inputs_sha256": {
+      "questions": "2fe22d0b87c89dc4f17adff5b1d61563acdde5e661d0b529d00f8c8281c00762",
+      "gold": "f13d89b64a355951a39be5bf25c9b520ac526fde11b3eb1c76978ade547b2486",
+      "kb": "df9887b60ac2a134482861486866f4e65a46189ba4a55235b2847ccbac3abe8a"
+    }
+  }
+}

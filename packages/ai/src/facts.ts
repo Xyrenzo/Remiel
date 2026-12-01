@@ -8,6 +8,8 @@ import type { AskKbPlace } from './types.ts';
 /** Records that answer questions about no particular place. */
 export const EMERGENCY_RECORD = 'kz-emergency-numbers';
 export const STEPPE_RECORD = 'mangystau-steppe-safety';
+/** General rules of conduct in a mosque (muftyat.kz), held by the record of the region's rock-mosque series. */
+export const MOSQUES_RECORD = 'rock-mosques-unesco-series';
 
 // Whole words only: `\b` does not work for Cyrillic.
 const words = (pattern: string) => new RegExp(`(?<!\\p{L})(?:${pattern})(?!\\p{L})`, 'iu');
@@ -17,6 +19,8 @@ const emergencyCue = words(String.raw`мчс|тжд|112|скор(?:ой|ая|у�
   String.raw`құтқарушы\p{L}*|полиция\p{L}*|жедел\s+(?:жәрдем|қызмет|нөмір)\p{L}*|өрт\s+сөндір\p{L}*`);
 const steppeCue = words(String.raw`степ(?:ь|и|ью|ной|ную|ные)|пустын(?:я|е|ю|и|ей)|бездорожь\p{L}*|steppe|desert|off[\s-]?road|` +
   String.raw`дала(?:ға|да|дан|сы|сында|сына)?|шөл(?:ге|де|ді|дала\p{L}*)?`);
+/** "How do I behave in an underground mosque?" names a kind of place, not one of them. */
+const mosqueCue = words(String.raw`мечет\p{L}*|мешіт\p{L}*|mosques?|святын\p{L}*|shrines?|киелі\s+(?:жер|орын)\p{L}*`);
 /** Trip preparation and breakdowns: general advice, not a statement about any place. */
 const preparationCue = /что\s+(?:взять|брать)\s+с\s+собой|сломал\p{L}*\s+машин|машин\p{L}*\s+сломал|what\s+(?:should\s+(?:i|we)\s+)?(?:take|pack|bring)|car\s+(?:breaks?|broke)\s+down|өзіммен\s+не\s+алу|көлі\p{L}*\s+бұзыл/iu;
 // Anything priced, hired or private is not something general advice answers.
@@ -33,6 +37,7 @@ export function generalAnswer(text: string, intents: readonly AiIntentResult[], 
   if (named || notGeneral.test(text)) return undefined;
   const has = (...wanted: AiIntent[]) => intents.some(({ intent }) => wanted.includes(intent));
   if (has('contacts') && emergencyCue.test(text)) return { placeId: EMERGENCY_RECORD, intent: 'contacts' };
+  if (has('rules') && mosqueCue.test(text)) return { placeId: MOSQUES_RECORD, intent: 'rules' };
   if (has('safety', 'rules', 'description') && (preparationCue.test(text) || (has('safety') && steppeCue.test(text)))) {
     return { placeId: STEPPE_RECORD, intent: 'safety' };
   }
@@ -102,6 +107,14 @@ export function planFields(
     if (described && (heightQuestion.test(clause) || !has('elevation'))) return { fields: ['description'] };
     return { fields: has('elevation') ? ['elevation'] : [] };
   }
+  if (intent === 'rules' && has('rules')) {
+    // General rules published for every mosque are not this site's official rules (ТЗ §6.1).
+    if (officialCue.test(clause) && place.fields['rules']?.scope === 'general') return { fields: [] };
+    // Site customs from another source are offered next to the rules, labelled as their source says.
+    const rulesSources = new Set(place.fields['rules']?.source_ids ?? []);
+    const customs = has('etiquette') && (place.fields['etiquette']?.source_ids ?? []).some(id => !rulesSources.has(id));
+    return { fields: customs ? ['rules', 'etiquette'] : ['rules'] };
+  }
   if (intent === 'rules' && !has('rules')) {
     // General or unofficial etiquette is offered only as that, and says that the site's rules are missing.
     return officialCue.test(clause) || !has('etiquette') ? { fields: ['rules'] } :
@@ -125,3 +138,10 @@ export const DERIVED_FIELDS: ReadonlySet<string> = new Set([
 
 /** "Near me" asks about the traveller's position even when a place is named in the same sentence. */
 export const nearMeCue = /near\s+me|closest\s+to\s+me|from\s+(?:here|my\s+position)|рядом\s+со\s+мной|от\s+меня|отсюда|менің\s+маңым|осы\s+жерден/iu;
+
+/** "Is it safe to drive to Bozzhyra alone": a question about the trip there, not about a hazard of the site. */
+export const tripSafetyCue = words(String.raw`drive|driving|go|going|get\s+there|travel\p{L}*|trip|alone|on\s+my\s+own|one\s+(?:car|vehicle)|` +
+  String.raw`ехать|поехать|доехать|ехать|добира\p{L}*|поездк\p{L}*|в\s+одиночку|одн(?:ой|у|а)\s+машин\p{L}*|на\s+одной|` +
+  String.raw`бару\p{L}*|барамыз|барсақ|жүру\p{L}*|сапар\p{L}*|жалғыз|бір\s+(?:көлік|машина)\p{L}*`);
+/** Fields that describe the way to a place and its signal, for a trip-safety question about it. */
+export const TRIP_SAFETY_FIELDS: readonly string[] = ['road', 'coverage'];

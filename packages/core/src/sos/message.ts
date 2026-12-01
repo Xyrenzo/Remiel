@@ -36,15 +36,23 @@ function coordinate(value: number, maximum: number): boolean {
   return Number.isFinite(value) && Math.abs(value) <= maximum;
 }
 
+/** Five decimals, about 1 m: finer than a phone's GPS fix, and every SMS character is needed for the rest. */
+function degrees(value: number): string {
+  return String(Number(value.toFixed(5)) + 0);
+}
+
+/** The vehicle keeps at least this much when the description needs the room (ТЗ §4.10 lists both). */
+const VEHICLE_MIN_CHARS = 24;
+
 export function buildSos(input: SosRequest): SosResult {
   const checkin_at = input.checkin_at ?? null;
   const [longitude, latitude] = input.coordinates ?? [];
   if (latitude === undefined || longitude === undefined || !coordinate(latitude, 90) || !coordinate(longitude, 180)) {
     const status = 'needs_coordinates';
-    return { text: '', length: 0, status, status_label: labels[status], missing: ['coordinates'], checkin_at };
+    return { text: '', length: 0, status, status_label: labels[status], missing: ['coordinates'], truncated: [], checkin_at };
   }
 
-  const coordinates = `SOS ${latitude},${longitude}`;
+  const coordinates = `SOS ${degrees(latitude)},${degrees(longitude)}`;
   const people = input.people != null && Number.isSafeInteger(input.people) && input.people > 0
     ? ` P=${input.people}`
     : '';
@@ -55,15 +63,20 @@ export function buildSos(input: SosRequest): SosResult {
   const missing = [
     !people && 'people', !vehicle && 'vehicle', !water && 'water_l', !description && 'description',
   ].filter((field): field is string => typeof field === 'string');
-  let details = coordinates + people;
-  if (vehicle) {
-    const available = SOS_MAX_CHARS - details.length - water.length - ' CAR='.length;
-    if (available > 0) details += ` CAR=${vehicle.slice(0, available).trimEnd()}`;
-  }
-  details += water;
-  if (description && details.length < SOS_MAX_CHARS - 1) {
-    details += ` ${description.slice(0, SOS_MAX_CHARS - 1 - details.length).trimEnd()}`;
-  }
+  // All five parts of ТЗ §4.10 go in when supplied. Coordinates, people and water are short and never cut. The
+  // description is shortened first (DEF-16), but the vehicle gives way down to VEHICLE_MIN_CHARS, so a long car
+  // name cannot push the incident out of the message.
+  const fixed = coordinates.length + people.length + water.length;
+  const room = SOS_MAX_CHARS - fixed - (vehicle ? ' CAR='.length : 0) - (description ? 1 : 0);
+  const vehicleRoom = !vehicle ? 0 : !description ? room
+    : Math.min(vehicle.length, Math.max(VEHICLE_MIN_CHARS, room - description.length));
+  const vehicleText = vehicle.slice(0, Math.max(0, vehicleRoom)).trimEnd();
+  const descriptionText = description.slice(0, Math.max(0, room - vehicleText.length)).trimEnd();
+  const truncated: string[] = [];
+  if (vehicleText.length < vehicle.length) truncated.push('vehicle');
+  if (descriptionText.length < description.length) truncated.push('description');
+  const details = coordinates + people + (vehicleText ? ` CAR=${vehicleText}` : '') + water +
+    (descriptionText ? ` ${descriptionText}` : '');
   const status = 'prepared';
-  return { text: details, length: details.length, status, status_label: labels[status], missing, checkin_at };
+  return { text: details, length: details.length, status, status_label: labels[status], missing, truncated, checkin_at };
 }

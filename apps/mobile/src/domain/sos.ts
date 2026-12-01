@@ -15,6 +15,8 @@ export interface PreparedSos {
   body: string;
   returnAt: string | null;
   missing: string[];
+  /** Supplied fields shortened to fit one SMS. */
+  truncated: string[];
 }
 
 export const emptyDraft: SosDraft = {
@@ -39,7 +41,7 @@ export function prepareSos(draft: SosDraft): PreparedSos | undefined {
     ...(returnAt && { checkin_at: returnAt }),
   });
   if (result.status !== "prepared") return undefined;
-  return { body: result.text, returnAt, missing: result.missing };
+  return { body: result.text, returnAt, missing: result.missing, truncated: result.truncated };
 }
 
 function round(value: number): number {

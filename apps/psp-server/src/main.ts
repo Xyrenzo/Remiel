@@ -1,7 +1,7 @@
 import { mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { PSP_DEFAULT_GRACE_S, PSP_MAX_GRACE_S, PSP_MIN_GRACE_S } from '@remiel/contracts/psp';
-import { loadGraphReachability } from './graph-reachability.ts';
+import { DETOUR_LIMIT_MIN, loadGraphReachability } from './graph-reachability.ts';
 import { createPspServer } from './http.ts';
 import { PspService } from './service.ts';
 
@@ -31,7 +31,8 @@ if (process.env.PSP_SYNTHETIC_ZONE !== undefined) {
 const serviceKey = secret('PSP_SECRET');
 const operatorToken = secret('PSP_OPERATOR_TOKEN');
 if (serviceKey === operatorToken) throw new Error('PSP_SECRET and PSP_OPERATOR_TOKEN must differ');
-const graph = graphPath ? loadGraphReachability(resolve(graphPath)) : undefined;
+const detourLimitMin = envInteger('PSP_DETOUR_LIMIT_MIN', DETOUR_LIMIT_MIN, 1, 120);
+const graph = graphPath ? loadGraphReachability(resolve(graphPath), detourLimitMin) : undefined;
 console.log(graph
   ? `PSP zone graph: ${graph.info.edges} edges, ${graph.info.synthetic ? 'SYNTHETIC' : 'not marked synthetic'}, ${graph.info.source}`
   : 'PSP zone graph: not configured, search zones are reported as graph_unavailable');

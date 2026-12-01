@@ -84,8 +84,16 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
   const graph = inp.graph;
   const tripsById = new Map<string, model.TripEvaluation>();
   const riskById = new Map<string, string>();
-  if (graph && inp.trips.length) {
-    const res = assessTrips(inp.trips, graph, { competition: inp.competition, catalogue: inp.catalogue, hasSacredRules: sacredRulesFrom(inp.places) });
+  const questions = inp.questions.map(toQuestion);
+  // Only the trips the questions refer to are assessed; a line without a readable ID is kept.
+  const wanted = new Set(questions.map((q) => q.context?.trip_id).filter((id): id is string => !!id));
+  const trips = inp.trips.filter((l) => {
+    const v = l.ok && l.value && typeof l.value === 'object' ? l.value as Record<string, unknown> : null;
+    const id = v ? str(v['trip_id'] ?? v['tripId'] ?? v['id']) : null;
+    return id === null || wanted.has(id);
+  });
+  if (graph && trips.length) {
+    const res = assessTrips(trips, graph, { competition: inp.competition, catalogue: inp.catalogue, hasSacredRules: sacredRulesFrom(inp.places) });
     res.evaluations.forEach((ev, i) => { if (!tripsById.has(ev.trip_id)) { tripsById.set(ev.trip_id, ev); riskById.set(ev.trip_id, String(res.records[i]!['risk'])); } });
   }
   const places = inp.places as AskKbPlace[];
@@ -143,7 +151,12 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
       // The preset point wins over a named place beside it: both mean the same spot.
       if (named && c.target && c.target !== from && sameSpot(graph, c.target, target!)) target = c.target;
       if (!target || target === from) return null;
-      const r = model.graphRouter.lexShortest(graph, from, target);
+      const nowP = c.now ? time.parseIso(c.now) : null;
+      // ТЗ §4.2: arrival includes stops. When the traveller stands at a point of the planned trip and the target
+      // comes later that day, the planned legs and the stops between them decide the arrival, counted from `now`.
+      const planned = nowP && ev && !origin ? plannedStretch(ev, graph, from, target) : null;
+      const r = planned ? { ok: true as const, edges: planned.edges, length_nkm: planned.length_nkm }
+        : model.graphRouter.lexShortest(graph, from, target);
       if (!r.ok || num.kmRounded1(r.length_nkm) <= 0) return null;
       let drive = 0;
       for (const ei of r.edges) {
@@ -151,8 +164,8 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
         if (!e.surface) return null;
         drive += num.driveNs(graph.lenNkm[ei]!, e.surface);
       }
-      const nowP = c.now ? time.parseIso(c.now) : null;
-      let arrMs = nowP ? nowP.epoch_ms + Math.floor((nowP.sub_ns + drive) / 1_000_000) : null;
+      const elapsed = planned ? drive + planned.stops_ns : drive;
+      let arrMs = nowP ? nowP.epoch_ms + Math.floor((nowP.sub_ns + elapsed) / 1_000_000) : null;
       if (arrMs === null && ev?.origin && !origin) {
         // no `now`: use the trip's own schedule (first planned arrival at the target, ТЗ L69)
         const a = ev.days.flatMap((d) => d.arrivals).find((x) => x.node === target && !x.is_day_start && x.arrive.known);
@@ -162,6 +175,7 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
       const values: Record<string, unknown> = {
         from, to: target, edges: r.edges.map((i) => graph.edges[i]!.id), distance_km: num.kmRounded1(r.length_nkm),
         drive_min: num.minutesRounded(drive), ...routeEnds(origin, from, named, target), ...hoursOf(num.minutesRounded(drive)), depart_at: nowP ? time.formatIso(nowP.epoch_ms) : null, arrival_at: arrival, arrival_basis: nowP ? 'context.now' : arrival ? 'trip schedule' : null,
+        ...(planned ? { stops_min: num.minutesRounded(planned.stops_ns), arrival_basis: 'context.now + planned legs and stops (trip schedule)' } : {}),
       };
       if (req.intent === 'route_howto') {
         const ref = emit(owner, 'route', q.qid, values, 'lexicographic shortest path (ADR-003); 60·len/speed (ТЗ L69)');
@@ -175,31 +189,37 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
       values['sunset_at'] = time.formatIso(sunset.ms);
       values['sunset_source'] = sunset.source;
       values['margin_min'] = num.minutesRounded(marginNs);
-      const ref = emit(owner, 'route', q.qid, values, `arrival = now + drive; sunset from ${sunset.source} (ТЗ L69, DEF-05)`);
+      const ref = emit(owner, 'route', q.qid, values, `arrival = now + drive${planned ? ' + planned stops' : ''}; sunset from ${sunset.source} (ТЗ L69, DEF-05)`);
       return { citation: ref, facts: { intent: 'sunset_eta', ...endIds(values), arrival_at: arrival!, sunset_at: values['sunset_at'] as string, margin_min: values['margin_min'] as number }, record: { ref, values } };
     }
     // nearest_* (ТЗ §4.8): by route length, ties → smaller id
     const type = KB_TYPE[req.intent];
     if (!type) return null;
-    let cands: { id: string; node: NodeId }[] = places.filter((p) => p.type === type && p.graph?.node_id).map((p) => ({ id: p.id, node: p.graph!.node_id! }));
+    type Candidate = { id: string; node: NodeId; inputOnly?: true; name?: string };
+    let cands: Candidate[] = places.filter((p) => p.type === type && p.graph?.node_id).map((p) => ({ id: p.id, node: p.graph!.node_id! }));
     if (req.intent === 'nearest_fuel' && ev) {
-      const avail = new Set((ev.input.fuel_stations ?? []).filter((s) => s.available).map((s) => s.node));
-      const fromTrip = (ev.input.fuel_stations ?? []).filter((s) => s.available && s.place_id).map((s) => ({ id: s.place_id!, node: s.node }));
-      cands = [...fromTrip, ...cands.filter((x) => avail.has(x.node) && !fromTrip.some((y) => y.id === x.id))];
+      const open = (ev.input.fuel_stations ?? []).filter((s) => s.available);
+      const avail = new Set(open.map((s) => s.node));
+      const fromTrip: Candidate[] = open.filter((s) => s.place_id).map((s) => ({ id: s.place_id!, node: s.node }));
+      const kbAt = cands.filter((x) => avail.has(x.node) && !fromTrip.some((y) => y.id === x.id));
+      // A station the scenario lists by node only, with no KB station there, is still an available station (ТЗ §4.3, §4.8).
+      const nodeOnly: Candidate[] = open.filter((s) => !s.place_id && !kbAt.some((x) => x.node === s.node) && graph.nodes.has(s.node))
+        .map((s) => ({ id: s.node, node: s.node, inputOnly: true, ...(s.name ? { name: s.name } : {}) }));
+      cands = [...fromTrip, ...kbAt, ...nodeOnly];
     }
-    let best: { id: string; node: NodeId; len: number; edges: number[] } | null = null;
+    let best: (Candidate & { len: number; edges: number[] }) | null = null;
     for (const cd of cands) {
       const r = model.graphRouter.lexShortest(graph, from, cd.node);
       if (!r.ok) continue;
-      if (!best || r.length_nkm < best.len || (r.length_nkm === best.len && cd.id < best.id)) best = { id: cd.id, node: cd.node, len: r.length_nkm, edges: [...r.edges] };
+      if (!best || r.length_nkm < best.len || (r.length_nkm === best.len && cd.id < best.id)) best = { ...cd, len: r.length_nkm, edges: [...r.edges] };
     }
     if (!best) return null;
-    const values = { from, place_id: best.id, node: best.node, distance_km: num.kmRounded1(best.len), edges: best.edges.map((i) => graph.edges[i]!.id) };
+    const station = best.inputOnly ? { station_node: best.node, ...(best.name ? { station_name: best.name } : {}) } : {};
+    const values = { from, place_id: best.id, node: best.node, distance_km: num.kmRounded1(best.len), edges: best.edges.map((i) => graph.edges[i]!.id), ...station };
     const ref = emit(owner, req.intent, q.qid, values, 'nearest by exact route length, ties by id (ТЗ §4.8)');
-    return { citation: ref, facts: { intent: req.intent, place_id: best.id, distance_km: values.distance_km }, record: { ref, values } };
+    return { citation: ref, facts: { intent: req.intent, place_id: best.id, distance_km: values.distance_km, ...station }, record: { ref, values } };
   };
 
-  const questions = inp.questions.map(toQuestion);
   // A failure after model setup must be visible: answers continue in keyword mode. One line per component.
   const failed = new Set<string>();
   const onRuntimeError = (component: 'dense' | 'llm', error: unknown) => {
@@ -217,7 +237,34 @@ export async function answerAll(inp: AskInput): Promise<{ answers: AskAnswer[]; 
   return { answers, calc: calcRows.map((r) => calc.orderCalc(r)) };
 }
 
-function sunsetFor(ev: model.TripEvaluation | null, graph: parse.RoadGraph, node: NodeId, arrMs: number): { ms: number; source: 'input' | 'noaa' } | null {
+/**
+ * The planned stretch from `from` to `target` on one day of the trip, including mandatory waypoints
+ * and any dwell time before arrival. A direct leg without stops uses the ordinary routing result.
+ */
+function plannedStretch(ev: model.TripEvaluation, graph: parse.RoadGraph, from: NodeId, target: NodeId):
+  { edges: number[]; length_nkm: number; stops_ns: number } | null {
+  const edgeIndex = new Map(graph.edges.map((e, i) => [e.id, i]));
+  for (const day of ev.days) {
+    for (const [i, start] of day.arrivals.entries()) {
+      if (start.node !== from) continue;
+      const end = day.arrivals.slice(i + 1).find((a) => a.node === target);
+      if (!end) continue;
+      if (!start.depart.known || !end.arrive.known) return null;
+      const legs = day.legs.filter((leg) => leg.index >= start.index && leg.index < end.index);
+      if (!legs.length || legs.some((leg) => !leg.edges.known || !leg.drive_ns.known || !leg.distance_nkm.known)) return null;
+      const drive = legs.reduce((sum, leg) => sum + (leg.drive_ns.known ? leg.drive_ns.value : 0), 0);
+      const stops = end.arrive.value.t - start.depart.value.t - drive;
+      if (stops < 0 || (stops === 0 && legs.length === 1)) return null;
+      const edges = legs.flatMap((leg) => (leg.edges.known ? leg.edges.value : []).map((v) => edgeIndex.get(v.edge_id)));
+      if (edges.some((e) => e === undefined)) return null;
+      const length = legs.reduce((sum, leg) => sum + (leg.distance_nkm.known ? leg.distance_nkm.value : 0), 0);
+      return { edges: edges as number[], length_nkm: length, stops_ns: stops };
+    }
+  }
+  return null;
+}
+
+function sunsetFor(ev: model.TripEvaluation | null, graph: parse.RoadGraph, node: NodeId, arrMs: number): { ms: number; source: 'input' | 'noaa' | 'noaa_regional' } | null {
   if (ev) {
     const ws = ev.input.days.flatMap((d) => d.night_windows ?? []).filter((w) => w.node === node);
     const parsed = ws.map((w) => ({ s: time.parseIso(w.sunset_at), r: time.parseIso(w.next_sunrise_at) })).filter((x) => x.s && x.r)
@@ -226,8 +273,10 @@ function sunsetFor(ev: model.TripEvaluation | null, graph: parse.RoadGraph, node
     if (hit) return { ms: hit.s!.epoch_ms, source: 'input' };
   }
   const coords: LonLat | null = graph.nodes.get(node)?.coordinates ?? null;
-  if (!coords) return null;
+  // Same stand-in as `assess` for a trip node without coordinates (model/night.ts); without a trip, no guess.
+  const point = coords ?? (ev ? model.regionalReference([...graph.nodes.values()].map((n) => n.coordinates)).point : null);
+  if (!point) return null;
   const { y, m, d } = time.localDate(arrMs);
-  const st = sun.sunTimes(coords, y, m, d).sunset;
-  return st === null ? null : { ms: st, source: 'noaa' };
+  const st = sun.sunTimes(point, y, m, d).sunset;
+  return st === null ? null : { ms: st, source: coords ? 'noaa' : 'noaa_regional' };
 }

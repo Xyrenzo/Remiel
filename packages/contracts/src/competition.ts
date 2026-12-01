@@ -623,6 +623,8 @@ export interface SosResult {
   /** UI label for `prepared` (L137) in kk/ru/en. */
   status_label: Record<Lang, string>;
   missing: string[];
+  /** Supplied fields that were shortened to fit one SMS (`vehicle`, `description`); never coordinates. */
+  truncated: string[];
   checkin_at: IsoDateTime | null;
 }
 export const SOS_MAX_CHARS = 160;

@@ -1,8 +1,8 @@
-import type { WeatherClimatology, WeatherFieldProvenance, WeatherForecastCache, WeatherTripInput,
-  WeatherTripPlan, WeatherTripResult, WeatherWarning } from '@remiel/contracts/weather';
+import type { ForecastPoint, WeatherClimatology, WeatherDayResult, WeatherFieldProvenance, WeatherForecastCache,
+  WeatherRouteSample, WeatherTripInput, WeatherTripPlan, WeatherTripResult, WeatherWarning } from '@remiel/contracts/weather';
 import { climatologyAtSample, MANGYSTAU_CLIMATOLOGY } from './climatology.ts';
 import { forecastAtSample, forecastCacheAge } from './forecast.ts';
-import { coordinateKey, sampleWeatherRoute } from './route.ts';
+import { coordinateKey, HOUR_MS, sampleWeatherRoute } from './route.ts';
 
 export type * from '@remiel/contracts/weather';
 export { climatologyAtSample, MANGYSTAU_CLIMATOLOGY } from './climatology.ts';
@@ -46,6 +46,28 @@ function provenance(
   return { temp_c: field('temp_c'), gust_m_s: field('gust_m_s'), rain_72h_mm: field('rain_72h_mm') };
 }
 
+type Key = keyof WeatherTripInput;
+const KEYS: readonly Key[] = ['temp_c', 'gust_m_s', 'rain_72h_mm'];
+
+function climatologyValues(climatology: WeatherClimatology, sample: WeatherRouteSample): WeatherTripInput | null {
+  const value = climatologyAtSample(climatology, sample);
+  return value && {
+    temp_c: value.mean_daily_max_c, gust_m_s: value.gust_daily_max_p90_m_s, rain_72h_mm: value.rain_72h_p90_mm,
+  };
+}
+
+/** The worst value of each field on each trip day, when the samples carry days. */
+function byDay(samples: readonly WeatherRouteSample[], values: readonly WeatherTripInput[]): WeatherDayResult[] | undefined {
+  if (!samples.length || samples.some(sample => sample.day === undefined)) return undefined;
+  const days = [...new Set(samples.map(sample => sample.day!))].sort((a, b) => a - b);
+  return days.map(day => ({ day, weather: routeMaximum(values.filter((_, index) => samples[index]!.day === day)) }));
+}
+
+/** A sample passed after the last hour of its forecast point: beyond the forecast horizon. */
+function beyondHorizon(point: ForecastPoint | undefined, sample: WeatherRouteSample): boolean {
+  return !!point && sample.atMs > point.firstHourMs + (point.hours.length - 1) * HOUR_MS;
+}
+
 /** Pick the worst sampled value for each raw ТЗ field and retain the source and cache age separately. */
 export function weatherForTrip(
   plan: WeatherTripPlan, data?: WeatherForecastCache | WeatherClimatology | null,
@@ -53,33 +75,51 @@ export function weatherForTrip(
   const samples = sampleWeatherRoute(plan);
   const warnings: WeatherWarning[] = [];
   const cache = data?.kind === 'forecast' ? forecastCacheAge(data, plan.nowMs) : null;
+  const climatology = data?.kind === 'climatology' ? data : MANGYSTAU_CLIMATOLOGY;
   if (data?.kind === 'forecast' && cache) {
     if (cache.stale) warnings.push('stale_forecast');
     const points = new Map(data.points.map(point => [coordinateKey(point.coordinates), point]));
-    const weather = routeMaximum(samples.map(sample =>
-      forecastAtSample(points.get(coordinateKey(sample.coordinates)), sample)));
-    if (Object.values(weather).some(value => value !== null)) {
+    const forecasts = samples.map(sample => forecastAtSample(points.get(coordinateKey(sample.coordinates)), sample));
+    if (forecasts.some(values => Object.values(values).some(value => value !== null))) {
+      // A long or late trip runs past the forecast's last hour: those points take the climatology, said so.
+      const filled = new Set<Key>();
+      const values = forecasts.map((forecast, index) => {
+        const sample = samples[index]!;
+        if (!beyondHorizon(points.get(coordinateKey(sample.coordinates)), sample)) return forecast;
+        const normal = climatologyValues(climatology, sample);
+        const out = { ...forecast };
+        for (const key of KEYS) {
+          if (out[key] === null && normal && normal[key] !== null) {
+            out[key] = normal[key];
+            filled.add(key);
+          }
+        }
+        return out;
+      });
+      const weather = routeMaximum(values);
+      if (filled.size) warnings.push('climatology_fill');
       if (Object.values(weather).some(value => value === null)) warnings.push('forecast_incomplete');
+      const forecastSource = `Open-Meteo / ECMWF IFS (${data.model})`;
+      const days = byDay(samples, values);
       return {
-        weather, source: 'cached_forecast', cache, climatologyPeriod: null, warnings,
-        provenance: provenance(weather, `Open-Meteo / ECMWF IFS (${data.model})`, FORECAST_METHOD, cache.stale ? 'low' : 'medium'),
+        weather, source: 'cached_forecast', cache, climatologyPeriod: filled.size ? climatology.period : null, warnings,
+        provenance: mixedProvenance(weather, filled, forecastSource, climatology.source, cache.stale ? 'low' : 'medium'),
+        ...(days ? { days } : {}),
       };
     }
     warnings.push('forecast_not_applicable');
   }
 
-  const climatology = data?.kind === 'climatology' ? data : MANGYSTAU_CLIMATOLOGY;
-  const normals = samples.map(sample => climatologyAtSample(climatology, sample));
+  const normals = samples.map(sample => climatologyValues(climatology, sample));
   if (normals.every(value => value !== null)) {
-    const weather = routeMaximum(normals.map(value => ({
-      temp_c: value.mean_daily_max_c,
-      gust_m_s: value.gust_daily_max_p90_m_s,
-      rain_72h_mm: value.rain_72h_p90_mm,
-    })));
+    const values = normals as WeatherTripInput[];
+    const weather = routeMaximum(values);
     warnings.push('climatology_only');
+    const days = byDay(samples, values);
     return {
       weather, source: 'climatology', cache, climatologyPeriod: climatology.period, warnings,
       provenance: provenance(weather, climatology.source, CLIMATOLOGY_METHOD, 'low'),
+      ...(days ? { days } : {}),
     };
   }
   warnings.push('climatology_outside_grid');
@@ -87,4 +127,20 @@ export function weatherForTrip(
     weather: NO_DATA, source: 'unavailable', cache, climatologyPeriod: null, warnings,
     provenance: provenance(NO_DATA, climatology.source, CLIMATOLOGY_METHOD, 'low'),
   };
+}
+
+/** Forecast provenance per field; a field that took climatology beyond the horizon names both sources. */
+function mixedProvenance(
+  weather: WeatherTripInput, filled: ReadonlySet<Key>, forecastSource: string, climatologySource: string,
+  confidence: 'medium' | 'low',
+): WeatherTripResult['provenance'] {
+  const field = (key: Key): WeatherFieldProvenance => {
+    if (weather[key] === null) return { status: 'unknown', source: null, method: null, confidence: null };
+    if (!filled.has(key)) return { status: 'inferred', source: forecastSource, method: FORECAST_METHOD[key], confidence };
+    return {
+      status: 'inferred', source: `${forecastSource}; ${climatologySource}`, confidence: 'low',
+      method: `${FORECAST_METHOD[key]}; points passed after the forecast's last hour: ${CLIMATOLOGY_METHOD[key].toLowerCase()}`,
+    };
+  };
+  return { temp_c: field('temp_c'), gust_m_s: field('gust_m_s'), rain_72h_mm: field('rain_72h_mm') };
 }

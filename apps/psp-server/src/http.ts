@@ -85,6 +85,8 @@ export function createPspServer(service: PspService, watchdogIntervalMs: number,
         }
         const trip = /^\/trips\/([^/]+)$/.exec(path);
         if (trip) return json(res, 200, service.status(uuid(trip[1], 'trip_id'), bearer(req)));
+        const zone = /^\/dispatcher\/trips\/([^/]+)\/zone$/.exec(path);
+        if (zone) return json(res, 200, service.zoneMap(uuid(zone[1], 'trip_id'), bearer(req)));
       }
       if (req.method === 'POST') {
         if (path === '/trips') {

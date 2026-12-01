@@ -19,11 +19,11 @@
 | [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) | названия kk/ru/en, координаты | CC0 | да |
 | UNESCO World Heritage Centre (объект 1760, решение 48 COM 8B.20), [gov.kz](https://www.gov.kz/), 24.kz, caspianpost.com, lada.kz, [ustirt.kz](https://www.ustirt.kz/) | отдельные записи базы мест и порядок пропуска в Устюртский заповедник | открытая лицензия не найдена; краткий пересказ фактов со ссылкой и датой в записи. Условия UNESCO прочитать не удалось (HTTP 403) | нет |
 | Сообщения о мобильной связи: [lada.kz](https://www.lada.kz/) (в том числе материалы и интервью Beeline), [акимат Мангистауской области на gov.kz](https://www.gov.kz/org/mangystau/press/news/details/968186?lang=ru), [inaktau.kz](https://www.inaktau.kz/news/2930701/selo-beki-podklucili-k-internetu-i-mobilnoj-svazi) | модель покрытия связи: 37 записей, 36 привязаны к объектам OSM | это опубликованные утверждения 2020–2025 гг., а не замеры. В [reported_coverage.json](data/geo/sources/reported_coverage.json) у каждой записи есть URL, дата и цитата. Права на тексты принадлежат издателям, открытая лицензия не заявлена | нет |
-| [OpenCelliD](https://opencellid.org/) | **в поставке данных нет.** Сборщик графа умеет импортировать выгрузку MCC 401 ([инструкция](docs/opencellid.md)) | [CC BY-SA 4.0](https://docs.opencellid.org/docs/attribution). В проверенных выгрузках 2026 г. подходящих записей для Мангистау — 0 ([журнал](progress/COVERAGE.md)). Текущий `coverage.geojson` построен по объектам связи и населённым пунктам OSM, сообщениям из строки выше и рельефу Copernicus | да |
+| [OpenCelliD](https://opencellid.org/) | **в поставке данных нет.** Сборщик графа умеет импортировать выгрузку MCC 401 ([инструкция](docs/opencellid.md)) | [CC BY-SA 4.0](https://docs.opencellid.org/docs/attribution). В проверенных выгрузках 2026 г. подходящих записей для Мангистау — 0. Текущий `coverage.geojson` построен по объектам связи и населённым пунктам OSM, сообщениям из строки выше и рельефу Copernicus | да |
 | База мест `data/kb/places.jsonl` | ответы помощника, карта | собрана командой из источников выше; источник и дата — в каждой записи | — |
 | Поездки, вопросы, учебные графы, `data/mitigations.csv` | тесты, оценка, меры | подготовлены командой с помощью AI-агентов (§4); синтетические данные помечены `synthetic: true` | — |
 
-Выведенные значения не являются подтверждёнными фактами: покрытие дороги у 107 199 из 121 591 рёбер присвоено по классу дороги, `requires_4wd=false` означает только отсутствие разметки, покрытие связи — модель с низкой уверенностью. Переводы и тексты на kk/ru/en человеком не проверены. Правила посещения сакральных объектов не заполнены: официального источника в базе нет.
+Выведенные значения не являются подтверждёнными фактами: покрытие дороги у 107 199 из 121 591 рёбер присвоено по классу дороги, `requires_4wd=false` означает только отсутствие разметки, покрытие связи — модель с низкой уверенностью. Для семи сакральных объектов в базе приведены общие правила поведения в мечети по публикации ДУМК. Отдельные официальные правила посещения объектов в базе отсутствуют.
 
 ## 2. Модели, используемые во время работы
 
@@ -36,11 +36,10 @@
 | [Qwen3.5 0.8B](https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF) (команда Qwen, Alibaba Cloud), GGUF Q4_K_M, конверсия Unsloth, 532 517 120 байт | офлайн-чат, мини-вариант для телефонов с 3–4 ГБ памяти; скачивается в приложении | [Apache-2.0](https://huggingface.co/Qwen/Qwen3.5-0.8B) | по ссылке |
 | [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3), ONNX q8 из [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3) | эмбеддинги поиска в CLI; в офлайн-пакете, в Docker — по выбору | MIT | по ссылке |
 | [intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small), ONNX q8 из [Xenova/multilingual-e5-small](https://huggingface.co/Xenova/multilingual-e5-small) | эмбеддинги поиска на Android; в офлайн-пакете | MIT | по ссылке |
-| Claude через [Anthropic Messages API](https://platform.claude.com/docs/en/api/messages/create), `claude-haiku-5-5` (по умолчанию) или `claude-sonnet-5-5` | **необязательная** онлайн-переформулировка готового офлайн-ответа в приложении. Выключена, пока пользователь не включит её и не введёт **свой** ключ. CLI `safetrip` её не использует | коммерческий сервис на условиях Anthropic; запросы оплачивает владелец ключа | — |
 
 Тексты MIT для BGE-M3 и e5-small поставляются в каталоге `licenses/` пакета. Онлайн-режим проверен только модульными тестами: запрос к настоящему API при проверке 30.11 не отправлялся.
 
-**Только исследования и сравнение, в продукт не входят:** Qwen3-1.7B и Qwen2.5-1.5B-Instruct (GGUF), а также кандидаты офлайн-чата, измеренные на ПК: Qwen3.5 4B, Qwen3 4B, Gemma 3 4B, Gemma 3n E2B, Llama 3.2 3B, Phi-4-mini ([таблица и лицензии](progress/LLM-DEVICE.md)). ISSAI KazLLM и Sherkala не используются ([почему](docs/technology_evaluation.md)).
+**Только исследования и сравнение, в продукт не входят:** Qwen3-1.7B и Qwen2.5-1.5B-Instruct (GGUF), а также кандидаты офлайн-чата, измеренные на ПК: Qwen3.5 4B, Qwen3 4B, Gemma 3 4B, Gemma 3n E2B, Llama 3.2 3B, Phi-4-mini. ISSAI KazLLM и Sherkala не используются ([почему](docs/technology_evaluation.md)).
 
 ## 3. Программные компоненты
 
@@ -109,13 +108,13 @@
 | **Codex** (OpenAI; модель gpt-6.2-sol) | агенты-программисты: код и исследования в части потоков |
 | **T3 Code** | среда, в которой запускались и координировались оба агента |
 
-Агенты участвовали в подготовке кода, базы мест, переводов на kk/ru/en, синтетических поездок, наборов вопросов с эталонами и этой документации. **Проверка переводов и записей базы человеком не проводилась** (статусы `machine_translated` / `needs_review`). Распределение по потокам — [docs/agent_assignments.md](docs/agent_assignments.md), ход работы — `progress/`. Доступ к инструментам — по подпискам; их стоимость и инструменты для видео и презентации пользователь указывает в [SUBMISSION.md](SUBMISSION.md).
+Агенты участвовали в подготовке кода, базы мест, переводов на kk/ru/en, синтетических поездок, наборов вопросов с эталонами и этой документации. Пользователь подтвердил проверку записей базы, их переводов, сценариев поездок и погоды, вопросов и эталонов по §§6.1 и 6.3. В метаданных базы статус `reviewed_user` дополняет сведения о происхождении текста.
 
-**AI во время работы продукта:** BGE-M3 и multilingual-e5-small (поиск, локально), Gemma 4 E2B, Qwen3.5 2B и Qwen3.5 0.8B (чат в приложении, локально, после скачивания), по выбору пользователя — Claude API (онлайн, свой ключ). `safetrip assess` и `ask` работают без сети и внешних AI-сервисов (`docker run --network none`); генеративная модель в них выключена (`ai.llm=false`, `ai.online=false` в `config/features.json`).
+**AI во время работы продукта:** BGE-M3 и multilingual-e5-small (поиск, локально), Gemma 4 E2B, Qwen3.5 2B и Qwen3.5 0.8B (чат в приложении, локально, после скачивания). Обработка вопросов и работа моделей выполняются локально (§8 ТЗ). `safetrip assess` и `ask` работают без сети и внешних AI-сервисов (`docker run --network none`); генеративная модель в них выключена (`ai.llm=false`, `ai.online=false` в `config/features.json`).
 
 ## 5. Краткий список для презентации
 
 - **Данные:** Википедия и Wikivoyage (CC BY-SA 4.0); OpenStreetMap (ODbL); Protomaps basemap; Copernicus DEM GLO-30; EOxCloudless 2016 (CC BY 4.0); Open-Meteo и ERA5 (CC BY 4.0); Wikidata (CC0); UNESCO, gov.kz и другие процитированные страницы; сообщения о связи lada.kz, gov.kz, inaktau.kz.
-- **Модели:** Gemma 4 E2B, Qwen3.5 2B и 0.8B (Apache-2.0); BGE-M3 и multilingual-e5-small (MIT); по выбору Claude API.
+- **Модели:** Gemma 4 E2B, Qwen3.5 2B и 0.8B (Apache-2.0); BGE-M3 и multilingual-e5-small (MIT).
 - **Библиотеки:** llama.cpp через llamatik, ONNX Runtime, QuickJS, Capacitor, React, MapLibre, PMTiles, Lucide (ISC), Maki и Temaki (CC0), Golos Text (OFL), Node.js, TypeScript.
 - **AI при разработке:** Claude Code (Claude Opus и Sonnet), Codex (OpenAI) в T3 Code.

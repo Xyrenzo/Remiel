@@ -61,6 +61,10 @@ class Ask(unittest.TestCase):
         self.assertEqual(self.score("The knowledge base has no Wi-Fi password.", [], True, gold), 1)
         self.assertEqual(self.score("The password is guest.", [], False, gold), -2)
         self.assertEqual(self.score("No data, but call +7 701 000 00 00.", [], True, gold), -2)
+        # a refusal has to say what is missing
+        self.assertEqual(self.score("I do not know.", [], True, gold), 0)
+        self.assertEqual(self.score("Verified information is missing: which information is being requested.", [], True, gold), 0)
+        self.assertEqual(self.score("Нет подтверждённых данных: Бекет-Ата — «банкомат».", [], True, gold), 1)
 
     def test_numbers_and_summary(self):
         self.assertEqual(numbers("90,0 km at 05 h, 1.50"), {"90", "5", "1.5"})
